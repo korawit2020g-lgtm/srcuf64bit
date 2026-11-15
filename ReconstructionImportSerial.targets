@@ -1,0 +1,92 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- F-only reconstruction: MSVC #import is unsupported with /MP. -->
+  <!-- Exact existing ClCompile Include identities come from completed CL.read.tlog dependencies. -->
+  <!-- Both DaumGameCrypt.h and s_CAgentServer.h are included; observed current C2813 sources are a subset. -->
+  <!-- Preserve the global /Gm- policy and leave all non-import translation units on their existing parallel setting. -->
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'GameClient'">
+    <!-- 2 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="GameClientWnd.cpp;GameClientWndD3d.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'Lib_Client'">
+    <!-- 118 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="ClientApex.cpp;DbActionLogicClub.cpp;DbActionLogic.cpp;DbActionLogicEquipmentLock.cpp;DbActionLogicLog.cpp;DbActionLogicPet.cpp;DbActionLogicShop.cpp;DbActionLogicSMS.cpp;DbActionLogicVehicle.cpp;DxGameStage.cpp;DxGlobalStage.cpp;dxincommand.cpp;DxLobyStage.cpp;DxLobyStageCreateChar.cpp;DxLobyStageSelectChar.cpp;DxServerInstance.cpp;G-Logic\GLAgentServer.cpp;G-Logic\GLAgentServerMsg.cpp;G-Logic\GLARoundSlot.cpp;G-Logic\GLAutoLevel.cpp;G-Logic\GLCharacterClubMsg.cpp;G-Logic\GLCharacterConfrontMsg.cpp;G-Logic\GLCharacter.cpp;G-Logic\GLCharacterMsg.cpp;G-Logic\GLCharacterQuestMsg.cpp;G-Logic\GLCharacterSkill.cpp;G-Logic\GLCharacterSkillTarget.cpp;G-Logic\GLCharActivity.cpp;G-Logic\GLCharactorReq2.cpp;G-Logic\GLCharactorReq.cpp;G-Logic\GLCharAGClub.cpp;G-Logic\GLCharAG.cpp;G-Logic\GLCharClubMsg.cpp;G-Logic\GLCharCodex.cpp;G-Logic\GLChar.cpp;G-Logic\GLCharEx.cpp;G-Logic\GLCharInvenMsg2.cpp;G-Logic\GLCharInvenMsg.cpp;G-Logic\GLCharMsg.cpp;G-Logic\GLCharPetMsg.cpp;G-Logic\GLCharPMarketMsg.cpp;G-Logic\GLCharQuest.cpp;G-Logic\GLCharQuestMsg.cpp;G-Logic\GLCharSkillMsg.cpp;G-Logic\GLCharSkillMsg_SetTarget.cpp;G-Logic\GLCharStorageMsg.cpp;G-Logic\GLClubDeathMatch.cpp;G-Logic\GLClubMan.cpp;G-Logic\GLCrow.cpp;G-Logic\GLCrowGenerateReward.cpp;G-Logic\GLCrowReAction.cpp;G-Logic\GLCrowSkill.cpp;G-Logic\GLCrowSkillTarget.cpp;G-Logic\GLEventProc.cpp;G-Logic\GLFriendClient.cpp;G-Logic\GLGaeaClient.cpp;G-Logic\GLGaeaServer.cpp;G-Logic\GLGaeaServerEx.cpp;G-Logic\GLGaeaServerInstantMap.cpp;G-Logic\GLGaeaServerMsg.cpp;G-Logic\GLGuidance.cpp;G-Logic\GLITEMLMT.cpp;G-Logic\GLItemMan.cpp;G-Logic\GLLandMan.cpp;G-Logic\GLLandManSet.cpp;G-Logic\GLMapList.cpp;G-Logic\GLMaterial.cpp;G-Logic\GLogicEx.cpp;G-Logic\GLogicExNPC.cpp;G-Logic\GLogixExPC.cpp;G-Logic\GLPartyClient.cpp;G-Logic\GLPartyField.cpp;G-Logic\GLPartyFieldMan.cpp;G-Logic\GLPartyMan.cpp;G-Logic\GLPassenger\GLPassengerClient.cpp;G-Logic\GLPassenger\GLPassenger.cpp;G-Logic\GLPetClient.cpp;G-Logic\GLPetClientReq.cpp;G-Logic\GLPetClientSkill.cpp;G-Logic\GLPet.cpp;G-Logic\GLPetField.cpp;G-Logic\GLPetFieldMsg.cpp;G-Logic\GLPVPCaptureTheFlagClient.cpp;G-Logic\GLPVPCaptureTheFlagClientFlag.cpp;G-Logic\GLPVPCaptureTheFlagField.cpp;G-Logic\GLPVPCaptureTheFlagFieldFlag.cpp;G-Logic\GLPVPCaptureTheFlagFieldMSG.cpp;G-Logic\GLPVPCaptureTheFlagFieldRanking.cpp;G-Logic\GLPVPEmperiumClient.cpp;G-Logic\GLPVPEmperiumClientMSG.cpp;G-Logic\GLPVPEmperiumField.cpp;G-Logic\GLPVPEmperiumFieldMSG.cpp;G-Logic\GLPVPEmperiumFieldRanking.cpp;G-Logic\GLPVPSchoolWarsClient.cpp;G-Logic\GLPVPSchoolWarsField.cpp;G-Logic\GLPVPSchoolWarsFieldMSG.cpp;G-Logic\GLPVPSchoolWarsFieldRanking.cpp;G-Logic\GLPVPTyrannyClient.cpp;G-Logic\GLPVPTyrannyClientMSG.cpp;G-Logic\GLPVPTyrannyField.cpp;G-Logic\GLPVPTyrannyFieldMSG.cpp;G-Logic\GLPVPTyrannyFieldRanking.cpp;G-Logic\GLSkill.cpp;G-Logic\GLSummonClient.cpp;G-Logic\GLSummonClientMsg.cpp;G-Logic\GLSummon.cpp;G-Logic\GLSummonField.cpp;G-Logic\GLSummonFieldMsg.cpp;G-Logic\GLSummonSkill.cpp;G-Logic\GLTradeClient.cpp;G-Logic\GLVEHICLE.cpp;G-Logic\_PVPFreePK\GLPVPFreePKClient.cpp;G-Logic\_PVPFreePK\GLPVPFreePK.cpp;G-Logic\_PVPFreePK\GLPVPFreePKField.cpp;G-Logic\RanLife\RanLifeField.cpp;G-Logic\RanLife\RanLifeHuntField.cpp;G-Logic\RanLife\RanLifeIntegratedField.cpp;G-Logic\RanLife\RanLifePopulationField.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'Lib_ClientUI'">
+    <!-- 103 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="Interface\AFKTimer.cpp;Interface\Announcement.cpp;Interface\AutoBotWindow\AutoBotWindow.cpp;Interface\BasicChatRightBody.cpp;Interface\BasicChatRightBodyEx.cpp;Interface\BasicEscMenu.cpp;Interface\BasicHWOptionWindow.cpp;Interface\BlockProgramAlarm.cpp;Interface\BossView\MobPreviewWindowRender.cpp;Interface\CharacterCreatePage.cpp;Interface\CharacterCreatePageSet.cpp;Interface\CharacterCreatePageStyle.cpp;Interface\CharacterCreateRotate.cpp;Interface\CharViewWindow\CharViewRender.cpp;Interface\CharViewWindow\CharViewWindow.cpp;Interface\GachaSystem\GachaPage.cpp;Interface\GachaSystem\GachaPreviewWindow.cpp;Interface\GachaSystem\GachaPreviewWindowRender.cpp;Interface\GambleAgainBox.cpp;Interface\GambleAnimationBox.cpp;Interface\GambleBox.cpp;Interface\GambleResultBox.cpp;Interface\GambleResultEvenBox.cpp;Interface\GambleResultOddBox.cpp;Interface\GambleSelectBox.cpp;Interface\GlobalRankingWindow\GlobalRankingPage.cpp;Interface\GlobalRankingWindow\GlobalRankingPageSlot.cpp;Interface\GlobalRankingWindow\GlobalRankingWindow.cpp;interface\ingameuserpanel\ChangeEmailPage.cpp;interface\ingameuserpanel\ChangePassword2Page.cpp;interface\ingameuserpanel\ChangePasswordPage.cpp;interface\ingameuserpanel\ChangePinPage.cpp;interface\ingameuserpanel\GameTimeCVTPage.cpp;interface\ingameuserpanel\PremiumPointCVTPage.cpp;interface\ingameuserpanel\ResetPasswordPage2.cpp;interface\ingameuserpanel\ResetPasswordPage.cpp;interface\ingameuserpanel\ResetPinPage.cpp;Interface\IngameUserPanel\SelectCharacterUserPanel.cpp;interface\ingameuserpanel\TopUpPage.cpp;Interface\InnerInterface.cpp;Interface\InnerInterfaceModalMsg.cpp;Interface\InnerInterfaceMsg.cpp;Interface\InnerInterfaceSimple.cpp;Interface\InventoryWindow.cpp;Interface\ItemPreviewWindow.cpp;Interface\ItemPreviewWindowRender.cpp;Interface\ItemSearchResultWindow.cpp;Interface\ItemShopRender.cpp;Interface\LargeMapWindowEx.cpp;Interface\LobbyPage.cpp;Interface\LoginPage.cpp;Interface\MapMoveDisplay.cpp;Interface\MapRequireCheck.cpp;Interface\MiniMap.cpp;Interface\MiniMapInfo.cpp;Interface\MultiMapMoveDisplay.cpp;Interface\OuterInterface.cpp;Interface\OuterInterfaceModalMsg.cpp;Interface\OuterInterfaceMsg.cpp;Interface\OuterInterfaceSimple.cpp;Interface\PartySearch\PartyRequestModalWindow.cpp;Interface\PassengerIcon.cpp;Interface\PetRebirthDialogue.cpp;Interface\PetskinMixImage.cpp;Interface\PtoPWindow.cpp;Interface\PVPCaptureTheFlagPageBattle.cpp;Interface\PVPCaptureTheFlagPage.cpp;Interface\PVPCaptureTheFlagPageHistory.cpp;Interface\PVPEmperiumPageBattle.cpp;Interface\PVPEmperiumPage.cpp;Interface\PVPEmperiumPageHistory.cpp;Interface\PVPEmperiumRankingPageSlot.cpp;Interface\PVPEmperiumTopRankingsSlot.cpp;Interface\PVPFreePK\PVPFreePKPage_Battle_Next.cpp;Interface\PVPSchoolWarsPageBattle.cpp;Interface\PVPSchoolWarsPage.cpp;Interface\PVPSchoolWarsPageHistory.cpp;Interface\PVPTyrannyPageBattle.cpp;Interface\PVPTyrannyPage.cpp;Interface\PVPTyrannyPageHistory.cpp;Interface\RebirthDialogue.cpp;Interface\RegisterPage.cpp;Interface\SecPassCheckPage.cpp;Interface\SecPassSetPage.cpp;Interface\SelectCharacterButton.cpp;Interface\SelectCharacterInfoPage.cpp;Interface\SelectCharacterList.cpp;Interface\SelectCharacterListItem.cpp;Interface\SelectCharacterPage.cpp;Interface\SelectChinaAreaPage.cpp;Interface\SelectServerChannel.cpp;Interface\SelectServerPage.cpp;Interface\SelectServerPageTw.cpp;Interface\ShopItemSearchWindow.cpp;Interface\SimpleMessageMan.cpp;Interface\SkillWindow.cpp;Interface\SystemMessageWindow.cpp;Interface\TradeControlPage.cpp;Interface\VehicleWindowRender.cpp;Interface\VideoOption.cpp;Interface\VNGainSysInventory.cpp;Interface\WaitDialogue.cpp;Interface\WaitServerDialogue.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'Lib_Network'">
+    <!-- 48 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="DaumGameAuth.cpp;DaumGameCrypt.cpp;s_CAgentServerApex.cpp;s_CAgentServerChannel.cpp;s_CAgentServer.cpp;s_CAgentServerMsgCharacterDelete.cpp;s_CAgentServerMsg.cpp;s_CAgentServerMsgLogin.cpp;s_CAgentServerMsgNPROTECT.cpp;s_CAgentServerMsgRegister.cpp;s_CAgentServerSession.cpp;s_CAgentServerThread.cpp;s_CClientField.cpp;s_CClientManager.cpp;s_CDbAction.cpp;s_CDbActionGame.cpp;s_CDbActionLog.cpp;s_CDbActionUser.cpp;s_CDbActionUserRegister.cpp;s_CFieldServer.cpp;s_CFieldServerMsg.cpp;s_CFieldServerMsgNPROTECT.cpp;s_CFieldServerSession.cpp;s_CFieldServerThread.cpp;s_CIPFilter.cpp;s_CLoginServer.cpp;s_CLoginServerMsg.cpp;s_CLoginServerSession.cpp;s_CNetUser.cpp;s_CNetUserNProtect.cpp;s_COdbcGameChaCreate.cpp;s_COdbcGameChaDelete.cpp;s_COdbcGameChaEquipmentLock.cpp;s_COdbcGameChaGet.cpp;s_COdbcGameChaHair.cpp;s_COdbcGameChaRename.cpp;s_COdbcGameChaSave.cpp;s_COdbcGameClub.cpp;s_COdbcGame.cpp;s_COdbcGameFriend.cpp;s_COdbcGameInven.cpp;s_COdbcGamePet.cpp;s_COdbcManager.cpp;s_CServer.cpp;s_CSessionServer.cpp;s_CSessionServerMsg.cpp;s_CSessionServerThread.cpp;s_OdbcGameVehicle.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'ServerAgent'">
+    <!-- 1 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="ServerAgent.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'ServerField'">
+    <!-- 1 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="ServerField.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'ServerLogin'">
+    <!-- 2 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="CheckOrder.cpp;ServerLogin.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'ServerSession'">
+    <!-- 1 import-dependent translation units; Update never adds a new source item. -->
+    <ClCompile Update="ServerSession.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'EditorLevel'">
+    <ClCompile Update="EditorLevelViewD3d.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'EditorSkinChar'">
+    <ClCompile Update="EditorSkinCharView3D.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'EditorSkinPiece'">
+    <ClCompile Update="EditorSkinPieceViewD3D.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'GameViewer'">
+    <ClCompile Update="GameViewerView3D.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlatformToolset)' == 'v145' and '$(MSBuildProjectName)' == 'GameEmulator'">
+    <ClCompile Update="GameEmulator.cpp;GameEmulatorView3D.cpp">
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <ProcessorNumber></ProcessorNumber>
+    </ClCompile>
+  </ItemGroup>
+</Project>

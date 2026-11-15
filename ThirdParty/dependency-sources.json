@@ -1,0 +1,126 @@
+{
+  "CreatedUTC": "2026-10-24T02:49:47.5414923Z",
+  "Archives": [
+    {
+      "Name": "zlib-1.1.4.tar.gz",
+      "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Archives\\zlib-1.1.4.tar.gz",
+      "SourceURL": "https://zlib.net/fossils/zlib-1.1.4.tar.gz",
+      "FinalURL": null,
+      "Bytes": 181144,
+      "LocalSHA256": "9e3e973174f9910fd51539ef9ce94c86a3943d4f897fab8e9adf4b19e6a8291e",
+      "UpstreamSHA256": null,
+      "UpstreamHashVerified": false,
+      "ReusedLocallyHashPinnedArchive": true
+    },
+    {
+      "Name": "zlib-1.2.0.2-minizip-container.tar.gz",
+      "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Archives\\zlib-1.2.0.2-minizip-container.tar.gz",
+      "SourceURL": "https://zlib.net/fossils/zlib-1.2.0.2.tar.gz",
+      "FinalURL": null,
+      "Bytes": 309481,
+      "LocalSHA256": "691f4ec3030f30c47d1646352aa0b4e94e75c8325333f673c59eae50b2b77cef",
+      "UpstreamSHA256": null,
+      "UpstreamHashVerified": false,
+      "ReusedLocallyHashPinnedArchive": true
+    },
+    {
+      "Name": "lua-5.0.tar.gz",
+      "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Archives\\lua-5.0.tar.gz",
+      "SourceURL": "https://www.lua.org/ftp/lua-5.0.tar.gz",
+      "FinalURL": null,
+      "Bytes": 187287,
+      "LocalSHA256": "4a23b3bcb812538c653033cd39fe9c9bd8030286b945c56eff280d452e4e244e",
+      "UpstreamSHA256": "4a23b3bcb812538c653033cd39fe9c9bd8030286b945c56eff280d452e4e244e",
+      "UpstreamHashVerified": true,
+      "ReusedLocallyHashPinnedArchive": true
+    },
+    {
+      "Name": "lzo-2.02.tar.gz",
+      "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Archives\\lzo-2.02.tar.gz",
+      "SourceURL": "https://www.oberhumer.com/opensource/lzo/download/lzo-2.02.tar.gz",
+      "FinalURL": null,
+      "Bytes": 599387,
+      "LocalSHA256": "a2fbecb4dd7c1dab498e3d8b5a0e574e6b8be09c63329b0d29c6fa9adb4a2fc5",
+      "UpstreamSHA256": null,
+      "UpstreamHashVerified": false,
+      "ReusedLocallyHashPinnedArchive": true
+    },
+    {
+      "Name": "microsoft.dxsdk.d3dx.9.29.952.3.nupkg",
+      "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Archives\\microsoft.dxsdk.d3dx.9.29.952.3.nupkg",
+      "SourceURL": "https://api.nuget.org/v3-flatcontainer/microsoft.dxsdk.d3dx/9.29.952.3/microsoft.dxsdk.d3dx.9.29.952.3.nupkg",
+      "FinalURL": null,
+      "Bytes": 9837382,
+      "LocalSHA256": "3ce28085a061f33eb68fd152247680a708f529de2b6c3d6653f57340b8b9568c",
+      "UpstreamSHA256": null,
+      "UpstreamHashVerified": false,
+      "ReusedLocallyHashPinnedArchive": true
+    }
+  ],
+  "Zlib": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\VendorBuild-20261024-024946-3070948\\sources\\zlib-1.1.4",
+  "Minizip": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\VendorBuild-20261024-024946-3070948\\sources\\zlib-1.2.0.2\\contrib\\minizip",
+  "Lua": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\VendorBuild-20261024-024946-3070948\\sources\\lua-5.0",
+  "Lzo": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\VendorBuild-20261024-024946-3070948\\sources\\lzo-2.02",
+  "D3DX": {
+    "Root": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Microsoft.DXSDK.D3DX.9.29.952.3",
+    "RuntimeSignatures": [
+      {
+        "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Microsoft.DXSDK.D3DX.9.29.952.3\\build\\native\\release\\bin\\x64\\D3DX9_43.dll",
+        "Status": "Valid",
+        "Signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "CertificateThumbprint": "2485A7AFA98E178CB8F30C9838346B514AEA4769",
+        "LocalSHA256": "36B84DFA0EF9D3FF3549A7AD54D2A8032BD22C879219EE1A959137C4EF8786C4"
+      },
+      {
+        "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Microsoft.DXSDK.D3DX.9.29.952.3\\build\\native\\release\\bin\\x64\\D3DCompiler_43.dll",
+        "Status": "Valid",
+        "Signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "CertificateThumbprint": "2485A7AFA98E178CB8F30C9838346B514AEA4769",
+        "LocalSHA256": "FFEDB064ADC25328B24DCF145B04045A867A5574C931516D7845BABF2A08937F"
+      },
+      {
+        "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Microsoft.DXSDK.D3DX.9.29.952.3\\build\\native\\release\\bin\\x64\\d3dx10_43.dll",
+        "Status": "Valid",
+        "Signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "CertificateThumbprint": "2485A7AFA98E178CB8F30C9838346B514AEA4769",
+        "LocalSHA256": "B5F2E4D842C758FAE91323888ACE39328C47D9546231757F73831E2369AE58ED"
+      },
+      {
+        "Path": "F:\\RanOnline-Rebuild-20261024-01\\srcuf64bit\\ThirdParty\\Microsoft.DXSDK.D3DX.9.29.952.3\\build\\native\\release\\bin\\x64\\d3dx11_43.dll",
+        "Status": "Valid",
+        "Signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "CertificateThumbprint": "2485A7AFA98E178CB8F30C9838346B514AEA4769",
+        "LocalSHA256": "25814402CE1D74F198958AA38661242189B4E5D640177087D0BA0ECF65D19A44"
+      }
+    ],
+    "NuGetPackageSignatureVerified": false
+  },
+  "MinizipContainerCoreIsNotUsed": true,
+  "DeliberatelyUnextractedSymlinks": [
+    {
+      "Archive": "lua-5.0.tar.gz",
+      "Entry": "lua-5.0/etc/.exrc",
+      "Reason": "Reviewed upstream developer/test symlink deliberately NOT extracted"
+    },
+    {
+      "Archive": "lua-5.0.tar.gz",
+      "Entry": "lua-5.0/test/lua",
+      "Reason": "Reviewed upstream developer/test symlink deliberately NOT extracted"
+    },
+    {
+      "Archive": "lua-5.0.tar.gz",
+      "Entry": "lua-5.0/test/luac",
+      "Reason": "Reviewed upstream developer/test symlink deliberately NOT extracted"
+    }
+  ],
+  "LicensesRetainedInSourceDistributions": true,
+  "Licenses": {
+    "Minizip": "zlib plus Info-ZIP crypt notice",
+    "Zlib": "zlib",
+    "D3DX": "Microsoft package LICENSE/NOTICE; release DLL app-local redistribution unmodified only",
+    "Lzo": "GPL v2+; commercial license may be required for proprietary distribution",
+    "Lua": "MIT"
+  },
+  "NoSourceDChanges": true,
+  "NoDownloadedExecutablesRun": true
+}

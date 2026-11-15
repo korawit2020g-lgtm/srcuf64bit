@@ -1,0 +1,3 @@
+# Preserve the original byte encoding and line endings of legacy ANSI sources.
+# Diff detection remains automatic; checkout must not recode or normalize them.
+* -text

@@ -1,0 +1,8 @@
+#include "stdafx.h"
+#include "GLGaeaServer.h"
+#include "../Lib_Client/G-Logic/RanLife/RanLifeTownField.h"
+#include "../Lib_Client/G-Logic/GLContrlInvenMsg.h"
+#include "../Lib_Client/G-Logic/GLContrlPcMsg.h"
+#include "../Lib_Client/G-Logic/RanLife/RanLifeCommerceField.inl"
+#include "../Lib_Client/G-Logic/RanLife/RanLifeHunterStateField.inl"
+#include "../Lib_Client/G-Logic/RanLife/RanLifeSupplyField.inl"

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{C3B88659-228D-4175-A446-1A2BC0898D49}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>18.0.12106.202</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>F:\srcuf64bit\_Build\Release\BugTrap\BugTrap.lib;F:\srcuf64bit\_Build\Release\Lib_ClientUI\Lib_ClientUI.lib;F:\srcuf64bit\_Build\Release\Lib_Client\Lib_Client.lib;F:\srcuf64bit\_Build\Release\Lib_Engine\Lib_Engine.lib;F:\srcuf64bit\_Build\Release\Lib_Helper\Lib_Helper.lib;F:\srcuf64bit\_Build\Release\Lib_Network\Lib_Network.lib;..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9d.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb_debug.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)EditorSkinPieceProbe.exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <OmitFramePointers>true</OmitFramePointers>
+      <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <MinimalRebuild>true</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>F:\srcuf64bit\_Build\Release\BugTrap\BugTrap.lib;F:\srcuf64bit\_Build\Release\Lib_ClientUI\Lib_ClientUI.lib;F:\srcuf64bit\_Build\Release\Lib_Client\Lib_Client.lib;F:\srcuf64bit\_Build\Release\Lib_Engine\Lib_Engine.lib;F:\srcuf64bit\_Build\Release\Lib_Helper\Lib_Helper.lib;F:\srcuf64bit\_Build\Release\Lib_Network\Lib_Network.lib;..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)EditorSkinPieceProbe.exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)EditorSkinPieceProbe.pdb</ProgramDatabaseFile>
+      <MapFileName />
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="..\res\Icon_Tool.ico" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\dragitem.cur" />
+    <None Include="res\EditorSkinPiece.rc2" />
+    <None Include="res\EditorSkinPieceDoc.ico" />
+    <None Include="res\Toolbar.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EditorSkinPiece.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="EditorBar.cpp" />
+    <ClCompile Include="EditorSkinPiece.cpp" />
+    <ClCompile Include="EditorSkinPieceDoc.cpp" />
+    <ClCompile Include="EditorSkinPieceView.cpp" />
+    <ClCompile Include="EditorSkinPieceViewD3D.cpp" />
+    <ClCompile Include="Global.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="PageEff_00_Single.cpp" />
+    <ClCompile Include="PageEff_01_Blur.cpp" />
+    <ClCompile Include="PageEff_02_CloneBlur.cpp" />
+    <ClCompile Include="PageEff_04_Shock.cpp" />
+    <ClCompile Include="PageEff_06_Arrow.cpp" />
+    <ClCompile Include="PageEff_08_Level.cpp" />
+    <ClCompile Include="PageEff_10_Alpha.cpp" />
+    <ClCompile Include="PageEff_11_Neon.cpp" />
+    <ClCompile Include="PageEff_12_Mark.cpp" />
+    <ClCompile Include="PageEff_13_NoAlpha.cpp" />
+    <ClCompile Include="PageEff_14_Reflection2.cpp" />
+    <ClCompile Include="PageEff_15_Ambient.cpp" />
+    <ClCompile Include="PageEff_17_MultiTex.cpp" />
+    <ClCompile Include="PageEff_18_Ghosting.cpp" />
+    <ClCompile Include="PageEff_19_Specular2.cpp" />
+    <ClCompile Include="PageEff_20_Toon.cpp" />
+    <ClCompile Include="PageEff_21_TexDiff.cpp" />
+    <ClCompile Include="PageEff_22_Particle.cpp" />
+    <ClCompile Include="PageEff_23_BonePos.cpp" />
+    <ClCompile Include="PageEff_24_BoneList.cpp" />
+    <ClCompile Include="PageEff_25_UserColor.cpp" />
+    <ClCompile Include="PageEff_26_Normal.cpp" />
+    <ClCompile Include="PageEff_27_Line2Bone.cpp" />
+    <ClCompile Include="PageEff_28_AroundEff.cpp" />
+    <ClCompile Include="PageMain.cpp" />
+    <ClCompile Include="SelColorDlg.cpp" />
+    <ClCompile Include="SheetWithTab.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EditorBar.h" />
+    <ClInclude Include="EditorSkinPiece.h" />
+    <ClInclude Include="EditorSkinPieceDoc.h" />
+    <ClInclude Include="EditorSkinPieceView.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="PageEff_00_Single.h" />
+    <ClInclude Include="PageEff_01_Blur.h" />
+    <ClInclude Include="PageEff_02_CloneBlur.h" />
+    <ClInclude Include="PageEff_04_Shock.h" />
+    <ClInclude Include="PageEff_06_Arrow.h" />
+    <ClInclude Include="PageEff_08_Level.h" />
+    <ClInclude Include="PageEff_10_Alpha.h" />
+    <ClInclude Include="PageEff_11_Neon.h" />
+    <ClInclude Include="PageEff_12_Mark.h" />
+    <ClInclude Include="PageEff_13_NoAlpha.h" />
+    <ClInclude Include="PageEff_14_Reflection2.h" />
+    <ClInclude Include="PageEff_15_Ambient.h" />
+    <ClInclude Include="PageEff_17_MultiTex.h" />
+    <ClInclude Include="PageEff_18_Ghosting.h" />
+    <ClInclude Include="PageEff_19_Specular2.h" />
+    <ClInclude Include="PageEff_20_Toon.h" />
+    <ClInclude Include="PageEff_21_TexDiff.h" />
+    <ClInclude Include="PageEff_22_Particle.h" />
+    <ClInclude Include="PageEff_23_BonePos.h" />
+    <ClInclude Include="PageEff_24_BoneList.h" />
+    <ClInclude Include="PageEff_25_UserColor.h" />
+    <ClInclude Include="PageEff_26_Normal.h" />
+    <ClInclude Include="PageEff_27_Line2Bone.h" />
+    <ClInclude Include="PageEff_28_AroundEff.h" />
+    <ClInclude Include="PageMain.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SelColorDlg.h" />
+    <ClInclude Include="SheetWithTab.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="EditorSkinPiece.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

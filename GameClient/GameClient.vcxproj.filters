@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{164273d4-a6af-4487-8543-e12c3a445348}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{b742f160-eeb3-427f-a447-a791078dbc2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UFSafe">
+      <UniqueIdentifier>{dbf546da-133f-4f03-aba9-45dfab5762f4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GameClient.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\GameClient.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Icon_Game.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Icon_ClassicGame.ico" />
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GameClient.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameClient2.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameClientWnd.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameClientWndD3d.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Splash.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="UFSafe\UFSafeCore.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFAntiDebug.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFIntegrity.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFApiHookScan.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFAntiInject.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFReport.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\UFNtApi.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafe\Watchdog\UFGuardClient.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GameClient.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GameClient2.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GameClientWnd.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="Splash.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="UFSafe\UFSafe.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\UFSafeConfig.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\UFSafeInternal.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\UFNtApi.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\UFGuardedValue.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\UFModList.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\Watchdog\UFGuardClient.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafe\Watchdog\UFGuardShared.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

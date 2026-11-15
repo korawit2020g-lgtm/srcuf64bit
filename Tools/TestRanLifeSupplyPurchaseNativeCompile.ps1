@@ -1,0 +1,20 @@
+param([string]$Output='F:\srcuf64bit\test-results\SupplyPurchaseNativeCompile')
+$ErrorActionPreference='Stop';$taskRoot=Split-Path -Parent $PSScriptRoot
+if([IO.Path]::GetFullPath($taskRoot).TrimEnd('\') -ne 'F:\srcuf64bit' -or -not [IO.Path]::GetFullPath($Output).StartsWith('F:\srcuf64bit\',[StringComparison]::OrdinalIgnoreCase)){throw 'F-only native compile probe'}
+$taskVc='C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvarsall.bat'
+$taskProject=[xml][IO.File]::ReadAllText((Join-Path $taskRoot 'Lib_Client\Lib_Client.vcxproj'))
+$taskNs=[Xml.XmlNamespaceManager]::new($taskProject.NameTable);$taskNs.AddNamespace('p','http://schemas.microsoft.com/developer/msbuild/2003')
+$taskIncludes=$taskProject.SelectNodes('//p:ItemDefinitionGroup/p:ClCompile/p:AdditionalIncludeDirectories',$taskNs)[0].InnerText
+$taskSdk='C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0'
+$taskArguments=@('shared','um','ucrt','winrt')|ForEach-Object{'/I"'+(Join-Path $taskSdk $_)+'"'}
+foreach($taskInclude in $taskIncludes.Split(';')){if($taskInclude -and $taskInclude -notmatch '%\('){$taskArguments+='/I"'+[IO.Path]::GetFullPath((Join-Path (Join-Path $taskRoot 'Lib_Client') $taskInclude)).TrimEnd('\')+'"'}}
+foreach($taskArch in @('x64','x86')){
+ $taskDirectory=Join-Path $Output $taskArch;New-Item -ItemType Directory -Force -Path $taskDirectory|Out-Null
+ $taskCommand='call "{0}" {1} -vcvars_ver=14.50.35717 >nul && cl /nologo /c /EHsc /O2 /Gy /MD /W0 /DWIN32 /DNDEBUG /D_LIB /DKR_PARAM /D_AFXDLL /D_MBCS {2} "{3}" /Fo"{4}"' -f $taskVc,$taskArch,($taskArguments -join ' '),(Join-Path $taskRoot 'Tools\SupplyPurchaseNativeCompileProbe.cpp'),(Join-Path $taskDirectory 'Probe.obj')
+ $taskOutput=& cmd /d /s /c $taskCommand 2>&1;$taskExit=$LASTEXITCODE
+ $taskOutput|Set-Content -LiteralPath (Join-Path $taskDirectory 'compile.log') -Encoding utf8
+ $taskOutput|ForEach-Object{Write-Output $_}
+ if($taskExit -ne 0){throw ('Actual native preflight compile failed '+$taskArch)}
+ "PASS actual native purchase preflight /c $taskArch"
+}
+'No link, game server, SQL or native purchase execution.'

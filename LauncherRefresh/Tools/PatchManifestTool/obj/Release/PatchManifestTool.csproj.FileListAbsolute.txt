@@ -1,0 +1,5 @@
+D:\srcuf\LauncherRefresh\Tools\PatchManifestTool\bin\Release\PatchManifestTool.exe
+D:\srcuf\LauncherRefresh\Tools\PatchManifestTool\bin\Release\PatchManifestTool.pdb
+D:\srcuf\LauncherRefresh\Tools\PatchManifestTool\obj\Release\PatchManifestTool.csprojResolveAssemblyReference.cache
+D:\srcuf\LauncherRefresh\Tools\PatchManifestTool\obj\Release\PatchManifestTool.exe
+D:\srcuf\LauncherRefresh\Tools\PatchManifestTool\obj\Release\PatchManifestTool.pdb

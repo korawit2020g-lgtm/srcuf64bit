@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{CAF28A80-6511-4DA5-A270-3E7AD1A20BEB}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>18.0.12106.202</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)/_DBuildData/EditGenItem\</OutDir>
+    <IntDir>$(SolutionDir)/_DBuildData/EditGenItem\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(SolutionDir)=DX_Include;../MfcExLib/;../MfcExLib/ExLibs/;../enginelib/;../enginelib/Common;../enginelib/G-Logic;../enginelib/DxOctree;../enginelib/DxFrame;../RanClientLib/;../RanClientLib/G-Logic;../engineLib/Meshs;../enginelib/DxSound;../enginelib/DxEffect/Char;../enginelib/DxEffect/;../enginelib/DxEffect/Single;../enginelib/DxCommon;../enginelib/DxCommon9;$(SolutionDir)enginelib/DxEffect/EffAni;../netclientLib;$(SolutionDir)/=include;$(SolutionDir)/=TbbLib/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>version.lib;$(SolutionDir)/=DX_Lib\x86\dsound.lib;$(SolutionDir)/=DX_Lib\x86\dinput8.lib;$(SolutionDir)/=DX_Lib\x86\dxerr9.lib;$(SolutionDir)/=DX_Lib\x86\d3dx9.lib;$(SolutionDir)/=DX_Lib\x86\d3d9.lib;$(SolutionDir)/=DX_Lib\x86\d3dxof.lib;$(SolutionDir)/=DX_Lib\x86\dxguid.lib;winmm.lib;imm32.lib;$(SolutionDir)/=Library/dbghelp.lib;$(SolutionDir)/=Library/ggsrvlib.lib;$(SolutionDir)/=Library/lzo2.lib;$(SolutionDir)/=Library/vorbisfile_static.lib;$(SolutionDir)/=Library/ogg_static.lib;$(SolutionDir)/=TbbLib/lib/tbb.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)/_BinD/[Edit]ABF.exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\=DXInclude;../Lib_Engine/Utiles;../Lib_Engine/;../Lib_Engine/Common;../Lib_Engine/G-Logic;../Lib_Engine/DxOctree;../Lib_Engine/DxFrame;../Lib_Client/;../Lib_Client/G-Logic;../Lib_Engine/Meshs;../Lib_Engine/DxSound;../Lib_Engine/DxEffect/Char;../Lib_Engine/DxEffect/;../Lib_Engine/DxEffect/Single;../Lib_Engine/DxCommon;../Lib_Engine/DxCommon9;$(SolutionDir)Lib_Engine/DxEffect/EffAni;../Lib_Network;$(SolutionDir)/=include;$(SolutionDir)/=TbbLib/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\map_pdb\$(ProjectName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BugTrap\BugTrap.vcxproj">
+      <Project>{649f96c2-4f95-49f4-94ed-50affabb6a5e}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_ClientUI\Lib_ClientUI.vcxproj">
+      <Project>{07ce590d-8516-4147-87d1-8e1ccd79e73e}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Client\Lib_Client.vcxproj">
+      <Project>{48c5f730-9c88-401b-bd25-6f2c100b5064}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Engine\Lib_Engine.vcxproj">
+      <Project>{27341a10-337a-4cc7-874d-e55fed7f6969}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Helper\Lib_Helper.vcxproj">
+      <Project>{fc0c5787-acbd-4dad-8aed-f327af24fd07}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Network\Lib_Network.vcxproj">
+      <Project>{4a8f6fca-ebcd-476a-8a27-023178ea2f73}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="EditGenItem.cpp" />
+    <ClCompile Include="EditGenItemDlg.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EditGenItem.h" />
+    <ClInclude Include="EditGenItemDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\res\basic_tool.ico" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\EditGenItem.ico" />
+    <None Include="res\EditGenItem.rc2" />
+    <None Include="res\manifest.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EditGenItem.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="res\manifest.xml" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="EditGenItem.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

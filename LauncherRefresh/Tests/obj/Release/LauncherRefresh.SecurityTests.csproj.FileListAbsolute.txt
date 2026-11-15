@@ -1,0 +1,5 @@
+D:\srcuf\LauncherRefresh\Tests\bin\Release\LauncherRefresh.SecurityTests.exe
+D:\srcuf\LauncherRefresh\Tests\bin\Release\LauncherRefresh.SecurityTests.pdb
+D:\srcuf\LauncherRefresh\Tests\obj\Release\LauncherRefresh.SecurityTests.csprojResolveAssemblyReference.cache
+D:\srcuf\LauncherRefresh\Tests\obj\Release\LauncherRefresh.SecurityTests.exe
+D:\srcuf\LauncherRefresh\Tests\obj\Release\LauncherRefresh.SecurityTests.pdb

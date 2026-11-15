@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildThisFileDirectory)RanLifeIsolatedBuild.targets" />
+  <!-- Keep unchanged M5.9 objects with their original stdafx.obj. The six
+       selected durable-mode translation units compile without a new PCH. -->
+  <ItemDefinitionGroup Condition="'$(Platform)' == 'x64' And ('$(MSBuildProjectName)' == 'Lib_Client' Or '$(MSBuildProjectName)' == 'Lib_Network')">
+    <ClCompile><PrecompiledHeader>NotUsing</PrecompiledHeader></ClCompile>
+  </ItemDefinitionGroup>
+</Project>

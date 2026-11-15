@@ -1,0 +1,2592 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>{03364d96-0269-447a-8c8e-14a0482a40e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\Lua">
+      <UniqueIdentifier>{10d5f517-2a55-46fe-8781-51bf6144a5b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\ByteCrypt">
+      <UniqueIdentifier>{1ec6f524-9579-4fa7-bdd5-8ba14f184d37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\XMLEncrypt">
+      <UniqueIdentifier>{28d69ae0-7fb9-4137-b512-46d519a17045}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxCommon">
+      <UniqueIdentifier>{9d48c74d-e371-4df4-9790-47f19aa5c20b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxCommon9">
+      <UniqueIdentifier>{cc2a85e5-aaa4-4dbf-b3bc-66fd4cd4ba6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect">
+      <UniqueIdentifier>{9c165081-de43-416f-b537-c98340a8ef48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffAni">
+      <UniqueIdentifier>{5d576b95-be2d-430e-91e7-092e4e672417}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffChar">
+      <UniqueIdentifier>{bfe3b13f-bb13-48c9-bdf4-43c1de2531b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffChar\DxEffCharData">
+      <UniqueIdentifier>{adb68ab9-1f45-4c74-af54-4cb007c2182c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffChar\DxEffSelfEffect">
+      <UniqueIdentifier>{83da2dfd-7cb4-430b-b9f4-57db089ca7a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffKeep">
+      <UniqueIdentifier>{b71bbc88-167f-451d-9ed6-f8f787eed2ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\EffProj">
+      <UniqueIdentifier>{08dd4837-9bd3-4dbd-946d-b32b6f64e44a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\Frame">
+      <UniqueIdentifier>{3cef2ac3-97c8-499d-920f-d25ef0a26080}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\Mesh">
+      <UniqueIdentifier>{9d00b2d0-a7f9-49b1-8662-c324d7146d25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\Mesh\DxTexEff">
+      <UniqueIdentifier>{99b00329-5de4-4577-a805-312202874241}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\Shader">
+      <UniqueIdentifier>{0f8865c7-1e38-47d2-ae48-b14980ab6cd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxEffect\Single">
+      <UniqueIdentifier>{7f0aaf6e-4d1d-420a-ac9b-86b573c18190}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxLand">
+      <UniqueIdentifier>{cfdf9e09-98f4-4cfb-b83c-1544a4646f8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs">
+      <UniqueIdentifier>{d94e6cd9-b01f-474a-91c9-470a8df00c99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\FrameMesh">
+      <UniqueIdentifier>{6dcd4182-bddb-4954-8305-1b99a9d0af4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh">
+      <UniqueIdentifier>{4777f9c6-46ec-4da4-9b8b-3503f8cf61a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinMesh9">
+      <UniqueIdentifier>{f9e0ef85-5433-4325-9dbe-02d2873f65b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinChar">
+      <UniqueIdentifier>{0e614468-d3c5-4c2b-a581-f31b3d0ead2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\SAnimation">
+      <UniqueIdentifier>{69d65800-4745-41a6-b3ad-8b90e4bb9c0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\SAnimation\SAnimationInfo">
+      <UniqueIdentifier>{ce234c47-9a57-404a-a700-a84ea8a53848}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinPiece">
+      <UniqueIdentifier>{d5d47243-b7af-4900-94ac-3d6298a47ffa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinPiece\STrace">
+      <UniqueIdentifier>{8c8c4008-9329-4c26-adc6-cadb40e69b0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinPiece\MaterialPiece">
+      <UniqueIdentifier>{3855a159-c09a-4dfe-9ff4-4b339f3a7719}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxSkinPiece\DxUserSlot">
+      <UniqueIdentifier>{bf8ab912-d604-4953-bbbc-cac56d228f29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxAttBone">
+      <UniqueIdentifier>{2b96aba7-758e-4b3e-a7a2-ae0604c7aae0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxAttBone\DxAttBoneData">
+      <UniqueIdentifier>{b821dd48-2e6c-4f5c-b312-27fbf995feb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxAttBone\DxAttBoneLink">
+      <UniqueIdentifier>{3387b1f0-8a46-43fe-ba05-431e079c6718}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxVehicle">
+      <UniqueIdentifier>{ed6fc18f-f9f7-4647-9ca4-ea5fe638e89a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxMeshs\SkinMesh\DxVehicle\DxVehicleData">
+      <UniqueIdentifier>{a628eb1a-5d25-421e-860d-a1e0733e2b62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxSound">
+      <UniqueIdentifier>{1ac73349-9915-4f8a-82e6-ec83096cad89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxTools">
+      <UniqueIdentifier>{f5ebc4f3-7bd7-4945-bb11-2d46598dc53f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxTools\OCTree">
+      <UniqueIdentifier>{6ddefcf6-7b46-4dda-8adb-b29b3d5464b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxTools\MemoryTexture">
+      <UniqueIdentifier>{c2d74650-6e16-40d9-8c0d-74321afc7bf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DxTools\MemoryXFile">
+      <UniqueIdentifier>{b7b25d8e-9960-4cf2-9597-eede0ce75559}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic">
+      <UniqueIdentifier>{398de9b5-2cfa-4964-bcfe-350b07ee8749}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface">
+      <UniqueIdentifier>{cc4a3efb-843c-4c2f-8d5c-9893b442f3ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\Cursor">
+      <UniqueIdentifier>{16e591f1-8afa-4009-a3a0-36dc2b2574ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\GameTextLoader">
+      <UniqueIdentifier>{6211f444-fb39-423f-b027-db55c8de306c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\InterfaceCfg">
+      <UniqueIdentifier>{715417a7-081b-4a01-a19d-ac271a8f64d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\PositionKeeper">
+      <UniqueIdentifier>{3686b789-44c2-42d9-9bcb-4e55df8bbb9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\RanXML">
+      <UniqueIdentifier>{fab8bb95-85fd-41c5-9b54-f2e79f4447ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\tinyxml">
+      <UniqueIdentifier>{ae50a0d1-abcc-4372-9264-fb7a0f31f5e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIControl">
+      <UniqueIdentifier>{d9dbf5c1-2024-4fb7-b2f9-c5e48d9db6f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIControlContainer">
+      <UniqueIdentifier>{4bc54591-1c47-49b5-ba0a-00f4e81ff0c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIControlDefine">
+      <UniqueIdentifier>{b72276e4-94e3-48f9-a95f-ba16cd139a5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIControlMessage">
+      <UniqueIdentifier>{b3c3a4e8-6809-40c2-b111-9c4ce3c61a9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIDebugSet">
+      <UniqueIdentifier>{28c0505b-7663-48fe-9dba-f01e7317bd2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIFocusContainer">
+      <UniqueIdentifier>{f7bb835d-e905-4002-8dfe-027dcd8b4e53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIGroup">
+      <UniqueIdentifier>{3e67afe6-c30c-4183-bf16-d51eac474a39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIKeyCheck">
+      <UniqueIdentifier>{36496ef9-0faa-43b2-a412-3f631e03fc61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIMan">
+      <UniqueIdentifier>{61478e03-8330-4a87-816b-252989d52095}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIMessageQueue">
+      <UniqueIdentifier>{e8612ea7-9d27-4f84-9851-b167c18d3ff7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UIRenderQueue">
+      <UniqueIdentifier>{792d7e8a-e952-4bc7-bb02-38d4f2797d77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\UITextUtil">
+      <UniqueIdentifier>{26a2e2fb-2889-4568-939f-da197a1dd8e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\ListXML">
+      <UniqueIdentifier>{0442d031-d305-49d3-91c2-68d56ad14f08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\BasicButtonText">
+      <UniqueIdentifier>{f65fe4f9-a622-43c9-bc71-d5ce6e50f677}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUInterface\BasicButtonRadio">
+      <UniqueIdentifier>{6f680e45-b8b5-4564-ab73-01d301bac6d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Hash">
+      <UniqueIdentifier>{f36e1cfa-862e-4c66-9fe1-d6297c58fd09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NaviMesh">
+      <UniqueIdentifier>{afa143a3-1601-4994-8e6a-e046c55e7832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TextTexture">
+      <UniqueIdentifier>{c7f4d61f-3512-4060-9623-836e66bbc65f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{55c89599-5626-4fe7-8786-b698685e7ed0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utils\RANPARAM">
+      <UniqueIdentifier>{b0a7f5f7-917e-441e-88be-154e5cdb0f2e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Common\basestream.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\BaseString.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\BugTrapStr.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\ByteStream.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\CFileFind.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\charset.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\CList.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\cmacro.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\CMemPool.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\CommonWeb.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\CompByte.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\creportfiles.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\DoubleBuffering.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\DXInputString.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\gassert.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\gltexfile.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\IMEEdit.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\IniLoader.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\Method.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\profile.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\Rijndael.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\seqrandom.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\SerialFile.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\SerialMemory.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\SFileSystem.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\SHA.H">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\StlFunctions.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\StringFile.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\StringFormat.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\StringMemory.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\StringUtils.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\SUBPATH.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\Unzipper.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\lua_tinker.h">
+      <Filter>Common\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\ByteCrypt.h">
+      <Filter>Common\ByteCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\ByteCryptDef.h">
+      <Filter>Common\ByteCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\ByteCryptDefVer1.h">
+      <Filter>Common\ByteCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\ByteCryptDefVer2.h">
+      <Filter>Common\ByteCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="Common\XMLEncrypt.h">
+      <Filter>Common\XMLEncrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="dxframe\d3dapp.h">
+      <Filter>DxCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="dxframe\dsutil.h">
+      <Filter>DxCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="dxframe\dxutil.h">
+      <Filter>DxCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="dxframe\xrmxftmpl.h">
+      <Filter>DxCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\dxstdafx.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\DXUT.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\DXUTenum.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\DXUTgui.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\DXUTMesh.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\DXUTmisc.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon9\getdxver.h">
+      <Filter>DxCommon9</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectMan.h">
+      <Filter>DxEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxLoadShader.h">
+      <Filter>DxEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\ShaderConstant.h">
+      <Filter>DxEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAni.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAniFaceOff.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAniGhosting.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAniPlayer.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAniSingle.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffAni\DxEffAniTrace.h">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffChar.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharAlpha.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharAmbient.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharAroundEff.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharArrow.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharAttribute.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharBlur.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharBoneListEff.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharBonePosEff.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharCloneBlur.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharDot3.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharDust.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharEmit.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharGhosting.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharLevel.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharLine2BoneEff.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharMark.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharMultiTex.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharNeon.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharNoAlpha.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharNormal.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharParticle.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharReflection2.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharShock.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharSingle.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharSpecular.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharSpecular2.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharTexDiff.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharToon.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharUserColor.h">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffCharData.h">
+      <Filter>DxEffect\EffChar\DxEffCharData</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Char\DxEffSelfEffect.h">
+      <Filter>DxEffect\EffChar\DxEffSelfEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffKeep\DxEffKeep.h">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffKeep\DxEffKeepCTColor.h">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffKeep\DxEffKeepCTEdge.h">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffKeep\DxEffKeepCTShade.h">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffKeep\DxEffKeepPlayer.h">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffProj\DxEffProj.h">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffProj\DxEffProjGetItem.h">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\EffProj\DxEffProjSpeed.h">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectCloth.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectDefine.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectDot3.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectFrame.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectFur.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectGlow.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectGrass.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectLightMap.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectMultiTex.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectNature.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectNeon.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectRainDrop.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectReflect.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectRender.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectRenderState.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectRiver.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectShadow.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectShadowLow.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectSpecReflect.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectSpecular.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectSpecular2.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectSpore.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectTiling.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectToon.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectWater.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectWater2.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxEffectWaterLight.h">
+      <Filter>DxEffect\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxFrameAni.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxFrameAniMan.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxMapBlend.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxMapEditMan.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPiece.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceContainer.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceEff.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceEffMan.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceManager.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceMorph.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceStaticAni.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxPieceTexEff.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxStaticMesh.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxStaticMeshThread.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxStaticPisMan.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTextureEff.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTextureEffMan.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\TextureSetDXT.h">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEff.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffDiffuse.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffFlowUV.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffMan.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffRotate.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffSpecular.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\DxTexEffVisualMaterial.h">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectBlurSys.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectCamera.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectDecal.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectGround.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectLighting.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectMesh.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectMoveRotate.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectMoveTarget.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectParticleSys.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectPointLight.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectSequence.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectSingleType.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectSkinMesh.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectTargetInfluence.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffectWave.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffExtra.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffGroupPlayer.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffMemPool.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffSingle.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffSingleMan.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxEffect\Single\DxEffSinglePropGMan.h">
+      <Filter>DxEffect\Single</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\CollisionContainer.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\CollisionMap.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\CollisionMapCell.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxLandDef.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DXLANDEFF.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxLandGateMan.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxLandMan.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DXLANDSKINOBJ.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxOctree.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxOctreeMesh.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="DxOctree\DxSetLandMan.h">
+      <Filter>DxLand</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAniKeys.h">
+      <Filter>DxMeshs</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxDecal.h">
+      <Filter>DxMeshs</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxMaterial.h">
+      <Filter>DxMeshs</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSimpleMeshMan.h">
+      <Filter>DxMeshs</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAnimationManager.h">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxFrameMesh.h">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxReplaceContainer.h">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAniBoneScale.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxBoneCollector.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxCharPart.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxMaterialHLSL.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinAniControl.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinAniMan.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinDefine.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinEffResult.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinMeshMan.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinObject.h">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinMesh9.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinMesh9_NORMAL.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinMeshContainer9.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinVB_ATT.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSMeshDATA.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\NsSMeshSceneGraph.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinChar.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinCharData.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinDataDummy.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\SAnimation.h">
+      <Filter>DxMeshs\SkinMesh\SAnimation</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\SAnimationInfo.h">
+      <Filter>DxMeshs\SkinMesh\SAnimation\SAnimationInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxPieceDefine.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinPieceContainer.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSTrace.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\STrace</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxSkinPieceMaterial.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\MaterialPiece</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxUserSlot.h">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\DxUserSlot</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAttBone.h">
+      <Filter>DxMeshs\SkinMesh\DxAttBone</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAttBoneRender.h">
+      <Filter>DxMeshs\SkinMesh\DxAttBone</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAttBoneData.h">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneData</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxAttBoneLink.h">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneLink</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxVehicle.h">
+      <Filter>DxMeshs\SkinMesh\DxVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="Meshs\DxVehicleData.h">
+      <Filter>DxMeshs\SkinMesh\DxVehicle\DxVehicleData</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\BgmSound.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\BgmSoundData.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\CharacterSound.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\DxSoundLib.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\DxSoundMan.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\MovableSound.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\StaticSoundMan.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxSound\SuperSound.h">
+      <Filter>DxSound</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\Collision.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\d3dfont.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\D3DFontX.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DebugSet.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxBackUpRendTarget.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxCamAniMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxClubMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxCubeMap.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxCursor.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxCustomTypes.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxDamper.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxDynamicVB.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxEditBox.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxEditMat.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxEffToTexMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxEnvironment.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxFogMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxFontMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxGlowMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxGrapUtils.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxInputDevice.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxLightMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxMeshTexMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxMethods.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxObject.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxObjectMRS.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxPhysical.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxPostProcess.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxQUADTree.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxRenderStates.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSequenceUV.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxShadowMap.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSkyBase.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSkyCloud.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSkyMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSpring.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxSurfaceTex.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxVertexFVF.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxViewPort.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxWeatherMan.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\DxWind.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\EditMeshs.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\GammaControl.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\MatrixDecompose.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\NsCollisionMap.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\NsOptimizeMesh.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\ScanCode.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\TextureManager.h">
+      <Filter>DxTools</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\NsOCTree.h">
+      <Filter>DxTools\OCTree</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\MemoryTexture.h">
+      <Filter>DxTools\MemoryTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="DxCommon\MemoryXFile.h">
+      <Filter>DxTools\MemoryXFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\DxConsoleMsg.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\DxMsgProcessor.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\DxMsgServer.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLActiveMap.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowTracer.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLDBMan.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLDefine.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLList.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLogic.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPeriod.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuadTree.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\Cursor.h">
+      <Filter>GUInterface\Cursor</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\GameTextLoader.h">
+      <Filter>GUInterface\GameTextLoader</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\InterfaceCfg.h">
+      <Filter>GUInterface\InterfaceCfg</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\InterfaceCfgXml.h">
+      <Filter>GUInterface\InterfaceCfg</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\PositionKeeper.h">
+      <Filter>GUInterface\PositionKeeper</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\RanXML.h">
+      <Filter>GUInterface\RanXML</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\RanXMLParser.h">
+      <Filter>GUInterface\RanXML</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\tinyxml.h">
+      <Filter>GUInterface\tinyxml</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\NSGUI.h">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIControl.h">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIControlContainer.h">
+      <Filter>GUInterface\UIControlContainer</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIControlDefine.h">
+      <Filter>GUInterface\UIControlDefine</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIDataType.h">
+      <Filter>GUInterface\UIControlDefine</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIControlMessage.h">
+      <Filter>GUInterface\UIControlMessage</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIDebugSet.h">
+      <Filter>GUInterface\UIDebugSet</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIFocusContainer.h">
+      <Filter>GUInterface\UIFocusContainer</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIGroup.h">
+      <Filter>GUInterface\UIGroup</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIKeyCheck.h">
+      <Filter>GUInterface\UIKeyCheck</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIMan.h">
+      <Filter>GUInterface\UIMan</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIMessageQueue.h">
+      <Filter>GUInterface\UIMessageQueue</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UIRenderQueue.h">
+      <Filter>GUInterface\UIRenderQueue</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\UITextUtil.h">
+      <Filter>GUInterface\UITextUtil</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\ListXML.h">
+      <Filter>GUInterface\ListXML</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\BasicButtonText.h">
+      <Filter>GUInterface\BasicButtonText</Filter>
+    </ClInclude>
+    <ClInclude Include="GUInterface\BasicButtonRadio.h">
+      <Filter>GUInterface\BasicButtonRadio</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\CHash.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\Common.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\CRC32.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\gosthash.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\HashCommon.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\md2.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\md4.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\md5.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\MD52.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\sha1.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="Hash\sha2.h">
+      <Filter>Hash</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\actor.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\line2d.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\navigationcell.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\navigationheap.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\navigationmesh.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\navigationpath.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\Navigations.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="NaviMesh\plane.h">
+      <Filter>NaviMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextColor.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextGroup.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextNode.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextObject.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextTexture.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextTexture16.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextTexture32.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="TextTexture\TextUtil.h">
+      <Filter>TextTexture</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\BlockProg.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\CrashFileNames.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\DaumGameParameter.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\ExceptionHandler.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\FunctionStackTrace.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\GetWinVer.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\HPro.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\MinBugTrap.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\MiniVersion.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\RanFilter.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\RegFunction.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\SimpleProcessAPI.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\Slangfilter.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\SoundSourceMan.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\webbrowser2.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\RANPARAM.h">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClInclude>
+    <ClInclude Include="Crypt.h" />
+    <ClInclude Include="DxResponseMan.h" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Common\BaseString.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\BugTrapStr.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\ByteStream.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\CFileFind.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\charset.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\CommonWeb.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\CompByte.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\creportfiles.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\DoubleBuffering.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\DXInputString.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\gassert.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\gltexfile.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\IMEEdit.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\IniLoader.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\Method.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\profile.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\Rijndael.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\seqrandom.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\SerialFile.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\SerialMemory.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\SFileSystem.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\SHA.CPP">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\StringFile.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\StringFormat.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\StringMemory.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\StringUtils.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\SUBPATH.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\Unzipper.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\lua_tinker.cpp">
+      <Filter>Common\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\ByteCrypt.cpp">
+      <Filter>Common\ByteCrypt</Filter>
+    </ClCompile>
+    <ClCompile Include="Common\XMLEncrypt.cpp">
+      <Filter>Common\XMLEncrypt</Filter>
+    </ClCompile>
+    <ClCompile Include="dxframe\d3dapp.cpp">
+      <Filter>DxCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="dxframe\dsutil.cpp">
+      <Filter>DxCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="dxframe\dxutil.cpp">
+      <Filter>DxCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="dxframe\xrmxftmpl.cpp">
+      <Filter>DxCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\dxstdafx.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\DXUT.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\DXUTenum.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\DXUTgui.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\DXUTMesh.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\DXUTmisc.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon9\getdxver.cpp">
+      <Filter>DxCommon9</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectMan.cpp">
+      <Filter>DxEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxLoadShader.cpp">
+      <Filter>DxEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAni.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAniFaceOff.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAniGhosting.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAniPlayer.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAniSingle.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffAni\DxEffAniTrace.cpp">
+      <Filter>DxEffect\EffAni</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffChar.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharAlpha.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharAmbient.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharAroundEff.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharArrow.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharAttribute.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharBlur.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharBoneListEff.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharBonePosEff.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharCloneBlur.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharDot3.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharDust.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharEmit.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharGhosting.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharLevel.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharLine2BoneEff.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharMark.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharMultiTex.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharNeon.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharNoAlpha.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharNormal.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharParticle.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharReflection2.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharShock.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharSingle.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharSpecular.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharSpecular2.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharTexDiff.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharToon.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharUserColor.cpp">
+      <Filter>DxEffect\EffChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharData.cpp">
+      <Filter>DxEffect\EffChar\DxEffCharData</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffCharData2.cpp">
+      <Filter>DxEffect\EffChar\DxEffCharData</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Char\DxEffSelfEffect.cpp">
+      <Filter>DxEffect\EffChar\DxEffSelfEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffKeep\DxEffKeep.cpp">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffKeep\DxEffKeepCTColor.cpp">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffKeep\DxEffKeepCTEdge.cpp">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffKeep\DxEffKeepCTShade.cpp">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffKeep\DxEffKeepPlayer.cpp">
+      <Filter>DxEffect\EffKeep</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffProj\DxEffProj.cpp">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffProj\DxEffProjGetItem.cpp">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\EffProj\DxEffProjSpeed.cpp">
+      <Filter>DxEffect\EffProj</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectCloth.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectDot3.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectFrameSaveLoad.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectFrameSetSaveLoad.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectFur.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectGlow.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectGrass.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectLightMap.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectMultiTex.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectNature.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectNeon.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRainDrop.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRainDropEx.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRainDropFireFly.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectReflect.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectReflectEX.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRenderState.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRiver.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRiverDraw.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRiverEX.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectRiverRainDrop.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadow.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadowDraw.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadowEX.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadowLow.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadowLowDraw.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectShadowStatic.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectSpecReflect.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectSpecular.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectSpecular2.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectSpore.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectTiling.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectTilingEX.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectTilingSaveLoad.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectToon.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectWater.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectWater2.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxEffectWaterLight.cpp">
+      <Filter>DxEffect\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxFrameAni.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxFrameAniMan.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapBlend.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapBlendSaveLoad.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditMan.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManEx.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManGrid.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManHeight.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManSaveLoad.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManThread.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxMapEditManTile.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPiece.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPiece2.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceContainer.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceEff.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceEffMan.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceManager.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceMorph.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceStaticAni.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxPieceTexEff.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxStaticMesh.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxStaticMeshThread.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxStaticPisMan.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxStaticPisManEX.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxStaticPisManThread.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTextureEff.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTextureEffDraw.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTextureEffMan.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\TextureSetDXT.cpp">
+      <Filter>DxEffect\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEff.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffDiffuse.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffFlowUV.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffMan.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffRotate.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffSpecular.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffVisualMaterial.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxTexEffVisualMaterial2.cpp">
+      <Filter>DxEffect\Mesh\DxTexEff</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderBump.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderDefault.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderDot3.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderFur.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderRain.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderReflect.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderReflection.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderShadow.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderSpecular.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderStreamSource.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\DxShaderToon.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\PossasiHLSL.cpp">
+      <Filter>DxEffect\Shader</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectBlurSys.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectCamera.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectDecal.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectGround.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectLighting.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectMesh.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectMeshPROP.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectMoveRotate.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectMoveTarget.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectParticleSys.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectParticleSysDraw.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectParticleSysPROP.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectParticleSysVer.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectPointLight.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectSequence.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectSkinMesh.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectTargetInfluence.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffectWave.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffExtra.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffGroupPlayer.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffMemPool.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffSingle.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffSingleMan.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffSinglePropGMan.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxEffect\Single\DxEffSinglePropGManSaveLoad.cpp">
+      <Filter>DxEffect\Single</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\CollisionContainer.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\CollisionMap.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\CollisionMapCell.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\CollisionMapTree.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxLandDef.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DXLANDEFF.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxLandGateMan.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxLandMan.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxLandManSaveLoad.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DXLANDSKINOBJ.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctree.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeBoxCreate.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeBoxRegion.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeCollision.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeMesh.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeMeshSaveLoad.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxOctreeSaveLoad.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="DxOctree\DxSetLandMan.cpp">
+      <Filter>DxLand</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxDecal.cpp">
+      <Filter>DxMeshs</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxMaterial.cpp">
+      <Filter>DxMeshs</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSimpleMeshMan.cpp">
+      <Filter>DxMeshs</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAnimationManager.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAnimationManagerSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAnimationManagerSetSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAnimationSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMesh.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshCollision.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshDraw.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshExtr.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshMethod.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshSetSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameMeshToOctree.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxFrameSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxMeshesSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxReplaceContainer.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxReplaceContainerSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxReplaceContainerSetSaveLoad.cpp">
+      <Filter>DxMeshs\FrameMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAniBoneScale.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxBoneCollector.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxCharPart.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxMaterialHLSL.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinAniControl.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinAniMan.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinAniManSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinAniManThread.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMeshMan.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinObject.cpp">
+      <Filter>DxMeshs\SkinMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMesh9.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMesh9_NORMAL.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMeshCartoon.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMeshContainer9.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMeshDraw9.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinMeshLoad9.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinVB_ATT.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSMeshContainerLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSMeshContainerLOD.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSMeshContainerToon.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSMeshDATA.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\NsSMeshSceneGraph.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinMesh9</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinChar.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinCharData.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinCharDataSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinDataDummy.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinChar</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\SAnimation.cpp">
+      <Filter>DxMeshs\SkinMesh\SAnimation</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\SAnimationSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\SAnimation</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\SAnimationInfo.cpp">
+      <Filter>DxMeshs\SkinMesh\SAnimation\SAnimationInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\SAnimationInfoSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\SAnimation\SAnimationInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxPieceDefine.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinPieceContainer.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinPieceSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSTrace.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\STrace</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxSkinPieceMaterial.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\MaterialPiece</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxUserSlot.cpp">
+      <Filter>DxMeshs\SkinMesh\DxSkinPiece\DxUserSlot</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBone.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBoneRender.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBoneData.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneData</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBoneDataSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneData</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBoneLink.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneLink</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxAttBoneLinkSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxAttBone\DxAttBoneLink</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxVehicle.cpp">
+      <Filter>DxMeshs\SkinMesh\DxVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxVehicleData.cpp">
+      <Filter>DxMeshs\SkinMesh\DxVehicle\DxVehicleData</Filter>
+    </ClCompile>
+    <ClCompile Include="Meshs\DxVehicleDataSaveLoad.cpp">
+      <Filter>DxMeshs\SkinMesh\DxVehicle\DxVehicleData</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\BgmSound.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\BgmSoundData.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\BgmSoundEx.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\CharacterSound.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\DxSoundLib.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\DxSoundMan.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\MovableSound.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\StaticSoundMan.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\StaticSoundManEx.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxSound\SuperSound.cpp">
+      <Filter>DxSound</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\Collision.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\CollisionAABBTree.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\d3dfont.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\D3DFontX.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DebugSet.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxBackUpRendTarget.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxCamAniMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxClubMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxCubeMap.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxCursor.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxCustomTypes.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxDynamicVB.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxEditBox.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxEditMat.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxEffToTexMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxEnvironment.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxFogMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxFontMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxGlowMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxGrapUtils.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxInputDevice.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxLightMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxLightManSetSaveLoad.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxMeshTexMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxMethods.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxObjectMRS.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxObjectMRS_MOVE.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxObjectMRS_ROTATE.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxObjectMRS_SCALE.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxPhysical.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxPostProcess.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxQUADTree.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxRenderStates.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSequenceUV.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxShadowMap.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyBase.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyCloud.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyManDayNight.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyManEtc.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSkyManEx.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxSurfaceTex.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxViewPort.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxViewPortSetCamera.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxWeatherMan.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxWeatherManEx.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\DxWeatherManSnow.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\EditMeshs.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\GammaControl.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\MatrixDecompose.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\NsCollisionMap.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\NsOptimizeMesh.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\TextureManager.cpp">
+      <Filter>DxTools</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\NsOCTree.cpp">
+      <Filter>DxTools\OCTree</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\NsOCTreeSaveLoad.cpp">
+      <Filter>DxTools\OCTree</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\NsOCTreeSaveLoad2.cpp">
+      <Filter>DxTools\OCTree</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\MemoryTexture.cpp">
+      <Filter>DxTools\MemoryTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="DxCommon\MemoryXFile.cpp">
+      <Filter>DxTools\MemoryXFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLDefine.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogic.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPeriod.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuadTree.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\Cursor.cpp">
+      <Filter>GUInterface\Cursor</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\GameTextLoader.cpp">
+      <Filter>GUInterface\GameTextLoader</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\InterfaceCfg.cpp">
+      <Filter>GUInterface\InterfaceCfg</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\InterfaceCfgXml.cpp">
+      <Filter>GUInterface\InterfaceCfg</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\PositionKeeper.cpp">
+      <Filter>GUInterface\PositionKeeper</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\RanXML.cpp">
+      <Filter>GUInterface\RanXML</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\RanXMLParser.cpp">
+      <Filter>GUInterface\RanXML</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\tinyxml.cpp">
+      <Filter>GUInterface\tinyxml</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\tinyxmlerror.cpp">
+      <Filter>GUInterface\tinyxml</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\tinyxmlparser.cpp">
+      <Filter>GUInterface\tinyxml</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\NSGUI.cpp">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControl.cpp">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControlEx.cpp">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControlUpdate.cpp">
+      <Filter>GUInterface\UIControl</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControlContainer.cpp">
+      <Filter>GUInterface\UIControlContainer</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControlDefine.cpp">
+      <Filter>GUInterface\UIControlDefine</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIControlMessage.cpp">
+      <Filter>GUInterface\UIControlMessage</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIDebugSet.cpp">
+      <Filter>GUInterface\UIDebugSet</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIFocusContainer.cpp">
+      <Filter>GUInterface\UIFocusContainer</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIGroup.cpp">
+      <Filter>GUInterface\UIGroup</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIGroupBasic.cpp">
+      <Filter>GUInterface\UIGroup</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIGroupParentFunc.cpp">
+      <Filter>GUInterface\UIGroup</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIKeyCheck.cpp">
+      <Filter>GUInterface\UIKeyCheck</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIMan.cpp">
+      <Filter>GUInterface\UIMan</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIManBasic.cpp">
+      <Filter>GUInterface\UIMan</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIMessageQueue.cpp">
+      <Filter>GUInterface\UIMessageQueue</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UIRenderQueue.cpp">
+      <Filter>GUInterface\UIRenderQueue</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\UITextUtil.cpp">
+      <Filter>GUInterface\UITextUtil</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\ListXML.cpp">
+      <Filter>GUInterface\ListXML</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\BasicButtonText.cpp">
+      <Filter>GUInterface\BasicButtonText</Filter>
+    </ClCompile>
+    <ClCompile Include="GUInterface\BasicButtonRadio.cpp">
+      <Filter>GUInterface\BasicButtonRadio</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\CHash.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\CRC32.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\gosthash.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\md2.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\md4.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\md5.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\MD52.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\sha1.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="Hash\sha2.cpp">
+      <Filter>Hash</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\actor.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\navagationtree.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\navigationcell.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\navigationmesh.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\Navigations.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\NavigationSaveLoad.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="NaviMesh\playpen.cpp">
+      <Filter>NaviMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextColor.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextGroup.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextNode.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextObject.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextTexture.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextTexture16.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextTexture32.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="TextTexture\TextUtil.cpp">
+      <Filter>TextTexture</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\BlockProg.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\DaumGameParameter.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\ExceptionHandler.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\GetWinVer.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\HPro.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\MinBugTrap.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\MiniVersion.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RanFilter.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RegFunction.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\SimpleProcessAPI.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\Slangfilter.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\SoundSourceMan.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\webbrowser2.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RANPARAM.cpp">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RANPARAM_FEATURE.cpp">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RANPARAM_MAIN.cpp">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RANPARAM_OPTION.cpp">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\RANPARAM_PROFILE.cpp">
+      <Filter>Utils\RANPARAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Crypt.cpp" />
+    <ClCompile Include="DxResponseMan.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Readme.txt" />
+  </ItemGroup>
+</Project>

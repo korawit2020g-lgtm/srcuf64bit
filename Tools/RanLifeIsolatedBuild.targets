@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutDir>$(RanLifeOutputRoot)\Build\$(ProjectName)\</OutDir>
+    <IntDir>$(RanLifeOutputRoot)\Build\$(ProjectName)\obj\</IntDir>
+    <TargetPath>$(OutDir)$(TargetName)$(TargetExt)</TargetPath>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <MinimalRebuild>false</MinimalRebuild>
+      <!-- Legacy COM #import in server logic is incompatible with /MP. -->
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <AdditionalOptions Condition="'$(MSBuildProjectName)' == 'Lib_Engine' Or '$(MSBuildProjectName)' == 'Lib_Helper'">/MP4 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <ProgramDatabaseFile>$(OutDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <MapFileName>$(OutDir)$(TargetName).map</MapFileName>
+      <ImportLibrary>$(OutDir)$(TargetName).lib</ImportLibrary>
+    </Link>
+    <Lib>
+      <OutputFile>$(OutDir)$(TargetName).lib</OutputFile>
+    </Lib>
+    <PostBuildEvent><Command></Command></PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Target Name="CheckRanLifeIsolation" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(RanLifeOutputRoot)' == ''" Text="RanLifeOutputRoot must be set." />
+    <Message Importance="high" Text="RanLife isolated: $(MSBuildProjectName) $(Platform) $(Configuration) -&gt; $(OutDir)" />
+  </Target>
+</Project>

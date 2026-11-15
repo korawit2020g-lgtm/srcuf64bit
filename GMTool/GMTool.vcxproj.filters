@@ -1,0 +1,625 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{82cb0256-7b31-47fc-9258-3fb109f974be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{3bef5751-3eeb-4073-8acb-b25596be0daf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool">
+      <UniqueIdentifier>{b6f2ec59-0833-491b-aaea-af2d93bb834d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\Config">
+      <UniqueIdentifier>{1959d7ed-8b5e-459d-9c49-2a51093d2570}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\Helper">
+      <UniqueIdentifier>{ef0669af-3b54-40e6-a677-c507f8983968}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageChar">
+      <UniqueIdentifier>{d7a84d8f-a1ef-47fa-ad94-5bbc3727e2e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageChar\Locker">
+      <UniqueIdentifier>{ad0bc279-17a8-4781-a465-f17a8d7e2a9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageItemShop">
+      <UniqueIdentifier>{b9f45a16-c3c9-4193-aad9-cf3ac1392cd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageMain">
+      <UniqueIdentifier>{335887ab-54e2-47cf-a2ee-fa45c0c8796d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PagePet">
+      <UniqueIdentifier>{653a2e91-53ca-4d25-a73e-6df633e9a530}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageUser">
+      <UniqueIdentifier>{f9948ca2-8a78-4a97-b6e0-0e47f435e356}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageVehicle">
+      <UniqueIdentifier>{291ee6a3-f4a6-4b1f-bfcd-ec132b9da1e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\SelColor">
+      <UniqueIdentifier>{1c2fddef-e20a-4198-8ca7-d2fd83e4342e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Tool\PageEquipmentLock">
+      <UniqueIdentifier>{7c67573b-a8f1-41c9-88ab-d6dc766d0ddb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Logic">
+      <UniqueIdentifier>{9f228412-6ab5-42de-b17e-09edf4e7630c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Logic\Common">
+      <UniqueIdentifier>{55a1c059-b8c3-4546-96da-69bba770008e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Logic\ODBC">
+      <UniqueIdentifier>{81210041-887b-400a-9020-d8395fdff43c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\dragitem.cur">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\GMTool.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\Icon_Server.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GMTool.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GMTool.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GMToolDlg.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="SheetWithTab.cpp">
+      <Filter>Source\Tool</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgConfig.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgLogin.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPresetItem.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPresetItemEdit.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPresetSkill.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPresetSkillEdit.cpp">
+      <Filter>Source\Tool\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgActivityEdit.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgActivityList.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgCrow.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgDatetime.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgInvenList.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgItem.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgLockerGoldEdit.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgMap.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPetSkillList.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgQuest.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgShopItemList.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSItemCustomEdit.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSkill.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSkillAdd.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSkillLevelEdit.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgSkillList.cpp">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageActivity.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageBasic.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageCoolTime.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageInven.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageItemFood.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageLocker.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPagePutOn.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageQuest.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageSkills.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageSlotAction.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditPageSlotSkill.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="CharEditTab.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgCharCopy.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgCharEdit.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="PageChar.cpp">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageItem1.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageItem2.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageItem3.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageItem4.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageItemP.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerPageMain.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="LockerTab.cpp">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgShopItemEdit.cpp">
+      <Filter>Source\Tool\PageItemShop</Filter>
+    </ClCompile>
+    <ClCompile Include="PageItemShop.cpp">
+      <Filter>Source\Tool\PageItemShop</Filter>
+    </ClCompile>
+    <ClCompile Include="PageMain.cpp">
+      <Filter>Source\Tool\PageMain</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgPetEdit.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PagePet.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PetEditPageBasic.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PetEditPageInven.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PetEditPageSkill.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PetEditPageSkillSlot.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="PetEditTab.cpp">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserCharacters.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserEdit.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserItemBank.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserLogLogin.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserLogPCID.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgUserNew.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="PageUser.cpp">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgVehicleEdit.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="PageVehicle.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="VehicleEditPageBasic.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="VehicleEditPageColor.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="VehicleEditPageInven.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="VehicleEditTab.cpp">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="SelColorDlg.cpp">
+      <Filter>Source\Tool\SelColor</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgEquipmentLockAdd.cpp">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgEquipmentLockEdit.cpp">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClCompile>
+    <ClCompile Include="PageEquipmentLock.cpp">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolConfig.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolGlobal.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolGlobalDataCheck.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolGlobalString.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolLogs.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolPresetItem.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolPresetSkill.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolShopData.cpp">
+      <Filter>Source\Logic\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcBase.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcChar.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcCharCopy.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcCharRead.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcCharSave.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcCharUserInven.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcConn.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcEquipmentLock.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcGM.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcHenv.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcPet.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcShop.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcUser.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="Logic\GMToolOdbcVehicle.cpp">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GMTool.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GMToolDlg.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GMToolTab.h">
+      <Filter>Source\Tool</Filter>
+    </ClInclude>
+    <ClInclude Include="SheetWithTab.h">
+      <Filter>Source\Tool</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgConfig.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgLogin.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPresetItem.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPresetItemEdit.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPresetSkill.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPresetSkillEdit.h">
+      <Filter>Source\Tool\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgActivityEdit.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgActivityList.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgCrow.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgDatetime.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgInvenList.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgItem.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgLockerGoldEdit.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgMap.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPetSkillList.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgQuest.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgShopItemList.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSItemCustomEdit.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSkill.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSkillAdd.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSkillLevelEdit.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgSkillList.h">
+      <Filter>Source\Tool\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageActivity.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageBasic.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageCoolTime.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageInven.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageItemFood.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageLocker.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPagePutOn.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageQuest.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageSkills.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageSlotAction.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditPageSlotSkill.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="CharEditTab.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgCharCopy.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgCharEdit.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="PageChar.h">
+      <Filter>Source\Tool\PageChar</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageItem1.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageItem2.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageItem3.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageItem4.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageItemP.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerPageMain.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="LockerTab.h">
+      <Filter>Source\Tool\PageChar\Locker</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgShopItemEdit.h">
+      <Filter>Source\Tool\PageItemShop</Filter>
+    </ClInclude>
+    <ClInclude Include="PageItemShop.h">
+      <Filter>Source\Tool\PageItemShop</Filter>
+    </ClInclude>
+    <ClInclude Include="PageMain.h">
+      <Filter>Source\Tool\PageMain</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgPetEdit.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PagePet.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PetEditPageBasic.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PetEditPageInven.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PetEditPageSkill.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PetEditPageSkillSlot.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="PetEditTab.h">
+      <Filter>Source\Tool\PagePet</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserCharacters.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserEdit.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserItemBank.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserLogLogin.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserLogPCID.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgUserNew.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="PageUser.h">
+      <Filter>Source\Tool\PageUser</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgVehicleEdit.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="PageVehicle.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="VehicleEditPageBasic.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="VehicleEditPageColor.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="VehicleEditPageInven.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="VehicleEditTab.h">
+      <Filter>Source\Tool\PageVehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="SelColorDlg.h">
+      <Filter>Source\Tool\SelColor</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgEquipmentLockAdd.h">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgEquipmentLockEdit.h">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClInclude>
+    <ClInclude Include="PageEquipmentLock.h">
+      <Filter>Source\Tool\PageEquipmentLock</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolConfig.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolData.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolGlobal.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolLogs.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolPresetItem.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolPresetSkill.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolShopData.h">
+      <Filter>Source\Logic\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolOdbcBase.h">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolOdbcConn.h">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClInclude>
+    <ClInclude Include="Logic\GMToolOdbcHenv.h">
+      <Filter>Source\Logic\ODBC</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+</Project>

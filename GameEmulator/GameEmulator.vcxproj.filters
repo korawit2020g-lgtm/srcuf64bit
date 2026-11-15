@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{bd636a12-5ca6-4c9a-9767-d1942bc05252}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{03ac25d2-8363-449c-a770-8fe2f50488fe}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\res\GameEmulator.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\GameEmulator.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\GameEmulatorDoc.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\Toolbar.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="..\res\basic_app.ico" />
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GameEmulator.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DlgCharset.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="EmulatorGlobalString.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameEmulator.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameEmulatorDoc.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameEmulatorView.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameEmulatorView3D.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DlgCharset.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="EmulatorData.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GameEmulator.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GameEmulatorDoc.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="GameEmulatorView.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+</Project>

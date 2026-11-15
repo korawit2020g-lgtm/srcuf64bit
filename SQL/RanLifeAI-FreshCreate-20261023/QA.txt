@@ -1,0 +1,53 @@
+﻿Prepared 2026-10-23. No database mutation or production deployment performed.
+
+BUILD
+- Actual D:\srcuf64bit baseline (OfflineBot-PetFeed release), not a wholesale
+  copy of newer root-only/unbuilt AI party/auto-level-route changes.
+- Lib_Network Release x64: PASS.
+- ServerField Release x64: PASS.
+- No Client/Agent/Login/Session source, protocol layout or SQL procedure changed.
+- Only new local-console export action; normal runtime/provisioning unchanged.
+
+EXPORTER TESTS
+- Production RanLifeFreshProfileSqlExport.inl compiled/executed in C++ harness
+  on x86 and x64: 60 behavioral checks per architecture PASS.
+- Harness substitutes native initializer/serializers with test doubles. It is
+  NOT a real Glogic/charset/gameplay test. Generated mock profiles are NOT shipped.
+- Exactly 500 profiles, 4500 serializer calls, nine fields per profile.
+- Enforces intended class/school/sex, level1, SG0, full positive resources,
+  school map2/5/8 and configured gate; missing/incorrect profiles fail closed.
+- Handles >8KB blob chunk concatenation, stable locale, hex badge encoding.
+- Final/partial output no-overwrite; own partial cleanup on serializer failure.
+
+SQL STATIC VALIDATION
+- SQL2008 ScriptDom parser: outer creation script and 44 fully expanded literal/
+  generated query bodies, including quoted/bracketed account-DB name fixtures.
+- Generated mock exporter SQL: parsed 52 columns, 500 rows x 52 expressions;
+  temp-table-only AST.
+- Read-only verification outer + literal queries parsed and write AST checked.
+- Creation AST: only temp writes plus the two exact target INSERT templates
+  dbo.ChaInfo/dbo.UserInven. No UPDATE/DELETE/MERGE/DBCC/persistent DDL.
+- Checked default Preview, explicit maintenance/fresh-character/identity flags,
+  exact500 count, collision/provenance/schema gates and transaction rollback.
+- Corrected SQL gender mapping against GLCharDefine.h: female0, male1.
+- Harness reads actual class/gender enums and conversion functions from source.
+- Temp ANSI names/badges use target DATABASE_DEFAULT collation; metadata joins
+  explicitly collate tempdb names to avoid a tempdb/game collation conflict.
+- Name/group/map/revision registry rows never updated.
+
+NOT TESTED / REQUIRED ON USER'S TEST SERVER
+- No real SQL Server schema binding or execution; no transaction rollback,
+  trigger/constraint/default behavior, actual schema compatibility or account
+  ownership can be certified until Preview is run on the target instance.
+- Existing active triggers or unexpected required columns/FKs BLOCK by design;
+  do not remove guards or disable triggers to force it through.
+- No real class/Glogic export run here, no live loading/deserialization of newly
+  created AI, no restart/role restoration/monster/shop/AFK gameplay test.
+- Baseline verification must run BEFORE live bots gain levels/change storage.
+- Explicit identity insert can advance the character-number high-water mark;
+  no downward reseed is performed. A sequence gap may survive rollback.
+
+REPRODUCIBLE LOCAL CHECKS
+Tools\TestRanLifeFreshProfileExport.ps1
+Tools\TestRanLifeFreshCreateSql.ps1
+Tools\BuildRanLifeFreshExport.ps1 (writes reviewed build tree, no deployment)

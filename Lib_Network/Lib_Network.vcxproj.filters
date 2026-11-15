@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="UFSafe">
+      <UniqueIdentifier>{f518a0a1-2f74-4414-9e2e-b276e96dd977}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Client">
+      <UniqueIdentifier>{aa3c7503-4eaa-4b3f-8008-917a5cc8e697}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Database">
+      <UniqueIdentifier>{fbc44fa2-2979-4011-93f9-340b2948effb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Database\COdbc">
+      <UniqueIdentifier>{09dc146a-849a-4ff9-8968-91a657f27ff8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Database\DB_Action">
+      <UniqueIdentifier>{64a25b36-4131-4317-a54e-24af8012ff49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DaumCrypt">
+      <UniqueIdentifier>{b8285e0e-ebfc-49c0-9d3d-4261632e4edd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network">
+      <UniqueIdentifier>{a94ef9c5-389b-4206-a016-a83f526fedda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="nProtect">
+      <UniqueIdentifier>{ef840d67-5fda-4983-9070-08b4c870db35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Server">
+      <UniqueIdentifier>{56f33acc-67f6-4512-b2e9-a9718d942b08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Server\IPFilter">
+      <UniqueIdentifier>{9ef1b72f-efcd-48e0-98b8-d3a3a5cddbbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{ac0ac518-4cea-4f01-9d6f-1a3f381a98bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util\PCID">
+      <UniqueIdentifier>{b1034987-bbf5-45b8-980d-440d9303547c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="UFSafeNet\UFNet.cpp">
+      <Filter>UFSafe</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientAgent.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientAgentNProtect.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientField.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientLogin.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientManager.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientSession.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CNetUser.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CNetUserNProtect.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetClientMsgRegister.cpp">
+      <Filter>Client</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcEnv.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGame.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaCreate.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaDelete.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaEquipmentLock.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaGet.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaHair.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaRename.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameChaSave.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameClub.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcBotTime.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameFriend.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGameInven.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcGamePet.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcLog.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcLogEvent.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcLogItem.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcManager.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcShop.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcSMS.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcSupervisor.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcUser.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcUserCheck.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcUserGetUserInfo.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COdbcUserRegister.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_OdbcGameVehicle.cpp">
+      <Filter>Database\COdbc</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CDbAction.cpp">
+      <Filter>Database\DB_Action</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CDbActionGame.cpp">
+      <Filter>Database\DB_Action</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CDbActionLog.cpp">
+      <Filter>Database\DB_Action</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CDbActionUser.cpp">
+      <Filter>Database\DB_Action</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CDbActionUserRegister.cpp">
+      <Filter>Database\DB_Action</Filter>
+    </ClCompile>
+    <ClCompile Include="DaumGameAuth.cpp">
+      <Filter>DaumCrypt</Filter>
+    </ClCompile>
+    <ClCompile Include="DaumGameCrypt.cpp">
+      <Filter>DaumCrypt</Filter>
+    </ClCompile>
+    <ClCompile Include="RcvMsgBuffer.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CHttpPatch.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_COverlapped.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CPatch.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CSMsgList.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetClient.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetClientMsg.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetClientMsgDelCharacter.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetClientMsgLogin.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="UFExeCRC.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="SendMsgBuffer.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="..\=Include\ggsrv.cpp">
+      <Filter>nProtect</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServer.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerApex.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerChannel.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerMsg.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerMsgCharacterDelete.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerMsgLogin.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerMsgNPROTECT.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerMsgRegister.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerSession.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAgentServerThread.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CFieldServer.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CFieldServerMsg.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CMsgCount.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CFieldServerMsgNPROTECT.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CFieldServerSession.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CFieldServerThread.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CLoginServer.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CLoginServerMsg.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CLoginServerSession.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CServer.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CSessionServer.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CSessionServerMsg.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CSessionServerThread.cpp">
+      <Filter>Server</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CIPFilter.cpp">
+      <Filter>Server\IPFilter</Filter>
+    </ClCompile>
+    <ClCompile Include="ApexCloseList.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="ApexProxy.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="des.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="dhkey.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="gamecode.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="MinLzo.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="minTea.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="minUuid.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="NETCOMMENTS.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CAddressChecker.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CBit.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CCfg.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientConsoleMsg.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientLock.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CClientLogSystem.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CConsoleMessage.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CCsvFile.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CGetFileSize.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CLock.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CLogSystem.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CMemPooler.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CMinMd5.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CRandomNumber.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CSystemInfo.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CUserChecker.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CWhiteRock.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_CWhiteRockXML.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="s_Util.cpp">
+      <Filter>Util</Filter>
+    </ClCompile>
+    <ClCompile Include="NSPCID.cpp">
+      <Filter>Util\PCID</Filter>
+    </ClCompile>
+    <ClCompile Include="s_NetGlobal.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="UFSafeNet\UFNet.h">
+      <Filter>UFSafe</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientAgent.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientField.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientLogin.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientManager.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientSession.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CNetUser.h">
+      <Filter>Client</Filter>
+    </ClInclude>
+    <ClInclude Include="s_DbBase.h">
+      <Filter>Database</Filter>
+    </ClInclude>
+    <ClInclude Include="s_COdbcEnv.h">
+      <Filter>Database\COdbc</Filter>
+    </ClInclude>
+    <ClInclude Include="s_COdbcManager.h">
+      <Filter>Database\COdbc</Filter>
+    </ClInclude>
+    <ClInclude Include="s_COdbcSupervisor.h">
+      <Filter>Database\COdbc</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CDbAction.h">
+      <Filter>Database\DB_Action</Filter>
+    </ClInclude>
+    <ClInclude Include="DaumGameAuth.h">
+      <Filter>DaumCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="DaumGameCrypt.h">
+      <Filter>DaumCrypt</Filter>
+    </ClInclude>
+    <ClInclude Include="RcvMsgBuffer.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CHttpPatch.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="s_COverlapped.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CPatch.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CSMsgList.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="s_NetClient.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="UFExeCRC.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="SendMsgBuffer.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="..\=Include\ggsrv.h">
+      <Filter>nProtect</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CAgentServer.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CAgentServerApex.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CFieldServer.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CMsgCount.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CLoginServer.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CServer.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CSessionServer.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerControllerMsgDefine.h">
+      <Filter>Server</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CIPFilter.h">
+      <Filter>Server\IPFilter</Filter>
+    </ClInclude>
+    <ClInclude Include="ApexClient.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="ApexCloseList.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="ApexProxy.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="china_md5.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="des.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="dhkey.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="gamecode.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="MinLzo.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="minTea.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="minUuid.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="NETCOMMENTS.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CAddressChecker.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CBit.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CCfg.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientConsoleMsg.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientLock.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CClientLogSystem.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CConsoleMessage.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CCsvFile.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CLock.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CLogSystem.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CMemPooler.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CMinMd5.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CRandomNumber.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CSystemInfo.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CUserChecker.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CWhiteRock.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_CWhiteRockXML.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="s_Util.h">
+      <Filter>Util</Filter>
+    </ClInclude>
+    <ClInclude Include="NSPCID.h">
+      <Filter>Util\PCID</Filter>
+    </ClInclude>
+    <ClInclude Include="s_NetGlobal.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

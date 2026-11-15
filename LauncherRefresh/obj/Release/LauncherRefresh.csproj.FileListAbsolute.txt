@@ -1,0 +1,11 @@
+D:\srcuf\LauncherRefresh\obj\Release\LauncherRefresh.csprojResolveAssemblyReference.cache
+D:\srcuf\LauncherRefresh\obj\Release\MainWindow.baml
+D:\srcuf\LauncherRefresh\obj\Release\App.baml
+D:\srcuf\LauncherRefresh\obj\Release\MainWindow.g.cs
+D:\srcuf\LauncherRefresh\obj\Release\App.g.cs
+D:\srcuf\LauncherRefresh\obj\Release\RAN-Launcher_MarkupCompile.cache
+D:\srcuf\LauncherRefresh\obj\Release\RAN-Launcher.g.resources
+D:\srcuf\LauncherRefresh\bin\Release\RAN-Launcher.exe
+D:\srcuf\LauncherRefresh\bin\Release\RAN-Launcher.pdb
+D:\srcuf\LauncherRefresh\obj\Release\RAN-Launcher.exe
+D:\srcuf\LauncherRefresh\obj\Release\RAN-Launcher.pdb

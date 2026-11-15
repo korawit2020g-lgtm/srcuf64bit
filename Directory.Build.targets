@@ -1,0 +1,29 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Reconstruction-only settings. The untouched VC7.1 source remains on D:. -->
+  <PropertyGroup>
+    <PreBuildEventUseInBuild>false</PreBuildEventUseInBuild>
+    <PostBuildEventUseInBuild>false</PostBuildEventUseInBuild>
+    <PreLinkEventUseInBuild>false</PreLinkEventUseInBuild>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(PlatformToolset)' == 'v145'">
+    <ClCompile>
+      <!-- The bundled DirectX rpcsal.h predates the Windows 10 SDK. -->
+      <AdditionalIncludeDirectories>$(WindowsSDK_IncludePath);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <!-- Legacy /Gm retained obsolete class definitions during reconstruction. -->
+      <MinimalRebuild>false</MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <ProcessorNumber>4</ProcessorNumber>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <Import Project="$(MSBuildThisFileDirectory)ReconstructionImportSerial.targets" />
+  <Target Name="ReconstructionWriteFence" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <_RebuildOutFull>$([System.IO.Path]::GetFullPath('$(OutDir)'))</_RebuildOutFull>
+      <_RebuildIntFull>$([System.IO.Path]::GetFullPath('$(IntDir)'))</_RebuildIntFull>
+      <_RebuildAllowedPattern>(?i)^F:\\srcuf64bit\\</_RebuildAllowedPattern>
+    </PropertyGroup>
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(MSBuildProjectFullPath)', '$(_RebuildAllowedPattern)'))" Text="Reconstruction projects must stay inside the fixed F: build tree." />
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(_RebuildOutFull)', '$(_RebuildAllowedPattern)'))" Text="Reconstruction output directory escaped the fixed F: build tree." />
+    <Error Condition="!$([System.Text.RegularExpressions.Regex]::IsMatch('$(_RebuildIntFull)', '$(_RebuildAllowedPattern)'))" Text="Reconstruction intermediate directory escaped the fixed F: build tree." />
+  </Target>
+</Project>

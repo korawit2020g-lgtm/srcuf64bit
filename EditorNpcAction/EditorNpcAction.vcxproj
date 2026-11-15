@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{EFA985D2-BF62-4631-86B8-76220188E616}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>18.0.12106.202</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9d.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb_debug.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <OmitFramePointers>true</OmitFramePointers>
+      <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <MinimalRebuild>true</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\map_pdb\$(ProjectName).pdb</ProgramDatabaseFile>
+      <MapFileName />
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EditorNpcAction.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\res\Icon_Tool.ico" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\EditorNpcAction.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DlgInputNum.cpp" />
+    <ClCompile Include="DlgItem.cpp" />
+    <ClCompile Include="DlgQuest.cpp" />
+    <ClCompile Include="DlgSkill.cpp" />
+    <ClCompile Include="DlgSkill2.cpp" />
+    <ClCompile Include="DlgTalk.cpp" />
+    <ClCompile Include="EditorNpcAction.cpp" />
+    <ClCompile Include="EditorNpcActionDlg.cpp" />
+    <ClCompile Include="EditorNpcActionDlgEx.cpp" />
+    <ClCompile Include="PageAction.cpp" />
+    <ClCompile Include="PageActionEx.cpp" />
+    <ClCompile Include="PageAnswer.cpp" />
+    <ClCompile Include="PageCondition.cpp" />
+    <ClCompile Include="PageConditionEx.cpp" />
+    <ClCompile Include="PageTable.cpp" />
+    <ClCompile Include="PageTalk.cpp" />
+    <ClCompile Include="PageTalkEx.cpp" />
+    <ClCompile Include="SheetWithTab.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DlgInputNum.h" />
+    <ClInclude Include="DlgItem.h" />
+    <ClInclude Include="DlgQuest.h" />
+    <ClInclude Include="DlgSkill.h" />
+    <ClInclude Include="DlgSkill2.h" />
+    <ClInclude Include="DlgTalk.h" />
+    <ClInclude Include="EditorNpcAction.h" />
+    <ClInclude Include="EditorNpcActionDlg.h" />
+    <ClInclude Include="PageAction.h" />
+    <ClInclude Include="PageAnswer.h" />
+    <ClInclude Include="PageCondition.h" />
+    <ClInclude Include="PageTable.h" />
+    <ClInclude Include="PageTalk.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SheetWithTab.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BugTrap\BugTrap.vcxproj">
+      <Project>{649f96c2-4f95-49f4-94ed-50affabb6a5e}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_ClientUI\Lib_ClientUI.vcxproj">
+      <Project>{07ce590d-8516-4147-87d1-8e1ccd79e73e}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Client\Lib_Client.vcxproj">
+      <Project>{48c5f730-9c88-401b-bd25-6f2c100b5064}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Engine\Lib_Engine.vcxproj">
+      <Project>{27341a10-337a-4cc7-874d-e55fed7f6969}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Helper\Lib_Helper.vcxproj">
+      <Project>{fc0c5787-acbd-4dad-8aed-f327af24fd07}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Network\Lib_Network.vcxproj">
+      <Project>{4a8f6fca-ebcd-476a-8a27-023178ea2f73}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="EditorNpcAction.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

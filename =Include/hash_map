@@ -1,0 +1,23 @@
+#pragma once
+
+// Visual C++ 7.1 exposed non-standard stdext::hash_map/hash_set containers.
+// Current MSVC no longer ships that compatibility header, so retain the old
+// source-level names while using the standard unordered containers.
+#include <unordered_map>
+#include <unordered_set>
+
+namespace stdext
+{
+	template <class Key,
+		class T,
+		class Hash = std::hash<Key>,
+		class Pred = std::equal_to<Key>,
+		class Alloc = std::allocator<std::pair<const Key, T> > >
+	using hash_map = std::unordered_map<Key, T, Hash, Pred, Alloc>;
+
+	template <class Key,
+		class Hash = std::hash<Key>,
+		class Pred = std::equal_to<Key>,
+		class Alloc = std::allocator<Key> >
+	using hash_set = std::unordered_set<Key, Hash, Pred, Alloc>;
+}

@@ -1,0 +1,1691 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="DbAction">
+      <UniqueIdentifier>{86f572ae-320c-48f8-bc94-fe6aa93e500e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic">
+      <UniqueIdentifier>{f8b1774d-eec1-4efb-b0c9-7800604bd4b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data">
+      <UniqueIdentifier>{cab6ba44-a7f2-44b5-b194-47bfea91061d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\Emoticon">
+      <UniqueIdentifier>{13bf92af-6c2e-48b9-971f-8cf520828b03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLBus">
+      <UniqueIdentifier>{e93bbede-dd7a-457e-b2a2-04752380b248}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCommentFile">
+      <UniqueIdentifier>{accbcde9-9a6d-440f-a65b-5635fa0017f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCrowData">
+      <UniqueIdentifier>{bed8a0cd-b7df-497b-9d90-829d2dd23460}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCrowData\Data">
+      <UniqueIdentifier>{a83deb1f-9b38-4bbc-9567-8a46365d5788}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCrowData\NPCShop">
+      <UniqueIdentifier>{c4efffe0-3eba-4c2f-abf2-fa5ee0828b48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCrowData\ItemExchange">
+      <UniqueIdentifier>{9a378ce6-9e06-4656-b659-ae13f7639efc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLDescriptionFile">
+      <UniqueIdentifier>{3a7fd349-4fdf-431a-9383-d42bdb7e5b64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLItem">
+      <UniqueIdentifier>{856bc2a4-ff69-442b-ab75-924d3bd6bfec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLItem\Data">
+      <UniqueIdentifier>{0d7d4119-e372-4cea-8819-6aeb37a55444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLItemMix">
+      <UniqueIdentifier>{c76da2bc-3ff5-4fbb-adc8-c885ef2318f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLLandMark">
+      <UniqueIdentifier>{ec0d7f1d-80e4-4c41-9dfb-414b8485daa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLLevelFile">
+      <UniqueIdentifier>{ea5d8863-0246-4ea3-93dc-dee70eb88402}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLMapAxisInfo">
+      <UniqueIdentifier>{5a794db5-df50-4d55-9bb9-14708c904b3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLMapList">
+      <UniqueIdentifier>{6d7b6667-4102-4c01-8865-bf1113c8c977}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLMobSchedule">
+      <UniqueIdentifier>{1699bd45-4c0b-4fbc-850c-ec057192ca11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLNote">
+      <UniqueIdentifier>{4aebd318-572a-4cbf-91c5-1980ba37e7ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLQuest">
+      <UniqueIdentifier>{e31bf26c-ac7c-4e7b-86d7-5b19f34e8579}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLQuest\Data">
+      <UniqueIdentifier>{6fad873f-a40a-4ba0-9a03-146aab7ac018}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLSkill">
+      <UniqueIdentifier>{67662375-2820-4293-b12b-1c01227f6000}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLSkill\Data">
+      <UniqueIdentifier>{421f9843-bda6-4661-b5ef-0ba397eceabc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLStringTable">
+      <UniqueIdentifier>{f086f092-6caf-4fb4-a65b-b2f43dcf7f3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLTaxiStation">
+      <UniqueIdentifier>{35948c4c-b3c2-42a8-a21c-dd4a85430841}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\NPCTalk">
+      <UniqueIdentifier>{c716edb6-174c-4246-8755-b11cf143c3e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLItemLink">
+      <UniqueIdentifier>{f5d36bc1-e0bb-4257-b671-b977f16ad8c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLActivity">
+      <UniqueIdentifier>{9a0fe122-9a27-4860-ac69-be25cbf13b42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Data\GLCodex">
+      <UniqueIdentifier>{bc887ad7-48de-4f5b-9427-58465a49afb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\GLMSG">
+      <UniqueIdentifier>{b540bc58-b2e4-4068-a165-81120642f1c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient">
+      <UniqueIdentifier>{a1a2709d-a766-44af-a987-d5ea59a4c9fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\ClientChar">
+      <UniqueIdentifier>{73134688-4c77-4481-8bf8-67ad64c5745a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\ClientCrow">
+      <UniqueIdentifier>{99fa64c9-30a2-4b0e-b24c-c5602a8cc6b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\ClientMaterial">
+      <UniqueIdentifier>{61ad70af-e4ba-4ba0-aaf6-3c96a98f1e4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\ClientPet">
+      <UniqueIdentifier>{ea78e1cf-6387-480f-8110-a82bd7c9ac7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\ClientSummon">
+      <UniqueIdentifier>{3c5ba631-ade9-48bc-9e0e-3400ce61e26f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicClient\GLCharacter">
+      <UniqueIdentifier>{f28366fb-c0be-47a8-9c79-6c79ce447176}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer">
+      <UniqueIdentifier>{db84e6cc-a843-4397-9b0a-1adaa3384d13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerAgent">
+      <UniqueIdentifier>{1f53ea9b-0b30-4154-beba-0fa7acb517e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerAgent\AgentChar">
+      <UniqueIdentifier>{9e8ae489-6431-4b5a-ae9d-c7cc9c950173}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerAgent\AutoLevel">
+      <UniqueIdentifier>{7b834601-b4f2-4717-a76b-86610dc5d646}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerAgent\Party">
+      <UniqueIdentifier>{d0dd78fd-b61f-497d-b2a9-09ac38a4d2fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField">
+      <UniqueIdentifier>{fea75aec-1547-4a6c-863c-4372a65237fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\RanLife">
+      <UniqueIdentifier>{e47c6649-5c5d-4061-b4bc-3f35a5ae7d70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\FieldChar">
+      <UniqueIdentifier>{843fbd45-6b74-449e-8a5e-245ec2ecf6b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\FieldCrow">
+      <UniqueIdentifier>{ea818e57-6b55-4093-9e84-3e015caaa8b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\FieldMaterial">
+      <UniqueIdentifier>{55ece9ba-4dcb-478a-82ba-497f36f8396d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\FieldPet">
+      <UniqueIdentifier>{15846ed4-4a2b-4bfa-9b92-ea8cc77a39dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\FieldSummon">
+      <UniqueIdentifier>{e37ef0de-0e99-48e4-b0c9-cfc25c39d25f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\LogicServer\ServerField\Party">
+      <UniqueIdentifier>{9f59f6c9-1506-49c6-81d2-0388357b272c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\StrikeSelector">
+      <UniqueIdentifier>{1633787a-7eca-444c-83f2-bc651161fbb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPTyranny">
+      <UniqueIdentifier>{50b47e87-c30e-4005-b804-4df75eee6c17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPTyranny\TyrannyAgent">
+      <UniqueIdentifier>{9139f4e3-adba-4c6c-b432-25ad21ac1e2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPTyranny\TyrannyField">
+      <UniqueIdentifier>{05c0dcd6-9e2b-4d10-9758-5ceeaeaa1895}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPTyranny\TyrannyClient">
+      <UniqueIdentifier>{cc2d0bf8-f790-4ec4-891b-2364d12a9c4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPSchoolWars">
+      <UniqueIdentifier>{8a3f954d-3671-4279-81ac-da24351abc94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPSchoolWars\SchoolWarsField">
+      <UniqueIdentifier>{5dc64fcb-1bd7-4749-a313-ac890276c43f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPSchoolWars\SchoolWarsAgent">
+      <UniqueIdentifier>{934aad93-c59c-4e1e-8d3f-d56ba2ff84a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPSchoolWars\SchoolWarsClient">
+      <UniqueIdentifier>{8973c1e4-980f-430e-82a9-57d3aba3a10f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPCaptureTheFlag">
+      <UniqueIdentifier>{e0fb086e-4a26-4cdf-8380-37516b264428}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent">
+      <UniqueIdentifier>{50ede9e6-adde-4a69-956b-0f9f86bc5b78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField">
+      <UniqueIdentifier>{45e71eb3-a9bf-4746-b41a-be511d682367}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPCaptureTheFlag\CaptureTheFlagClient">
+      <UniqueIdentifier>{0ac59dc6-53ff-4f2f-85c1-642e07839629}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPEmperium">
+      <UniqueIdentifier>{1fa6b730-c409-463b-b007-cc54e5d69791}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPEmperium\EmperiumAgent">
+      <UniqueIdentifier>{da412350-4015-499d-95e6-1a5d0063961d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPEmperium\EmperiumField">
+      <UniqueIdentifier>{f29fef80-631c-48a9-8a34-57b8199404fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\_PVPEmperium\EmperiumClient">
+      <UniqueIdentifier>{72a83c7a-b437-4ee5-b338-41074f84466f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Vehicle Saddle">
+      <UniqueIdentifier>{8a1964e0-3914-45d0-9cd9-3495f5d26aa0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Vehicle Saddle\Server">
+      <UniqueIdentifier>{a4bae6b5-e842-47bd-b606-f133b90ac786}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Vehicle Saddle\Client">
+      <UniqueIdentifier>{2b3a33a7-5100-45a2-be61-60bad1655d65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\Vehicle Saddle\GLMSG">
+      <UniqueIdentifier>{f797f24d-3bd1-4e80-9afd-d7d89113a097}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\GLAutoSystem">
+      <UniqueIdentifier>{4ba59e53-309a-4ffc-b8d2-25e059e05583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="G-Logic\GLBotSystem">
+      <UniqueIdentifier>{264a70b3-fc9e-4502-bb95-53f99c3284a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameStage">
+      <UniqueIdentifier>{914b8c24-ecc5-4a44-ad24-4fcfc5d6a555}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GlobalStage">
+      <UniqueIdentifier>{d5ba532a-aad3-4f4d-a183-19d869b9f1a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LobbyStage">
+      <UniqueIdentifier>{d87fe653-b366-49e0-88ee-10a85aaba810}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LG-7 FreePK">
+      <UniqueIdentifier>{1fa85192-b538-4b79-bf9a-258bb0e653ac}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DbActionLogic.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicClub.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicEquipmentLock.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicLog.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicPet.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicShop.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicSMS.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="DbActionLogicVehicle.cpp">
+      <Filter>DbAction</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogicEx.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogicExNPC.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogixExPC.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\stl_Func.cpp">
+      <Filter>G-Logic</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLActivityDefine.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharData.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharDataActivity.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharDataCodex.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharDataLoad.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharDefine.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCodexDefine.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLFactData.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLInventory.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMoney.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogicData.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLogicDataLoad.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPet.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLProductDefine.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummon.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonData.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLTrade.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLVEHICLE.cpp">
+      <Filter>G-Logic\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\Emoticon.cpp">
+      <Filter>G-Logic\Data\Emoticon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLBusData.cpp">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLBusList.cpp">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLBusStation.cpp">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCommentFile.cpp">
+      <Filter>G-Logic\Data\GLCommentFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowData.cpp">
+      <Filter>G-Logic\Data\GLCrowData</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataLoad.cpp">
+      <Filter>G-Logic\Data\GLCrowData</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonDef.cpp">
+      <Filter>G-Logic\Data\GLCrowData</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataAction.cpp">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataAttack.cpp">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataBasic.cpp">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataGen.cpp">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataNPCShop.cpp">
+      <Filter>G-Logic\Data\GLCrowData\NPCShop</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowDataItemExchange.cpp">
+      <Filter>G-Logic\Data\GLCrowData\ItemExchange</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLDescriptionFile.cpp">
+      <Filter>G-Logic\Data\GLDescriptionFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItem.cpp">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemDef.cpp">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemDef2.cpp">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemMan.cpp">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemBasic.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemBox.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemDrug.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemGenerate.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemGrinding.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemPet.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemPetSkin.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemQuestion.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemRandomBox.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemRandomOption.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemRVCard.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemSkillBook.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemSuit.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemVehicle.cpp">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemMix.cpp">
+      <Filter>G-Logic\Data\GLItemMix</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemMixMan.cpp">
+      <Filter>G-Logic\Data\GLItemMix</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLandMark.cpp">
+      <Filter>G-Logic\Data\GLLandMark</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLevelEtcFunction.cpp">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLevelFile.cpp">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLevelFileSaveLoad.cpp">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLevelHead.cpp">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLevelRequire.cpp">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMapAxisInfo.cpp">
+      <Filter>G-Logic\Data\GLMapAxisInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMapList.cpp">
+      <Filter>G-Logic\Data\GLMapList</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMapNode.cpp">
+      <Filter>G-Logic\Data\GLMapList</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMobSchedule.cpp">
+      <Filter>G-Logic\Data\GLMobSchedule</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMobScheduleSaveLoad.cpp">
+      <Filter>G-Logic\Data\GLMobSchedule</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLNote.cpp">
+      <Filter>G-Logic\Data\GLNote</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuest.cpp">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuestMan.cpp">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuestPlay.cpp">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuestGenItem.cpp">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuestStart.cpp">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLQuestStep.cpp">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkill.cpp">
+      <Filter>G-Logic\Data\GLSkill</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillApply.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillBasic.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillDefine.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillExData.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillLearn.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSkillSpecial.cpp">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLStringTable.cpp">
+      <Filter>G-Logic\Data\GLStringTable</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLTaxiData.cpp">
+      <Filter>G-Logic\Data\GLTaxiStation</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLTaxiStation.cpp">
+      <Filter>G-Logic\Data\GLTaxiStation</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcDialogue.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcDialogueCase.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcDialogueSet.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcTalk.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcTalkCondition.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcTalk\NpcTalkControl.cpp">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLItemLink.cpp">
+      <Filter>G-Logic\Data\GLItemLink</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLActivity.cpp">
+      <Filter>G-Logic\Data\GLActivity</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLActivityData.cpp">
+      <Filter>G-Logic\Data\GLActivity</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAFKData.cpp">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCodex.cpp">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCodexData.cpp">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLContrlMsg.cpp">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLContrlPcMsg.cpp">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLFactEffect.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLFriendClient.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGaeaClient.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLandManClient.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPartyClient.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLTradeClient.cpp">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharClient.cpp">
+      <Filter>G-Logic\LogicClient\ClientChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowClient.cpp">
+      <Filter>G-Logic\LogicClient\ClientCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowRenList.cpp">
+      <Filter>G-Logic\LogicClient\ClientCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMaterialClient.cpp">
+      <Filter>G-Logic\LogicClient\ClientMaterial</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAnyPet.cpp">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetClient.cpp">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetClientMsg.cpp">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetClientReq.cpp">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetClientSkill.cpp">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAnySummon.cpp">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAnySummonMsg.cpp">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonClient.cpp">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonClientMsg.cpp">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacter.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterAllianceMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterClubBattleMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterClubMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterConfrontMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterMiniGameMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterQuestMsg.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterSkill.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharacterSkillTarget.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharactorReq.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharactorReq2.cpp">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLARoundSlot.cpp">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLClubDeathMatch.cpp">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGuidance.cpp">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLITEMLMT.cpp">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPrivateMarket.cpp">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAgentServer.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAgentServerEx.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAgentServerMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAGLandMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLClubMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSchoolFreePK.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharAG.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\AgentChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharAGClub.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\AgentChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAutoLevel.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\AutoLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAutoLevelMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\AutoLevel</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLParty.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPartyMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerAgent\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLEventProc.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGaeaServer.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\AIPlayerFoundation.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLife.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLifeField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLifeHuntField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLifeIntegratedField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLifePopulationField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\RanLife\RanLifeVirtualSession.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGaeaServerEx.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGaeaServerInstantMap.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLGaeaServerMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLandMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLLandManSet.cpp">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLChar.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLDungeonBattleBuff.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharActivity.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharClubMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharCodex.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharEx.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharInvenMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharInvenMsg2.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharPetMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharPMarketMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharQuest.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharQuestMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharSkillMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharSkillMsg_SetTarget.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCharStorageMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrow.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowGenerateReward.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowReAction.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowSkill.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLCrowSkillTarget.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLMaterial.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldMaterial</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPetFieldMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldPet</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonFieldMsg.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLSummonSkill.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\FieldSummon</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPartyField.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPartyFieldMan.cpp">
+      <Filter>G-Logic\LogicServer\ServerField\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLStrikeSelector.cpp">
+      <Filter>G-Logic\StrikeSelector</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyranny.cpp">
+      <Filter>G-Logic\_PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyAgent.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyAgentMapMove.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyAgentMSG.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyAgentRegister.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyAgentTower.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyField.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyFieldMSG.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyFieldRanking.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyClient.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPTyrannyClientMSG.cpp">
+      <Filter>G-Logic\_PVPTyranny\TyrannyClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWars.cpp">
+      <Filter>G-Logic\_PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsField.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsFieldMSG.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsFieldRanking.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsAgent.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsAgentMapMove.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsAgentMsg.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsAgentRegister.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsClient.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPSchoolWarsClientMSG.cpp">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlag.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagAgent.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagAgentMapMove.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagAgentMsg.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagAgentRegister.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagField.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagFieldFlag.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagFieldMSG.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagFieldRanking.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagClient.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagClientFlag.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPCaptureTheFlagClientMSG.cpp">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperium.cpp">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumAgent.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumAgentEmperium.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumAgentMapMove.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumAgentMSG.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumAgentRegister.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumField.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumFieldMSG.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumFieldRanking.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumField</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumClient.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPVPEmperiumClientMSG.cpp">
+      <Filter>G-Logic\_PVPEmperium\EmperiumClient</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPassenger\GLPassenger.cpp">
+      <Filter>G-Logic\Vehicle Saddle\Server</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLPassenger\GLPassengerClient.cpp">
+      <Filter>G-Logic\Vehicle Saddle\Client</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLAutoSystem\GLAutoSystem.cpp">
+      <Filter>G-Logic\GLAutoSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\GLBotSystem\GLBotSystem.cpp">
+      <Filter>G-Logic\GLBotSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="DxGameStage.cpp">
+      <Filter>GameStage</Filter>
+    </ClCompile>
+    <ClCompile Include="DxGlobalStage.cpp">
+      <Filter>GlobalStage</Filter>
+    </ClCompile>
+    <ClCompile Include="UFSafeNotify.cpp">
+      <Filter>GlobalStage</Filter>
+    </ClCompile>
+    <ClCompile Include="DxLobyStage.cpp">
+      <Filter>LobbyStage</Filter>
+    </ClCompile>
+    <ClCompile Include="DxLobyStageCreateChar.cpp">
+      <Filter>LobbyStage</Filter>
+    </ClCompile>
+    <ClCompile Include="DxLobyStageSelectChar.cpp">
+      <Filter>LobbyStage</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\_PVPFreePK\GLPVPFreePK.cpp">
+      <Filter>LG-7 FreePK</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\_PVPFreePK\GLPVPFreePKAgent.cpp">
+      <Filter>LG-7 FreePK</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\_PVPFreePK\GLPVPFreePKClient.cpp">
+      <Filter>LG-7 FreePK</Filter>
+    </ClCompile>
+    <ClCompile Include="G-Logic\_PVPFreePK\GLPVPFreePKField.cpp">
+      <Filter>LG-7 FreePK</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientApex.cpp" />
+    <ClCompile Include="DxCharSham.cpp" />
+    <ClCompile Include="dxincommand.cpp" />
+    <ClCompile Include="DxParamSet.cpp" />
+    <ClCompile Include="DxServerInstance.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DbActionLogic.h">
+      <Filter>DbAction</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLogicEx.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\PKRankData.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\stl_Func.h">
+      <Filter>G-Logic</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLActivityDefine.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLBikeColorDef.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharData.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharDefine.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharRankingData.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCodexDefine.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLFactData.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLInventory.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMoney.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLogicData.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPet.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLProductDefine.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSummon.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSummonData.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLTrade.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLVEHICLE.h">
+      <Filter>G-Logic\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\Emoticon.h">
+      <Filter>G-Logic\Data\Emoticon</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLBusData.h">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLBusList.h">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLBusStation.h">
+      <Filter>G-Logic\Data\GLBus</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCommentFile.h">
+      <Filter>G-Logic\Data\GLCommentFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowData.h">
+      <Filter>G-Logic\Data\GLCrowData</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSummonDef.h">
+      <Filter>G-Logic\Data\GLCrowData</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataAction.h">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataAttack.h">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataBasic.h">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataGen.h">
+      <Filter>G-Logic\Data\GLCrowData\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataNPCShop.h">
+      <Filter>G-Logic\Data\GLCrowData\NPCShop</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowDataItemExchange.h">
+      <Filter>G-Logic\Data\GLCrowData\ItemExchange</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLDescriptionFile.h">
+      <Filter>G-Logic\Data\GLDescriptionFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItem.h">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemDef.h">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemDefEX.h">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemMan.h">
+      <Filter>G-Logic\Data\GLItem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemBasic.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemBox.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemDrug.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemGenerate.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemGrinding.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemPet.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemPetSkin.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemQuestion.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemRandomBox.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemRandomOption.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemRVCard.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemSkillBook.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemSuit.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemVehicle.h">
+      <Filter>G-Logic\Data\GLItem\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemMix.h">
+      <Filter>G-Logic\Data\GLItemMix</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemMixMan.h">
+      <Filter>G-Logic\Data\GLItemMix</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLandMark.h">
+      <Filter>G-Logic\Data\GLLandMark</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLevelEtcFunction.h">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLevelFile.h">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLevelHead.h">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLevelRequire.h">
+      <Filter>G-Logic\Data\GLLevelFile</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMapAxisInfo.h">
+      <Filter>G-Logic\Data\GLMapAxisInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMapList.h">
+      <Filter>G-Logic\Data\GLMapList</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMapNode.h">
+      <Filter>G-Logic\Data\GLMapList</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMobSchedule.h">
+      <Filter>G-Logic\Data\GLMobSchedule</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLNote.h">
+      <Filter>G-Logic\Data\GLNote</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuest.h">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuestMan.h">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuestPlay.h">
+      <Filter>G-Logic\Data\GLQuest</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuestGenItem.h">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuestStart.h">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLQuestStep.h">
+      <Filter>G-Logic\Data\GLQuest\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkill.h">
+      <Filter>G-Logic\Data\GLSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillApply.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillBasic.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillDefine.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillExData.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillLearn.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSkillSpecial.h">
+      <Filter>G-Logic\Data\GLSkill\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLStringTable.h">
+      <Filter>G-Logic\Data\GLStringTable</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLTaxiData.h">
+      <Filter>G-Logic\Data\GLTaxiStation</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLTaxiStation.h">
+      <Filter>G-Logic\Data\GLTaxiStation</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcDialogue.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcDialogueCase.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcDialogueSet.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcTalk.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcTalkCondition.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcTalkControl.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcTalk\NpcTalkData.h">
+      <Filter>G-Logic\Data\NPCTalk</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLItemLink.h">
+      <Filter>G-Logic\Data\GLItemLink</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLActivity.h">
+      <Filter>G-Logic\Data\GLActivity</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLActivityData.h">
+      <Filter>G-Logic\Data\GLActivity</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAFKData.h">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCodex.h">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCodexData.h">
+      <Filter>G-Logic\Data\GLCodex</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlActivityMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlBaseMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlCaptureTheFlagMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlCaptureTheFlagMsgEnum.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlCharJoinMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlClubMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlCodexMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlConflictMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlCrowMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlFriendMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlInDunMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlInvenMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlInvenMsgEnum.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlNpcMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPartyMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPcMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPcMsg2.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPcMsgEnum.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPetMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPlayerRank.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPrivateMarket.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlQuestMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlSchoolWarsMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlSchoolWarsMsgEnum.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlServerMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlSkillMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlSummonMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlTradeMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlTyrannyMsg.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlTyrannyMsgEnum.h">
+      <Filter>G-Logic\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCOPY.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLFactEffect.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLFriendClient.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLGaeaClient.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLandManClient.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPartyClient.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLTradeClient.h">
+      <Filter>G-Logic\LogicClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharClient.h">
+      <Filter>G-Logic\LogicClient\ClientChar</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowClient.h">
+      <Filter>G-Logic\LogicClient\ClientCrow</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrowRenList.h">
+      <Filter>G-Logic\LogicClient\ClientCrow</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMaterialClient.h">
+      <Filter>G-Logic\LogicClient\ClientMaterial</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAnyPet.h">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPetClient.h">
+      <Filter>G-Logic\LogicClient\ClientPet</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAnySummon.h">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSummonClient.h">
+      <Filter>G-Logic\LogicClient\ClientSummon</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharacter.h">
+      <Filter>G-Logic\LogicClient\GLCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLARoundSlot.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCDMDefine.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLClubDeathMatch.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLGuidance.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLITEMLMT.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPrivateMarket.h">
+      <Filter>G-Logic\LogicServer</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAgentServer.h">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAGLandMan.h">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLClubMan.h">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSchoolFreePK.h">
+      <Filter>G-Logic\LogicServer\ServerAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCharAG.h">
+      <Filter>G-Logic\LogicServer\ServerAgent\AgentChar</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAutoLevel.h">
+      <Filter>G-Logic\LogicServer\ServerAgent\AutoLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAutoLevelMan.h">
+      <Filter>G-Logic\LogicServer\ServerAgent\AutoLevel</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLParty.h">
+      <Filter>G-Logic\LogicServer\ServerAgent\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPartyMan.h">
+      <Filter>G-Logic\LogicServer\ServerAgent\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLACTOR.h">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLEventProc.h">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\AIPlayerFoundation.h">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLifePilot.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLifeNames.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLifeHunt.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLifePopulation.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLifeVirtualSession.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\RanLife\RanLife.h">
+      <Filter>G-Logic\LogicServer\ServerField\RanLife</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLGaeaServer.h">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLLandMan.h">
+      <Filter>G-Logic\LogicServer\ServerField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLChar.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLDungeonBuffConfig.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLDungeonBuffState.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldChar</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLCrow.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldCrow</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLMaterial.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldMaterial</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPetField.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldPet</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLSummonField.h">
+      <Filter>G-Logic\LogicServer\ServerField\FieldSummon</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPartyField.h">
+      <Filter>G-Logic\LogicServer\ServerField\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPartyFieldMan.h">
+      <Filter>G-Logic\LogicServer\ServerField\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLStrikeM.h">
+      <Filter>G-Logic\StrikeSelector</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLStrikeSelector.h">
+      <Filter>G-Logic\StrikeSelector</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyranny.h">
+      <Filter>G-Logic\_PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyrannyData.h">
+      <Filter>G-Logic\_PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyrannyDefine.h">
+      <Filter>G-Logic\_PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyrannyAgent.h">
+      <Filter>G-Logic\_PVPTyranny\TyrannyAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyrannyField.h">
+      <Filter>G-Logic\_PVPTyranny\TyrannyField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPTyrannyClient.h">
+      <Filter>G-Logic\_PVPTyranny\TyrannyClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWars.h">
+      <Filter>G-Logic\_PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWarsData.h">
+      <Filter>G-Logic\_PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWarsDefine.h">
+      <Filter>G-Logic\_PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWarsField.h">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWarsAgent.h">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPSchoolWarsClient.h">
+      <Filter>G-Logic\_PVPSchoolWars\SchoolWarsClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlag.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlagData.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlagDefine.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlagAgent.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlagField.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPCaptureTheFlagClient.h">
+      <Filter>G-Logic\_PVPCaptureTheFlag\CaptureTheFlagClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlEmperiumMsg.h">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlEmperiumMsgEnum.h">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperium.h">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperiumData.h">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperiumDefine.h">
+      <Filter>G-Logic\_PVPEmperium</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperiumAgent.h">
+      <Filter>G-Logic\_PVPEmperium\EmperiumAgent</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperiumField.h">
+      <Filter>G-Logic\_PVPEmperium\EmperiumField</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPVPEmperiumClient.h">
+      <Filter>G-Logic\_PVPEmperium\EmperiumClient</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPassenger\GLPassenger.h">
+      <Filter>G-Logic\Vehicle Saddle\Server</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLPassenger\GLPassengerClient.h">
+      <Filter>G-Logic\Vehicle Saddle\Client</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLContrlPassengerMsg.h">
+      <Filter>G-Logic\Vehicle Saddle\GLMSG</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAutoSystem\GLAutoSystem.h">
+      <Filter>G-Logic\GLAutoSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLAutoSystem\GLAutoSystemMsg.h">
+      <Filter>G-Logic\GLAutoSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\GLBotSystem\GLBotSystem.h">
+      <Filter>G-Logic\GLBotSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="DxGameStage.h">
+      <Filter>GameStage</Filter>
+    </ClInclude>
+    <ClInclude Include="DxGlobalStage.h">
+      <Filter>GlobalStage</Filter>
+    </ClInclude>
+    <ClInclude Include="UFSafeNotify.h">
+      <Filter>GlobalStage</Filter>
+    </ClInclude>
+    <ClInclude Include="DxLobyStage.h">
+      <Filter>LobbyStage</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLContrlFreePKMsg.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLContrlFreePKMsgEnum.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLPVPFreePK.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLPVPFreePKClient.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLPVPFreePKData.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLPVPFreePKDefine.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="G-Logic\_PVPFreePK\GLPVPFreePKField.h">
+      <Filter>LG-7 FreePK</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientApex.h" />
+    <ClInclude Include="DxCharSham.h" />
+    <ClInclude Include="dxincommand.h" />
+    <ClInclude Include="DxParamSet.h" />
+    <ClInclude Include="DxServerInstance.h" />
+    <ClInclude Include="DxStage.h" />
+    <ClInclude Include="LG7DLL.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,64 @@
+RanLife AI commerce implementation boundaries
+
+F-only code. No production SQL or server execution is performed by these tests.
+
+Runtime hooks in RanLifeIntegratedField.cpp:
+ - Include RanLifeCommerceField.inl once after the normal GL includes.
+ - Call RanLife::MaintainCommerce(field,now) every integrated maintenance frame.
+ - Do not run generic hunter maintenance while RanLife::IsCommerceBusy(actor).
+ - The town SHOP path must not force-close shops that IsCommerceShop(actor) owns.
+ - Preserve the independent AFK start/revive path.
+
+Endpoints: persistent, exact live singleton AI UserNum==ChaNum in 20000..20499.
+Donors: configured hunters 20050..20499 whose desired hunt is enabled.
+Shops: 20000..20024, configured SHOP role, market map 22/0, same Field process.
+Distribution is an internal AI service, cross-map but never cross-Field; neither
+actor is teleported and no real player is selected as a donor/recipient.
+
+Only actual EMGEN_MOB inventory items with positive original serial, exchange
+permission and no event/nontrade disguise/quest/external pet or vehicle ownership
+are accepted. Timed items and stacks are conservatively excluded. Legacy pile
+sales delete by native ID across stacks and cannot prove every stack's origin.
+Both regular monster and boss drop generation use EMGEN_MOB. No stock is minted,
+given a new serial, relabelled or copied/deleted by this adapter.
+
+Each handoff uses the existing Field trade request/accept/register/lock/agree
+paths, waits their real three-second timer, revalidates endpoints and full item
+metadata, and verifies source absence plus destination presence after commit.
+Both AI are held while separate existing persistence saves are retried. The
+generic maintenance path resumes hunting using the existing desired deployment.
+One handoff at a time and bounded hunter/item scans limit per-frame work.
+
+Shops list their real eligible inventory through canonical PMarket registration
+and buy handlers. Their server permit exception is strictly persistent AI shop
+IDs 20000..20024 on map22/0, exact Field binding, live/entered/nohold/notrade.
+The normal player permit/cooldown/consumption path is unchanged. Existing server
+and per-map market enable rules are still enforced. AI permit validation rejects
+non-drop stock and prices outside 5,000..50,000 before opening.
+
+Prices are seeded random-looking integers 5,000..50,000 for each physical item,
+stable across reopening/restart. No fake purchase or fake sale is generated.
+Actual player purchases retain the canonical price, item-space, money and item
+identity checks of MsgPMarketBuy.
+
+Megaphones require and consume an actual owned ITEM_LOUDSPEAKER through
+MsgLoudSpeaker; no GM privilege or free broadcast bypass is granted. Links are
+converted from real currently listed inventory. Advertisements are capped at
+one per AI per five minutes and globally one per thirty seconds. A delayed
+scripted response may come from another live shop AI using canonical local chat,
+with separate global reply throttle and the same per-AI five-minute limit. This
+is scripted AI-to-AI conversation, not an external AI API or arbitrary player
+chat understanding. The adapter does not create megaphone inventory.
+
+IMPORTANT: Existing trade and private-market commits are RAM operations with
+separate autocommitted character/inventory saves. They are NOT atomic durable
+cross-character SQL transactions. A process crash between saves can still cause
+legacy duplicate/loss windows, including normal player purchases. This adapter
+does not invent a new database protocol and must not be advertised as crash-safe.
+An unresolved transfer invariant halts further commerce for operator review.
+
+Policy tests validate identities/provenance/pricing/rate-gate arithmetic only.
+Native compilation validates integration, not a live successful trade or sale.
+Live acceptance needs: real hunter mob/boss pickup -> real AI transfer -> shop
+listing -> real buyer purchase -> money/item ownership check -> restart check.
+No claim of that live acceptance is made without server/database execution.

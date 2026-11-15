@@ -1,0 +1,21 @@
+﻿SQL preparation validation (no database execution)
+
+01-Audit-CharacterLinks-ReadOnly.sql:
+- SQL Server 2008 ScriptDom: outer batch + 4 literal dynamic bodies PASS.
+- AST persistent-write prohibition PASS; only #RLAudit* local temp writes.
+
+02-Restore-MissingAI-FromBackup.sql:
+- SQL Server 2008 ScriptDom: outer batch + 30 complete literal/generated
+  query samples across ordinary and bracket/apostrophe DB-name fixtures PASS.
+- AST permits local #RLRepair* writes and exactly one INSERT template each
+  for dbo.ChaInfo and dbo.UserInven. No UPDATE/DELETE/MERGE/DBCC or persistent DDL.
+- Preview/default-off, source proof, collision, maintenance, reviewed-count,
+  trigger/FK and rollback source-contract checks PASS.
+
+Tools:
+D:\srcuf\Tools\TestRanLifeAIAuditSql.ps1
+D:\srcuf\Tools\TestRanLifeAICharacterRepairSql.ps1
+
+Not tested: live SQL data/schema binding, constraints/triggers/transaction effects,
+source-backup provenance, game/server startup or actual character restoration.
+This is a guarded preparation, not a claim that the production AI are repaired.

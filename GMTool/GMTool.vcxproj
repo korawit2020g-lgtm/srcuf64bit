@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{6C0CBB63-CBD7-4AB2-B372-D927998E3218}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>18.0.12106.202</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)_Build\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9d.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb_debug.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <OmitFramePointers>true</OmitFramePointers>
+      <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
+      <AdditionalIncludeDirectories>..\=DXInclude;..\=Include;..\=Lua\include;..\=TbbLib\include;..\=zlib;.\;..\Lib_Client;..\Lib_Client\NpcTalk;..\Lib_Client\G-Logic;..\Lib_Network;..\Lib_Engine;..\Lib_Engine\Common;..\Lib_Engine\DxCommon;..\Lib_Engine\DxCommon9;..\Lib_Engine\DxEffect;..\Lib_Engine\DxEffect\Char;..\Lib_Engine\DxEffect\EffAni;..\Lib_Engine\DxEffect\EffKeep;..\Lib_Engine\DxEffect\EffProj;..\Lib_Engine\DxEffect\Single;..\Lib_Engine\Dxframe;..\Lib_Engine\DxOctree;..\Lib_Engine\DxSound;..\Lib_Engine\G-Logic;..\Lib_Engine\GUInterface;..\Lib_Engine\Hash;..\Lib_Engine\Meshs;..\Lib_Engine\NaviMesh;..\Lib_Engine\TextTexture;..\Lib_Engine\Utils;..\Lib_Helper;..\Lib_ClientUI;..\Lib_ClientUI\Interface;..\=boost;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;KR_PARAM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <MinimalRebuild>true</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>..\=DXLib\dsound.lib;..\=DXLib\dinput8.lib;..\=DXLib\dxerr9.lib;..\=DXLib\d3dx9.lib;..\=DXLib\d3d9.lib;..\=DXLib\d3dxof.lib;..\=DXLib\dxguid.lib;..\=Library\ggsrvlib.lib;..\=Library\lzo2.lib;..\=Library\vorbisfile_static.lib;..\=Library\ogg_static.lib;..\=TbbLib\lib\tbb.lib;..\=Lua\lua50.lib;dbghelp.lib;winmm.lib;imm32.lib;version.lib;..\=boost\lib\libboost_regex-vc71-mt-1_34_1.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)_Bin\$(Configuration)\$(ProjectName).exe</OutputFile>
+      <IgnoreSpecificDefaultLibraries>libci.lib;libc.lib;libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(SolutionDir)_Bin\$(Configuration)\map_pdb\$(ProjectName).pdb</ProgramDatabaseFile>
+      <MapFileName />
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="..\res\Icon_Server.ico" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\dragitem.cur" />
+    <None Include="res\GMTool.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GMTool.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CharEditPageActivity.cpp" />
+    <ClCompile Include="CharEditPageBasic.cpp" />
+    <ClCompile Include="CharEditPageCoolTime.cpp" />
+    <ClCompile Include="CharEditPageInven.cpp" />
+    <ClCompile Include="CharEditPageItemFood.cpp" />
+    <ClCompile Include="CharEditPageLocker.cpp" />
+    <ClCompile Include="CharEditPagePutOn.cpp" />
+    <ClCompile Include="CharEditPageQuest.cpp" />
+    <ClCompile Include="CharEditPageSkills.cpp" />
+    <ClCompile Include="CharEditPageSlotAction.cpp" />
+    <ClCompile Include="CharEditPageSlotSkill.cpp" />
+    <ClCompile Include="CharEditTab.cpp" />
+    <ClCompile Include="DlgActivityEdit.cpp" />
+    <ClCompile Include="DlgActivityList.cpp" />
+    <ClCompile Include="DlgCharCopy.cpp" />
+    <ClCompile Include="DlgCharEdit.cpp" />
+    <ClCompile Include="DlgConfig.cpp" />
+    <ClCompile Include="DlgCrow.cpp" />
+    <ClCompile Include="DlgDatetime.cpp" />
+    <ClCompile Include="DlgEquipmentLockAdd.cpp" />
+    <ClCompile Include="DlgEquipmentLockEdit.cpp" />
+    <ClCompile Include="DlgInvenList.cpp" />
+    <ClCompile Include="DlgItem.cpp" />
+    <ClCompile Include="DlgLockerGoldEdit.cpp" />
+    <ClCompile Include="DlgLogin.cpp" />
+    <ClCompile Include="DlgMap.cpp" />
+    <ClCompile Include="DlgPetEdit.cpp" />
+    <ClCompile Include="DlgPetSkillList.cpp" />
+    <ClCompile Include="DlgPresetItem.cpp" />
+    <ClCompile Include="DlgPresetItemEdit.cpp" />
+    <ClCompile Include="DlgPresetSkill.cpp" />
+    <ClCompile Include="DlgPresetSkillEdit.cpp" />
+    <ClCompile Include="DlgQuest.cpp" />
+    <ClCompile Include="DlgShopItemEdit.cpp" />
+    <ClCompile Include="DlgShopItemList.cpp" />
+    <ClCompile Include="DlgSItemCustomEdit.cpp" />
+    <ClCompile Include="DlgSkill.cpp" />
+    <ClCompile Include="DlgSkillAdd.cpp" />
+    <ClCompile Include="DlgSkillLevelEdit.cpp" />
+    <ClCompile Include="DlgSkillList.cpp" />
+    <ClCompile Include="DlgUserCharacters.cpp" />
+    <ClCompile Include="DlgUserEdit.cpp" />
+    <ClCompile Include="DlgUserItemBank.cpp" />
+    <ClCompile Include="DlgUserLogLogin.cpp" />
+    <ClCompile Include="DlgUserLogPCID.cpp" />
+    <ClCompile Include="DlgUserNew.cpp" />
+    <ClCompile Include="DlgVehicleEdit.cpp" />
+    <ClCompile Include="GMTool.cpp" />
+    <ClCompile Include="GMToolDlg.cpp" />
+    <ClCompile Include="LockerPageItem1.cpp" />
+    <ClCompile Include="LockerPageItem2.cpp" />
+    <ClCompile Include="LockerPageItem3.cpp" />
+    <ClCompile Include="LockerPageItem4.cpp" />
+    <ClCompile Include="LockerPageItemP.cpp" />
+    <ClCompile Include="LockerPageMain.cpp" />
+    <ClCompile Include="LockerTab.cpp" />
+    <ClCompile Include="Logic\GMToolConfig.cpp" />
+    <ClCompile Include="Logic\GMToolGlobal.cpp" />
+    <ClCompile Include="Logic\GMToolGlobalDataCheck.cpp" />
+    <ClCompile Include="Logic\GMToolGlobalString.cpp" />
+    <ClCompile Include="Logic\GMToolLogs.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcBase.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcChar.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcCharCopy.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcCharRead.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcCharSave.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcCharUserInven.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcConn.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcEquipmentLock.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcGM.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcHenv.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcPet.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcShop.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcUser.cpp" />
+    <ClCompile Include="Logic\GMToolOdbcVehicle.cpp" />
+    <ClCompile Include="Logic\GMToolPresetItem.cpp" />
+    <ClCompile Include="Logic\GMToolPresetSkill.cpp" />
+    <ClCompile Include="Logic\GMToolShopData.cpp" />
+    <ClCompile Include="PageChar.cpp" />
+    <ClCompile Include="PageEquipmentLock.cpp" />
+    <ClCompile Include="PageItemShop.cpp" />
+    <ClCompile Include="PageMain.cpp" />
+    <ClCompile Include="PagePet.cpp" />
+    <ClCompile Include="PageUser.cpp" />
+    <ClCompile Include="PageVehicle.cpp" />
+    <ClCompile Include="PetEditPageBasic.cpp" />
+    <ClCompile Include="PetEditPageInven.cpp" />
+    <ClCompile Include="PetEditPageSkill.cpp" />
+    <ClCompile Include="PetEditPageSkillSlot.cpp" />
+    <ClCompile Include="PetEditTab.cpp" />
+    <ClCompile Include="SelColorDlg.cpp" />
+    <ClCompile Include="SheetWithTab.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="VehicleEditPageBasic.cpp" />
+    <ClCompile Include="VehicleEditPageColor.cpp" />
+    <ClCompile Include="VehicleEditPageInven.cpp" />
+    <ClCompile Include="VehicleEditTab.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CharEditPageActivity.h" />
+    <ClInclude Include="CharEditPageBasic.h" />
+    <ClInclude Include="CharEditPageCoolTime.h" />
+    <ClInclude Include="CharEditPageInven.h" />
+    <ClInclude Include="CharEditPageItemFood.h" />
+    <ClInclude Include="CharEditPageLocker.h" />
+    <ClInclude Include="CharEditPagePutOn.h" />
+    <ClInclude Include="CharEditPageQuest.h" />
+    <ClInclude Include="CharEditPageSkills.h" />
+    <ClInclude Include="CharEditPageSlotAction.h" />
+    <ClInclude Include="CharEditPageSlotSkill.h" />
+    <ClInclude Include="CharEditTab.h" />
+    <ClInclude Include="DlgActivityEdit.h" />
+    <ClInclude Include="DlgActivityList.h" />
+    <ClInclude Include="DlgCharCopy.h" />
+    <ClInclude Include="DlgCharEdit.h" />
+    <ClInclude Include="DlgConfig.h" />
+    <ClInclude Include="DlgCrow.h" />
+    <ClInclude Include="DlgDatetime.h" />
+    <ClInclude Include="DlgEquipmentLockAdd.h" />
+    <ClInclude Include="DlgEquipmentLockEdit.h" />
+    <ClInclude Include="DlgInvenList.h" />
+    <ClInclude Include="DlgItem.h" />
+    <ClInclude Include="DlgLockerGoldEdit.h" />
+    <ClInclude Include="DlgLogin.h" />
+    <ClInclude Include="DlgMap.h" />
+    <ClInclude Include="DlgPetEdit.h" />
+    <ClInclude Include="DlgPetSkillList.h" />
+    <ClInclude Include="DlgPresetItem.h" />
+    <ClInclude Include="DlgPresetItemEdit.h" />
+    <ClInclude Include="DlgPresetSkill.h" />
+    <ClInclude Include="DlgPresetSkillEdit.h" />
+    <ClInclude Include="DlgQuest.h" />
+    <ClInclude Include="DlgShopItemEdit.h" />
+    <ClInclude Include="DlgShopItemList.h" />
+    <ClInclude Include="DlgSItemCustomEdit.h" />
+    <ClInclude Include="DlgSkill.h" />
+    <ClInclude Include="DlgSkillAdd.h" />
+    <ClInclude Include="DlgSkillLevelEdit.h" />
+    <ClInclude Include="DlgSkillList.h" />
+    <ClInclude Include="DlgUserCharacters.h" />
+    <ClInclude Include="DlgUserEdit.h" />
+    <ClInclude Include="DlgUserItemBank.h" />
+    <ClInclude Include="DlgUserLogLogin.h" />
+    <ClInclude Include="DlgUserLogPCID.h" />
+    <ClInclude Include="DlgUserNew.h" />
+    <ClInclude Include="DlgVehicleEdit.h" />
+    <ClInclude Include="GMTool.h" />
+    <ClInclude Include="GMToolDlg.h" />
+    <ClInclude Include="GMToolTab.h" />
+    <ClInclude Include="LockerPageItem1.h" />
+    <ClInclude Include="LockerPageItem2.h" />
+    <ClInclude Include="LockerPageItem3.h" />
+    <ClInclude Include="LockerPageItem4.h" />
+    <ClInclude Include="LockerPageItemP.h" />
+    <ClInclude Include="LockerPageMain.h" />
+    <ClInclude Include="LockerTab.h" />
+    <ClInclude Include="Logic\GMToolConfig.h" />
+    <ClInclude Include="Logic\GMToolData.h" />
+    <ClInclude Include="Logic\GMToolGlobal.h" />
+    <ClInclude Include="Logic\GMToolLogs.h" />
+    <ClInclude Include="Logic\GMToolOdbcBase.h" />
+    <ClInclude Include="Logic\GMToolOdbcConn.h" />
+    <ClInclude Include="Logic\GMToolOdbcHenv.h" />
+    <ClInclude Include="Logic\GMToolPresetItem.h" />
+    <ClInclude Include="Logic\GMToolPresetSkill.h" />
+    <ClInclude Include="Logic\GMToolShopData.h" />
+    <ClInclude Include="PageChar.h" />
+    <ClInclude Include="PageEquipmentLock.h" />
+    <ClInclude Include="PageItemShop.h" />
+    <ClInclude Include="PageMain.h" />
+    <ClInclude Include="PagePet.h" />
+    <ClInclude Include="PageUser.h" />
+    <ClInclude Include="PageVehicle.h" />
+    <ClInclude Include="PetEditPageBasic.h" />
+    <ClInclude Include="PetEditPageInven.h" />
+    <ClInclude Include="PetEditPageSkill.h" />
+    <ClInclude Include="PetEditPageSkillSlot.h" />
+    <ClInclude Include="PetEditTab.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SelColorDlg.h" />
+    <ClInclude Include="SheetWithTab.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="VehicleEditPageBasic.h" />
+    <ClInclude Include="VehicleEditPageColor.h" />
+    <ClInclude Include="VehicleEditPageInven.h" />
+    <ClInclude Include="VehicleEditTab.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BugTrap\BugTrap.vcxproj">
+      <Project>{649f96c2-4f95-49f4-94ed-50affabb6a5e}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_ClientUI\Lib_ClientUI.vcxproj">
+      <Project>{07ce590d-8516-4147-87d1-8e1ccd79e73e}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Client\Lib_Client.vcxproj">
+      <Project>{48c5f730-9c88-401b-bd25-6f2c100b5064}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Engine\Lib_Engine.vcxproj">
+      <Project>{27341a10-337a-4cc7-874d-e55fed7f6969}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Helper\Lib_Helper.vcxproj">
+      <Project>{fc0c5787-acbd-4dad-8aed-f327af24fd07}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+    <ProjectReference Include="..\Lib_Network\Lib_Network.vcxproj">
+      <Project>{4a8f6fca-ebcd-476a-8a27-023178ea2f73}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="GMTool.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

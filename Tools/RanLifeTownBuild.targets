@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildThisFileDirectory)RanLifeIsolatedBuild.targets" />
+  <!-- New isolated objects do not depend on a regenerated PCH signature.
+       Unchanged baseline objects retain their original matching stdafx.obj. -->
+  <ItemDefinitionGroup Condition="'$(MSBuildProjectName)' == 'Lib_Client'">
+    <ClCompile><PrecompiledHeader>NotUsing</PrecompiledHeader></ClCompile>
+  </ItemDefinitionGroup>
+</Project>

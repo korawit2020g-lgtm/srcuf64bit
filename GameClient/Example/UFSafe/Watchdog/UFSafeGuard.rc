@@ -1,0 +1,6 @@
+// /*ufdev safe*/
+#include "UFGuardRes.h"
+
+/////////////////////////////////////////////////////////////////////////////
+// Application icon. The lowest-ID icon is what Explorer shows for the .exe.
+IDI_UFSAFEGUARD         ICON         "..\\ico\\ufdevsafez.ico"
