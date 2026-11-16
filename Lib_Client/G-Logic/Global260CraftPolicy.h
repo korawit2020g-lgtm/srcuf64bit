@@ -5,6 +5,7 @@
 #include "GLItemMix.h"
 #include "Global260AdditionalBases.h"
 #include "Global260CuratedSelection.h"
+#include "ArmorRewardsCraftPolicy.h"
 
 // Read-only preflight. It never charges gold, consumes items or writes state.
 namespace Global260Craft
@@ -14,7 +15,7 @@ namespace Global260Craft
 
     inline bool IsManaged(const ITEM_MIX& recipe)
     {
-        return recipe.sResultItem.sNID.wMainID==2800 ||
+        return ArmorRewardsCraft::IsManaged(recipe) || recipe.sResultItem.sNID.wMainID==2800 ||
             (recipe.dwKey>=FIRST_RECIPE_KEY && recipe.dwKey<FIRST_RECIPE_KEY+RECIPE_COUNT);
     }
 
@@ -32,11 +33,12 @@ namespace Global260Craft
 
     inline bool DefinitionValid(const ITEM_MIX& recipe,const SITEM* result,const SITEM* const definitions[ITEMMIX_ITEMNUM])
     {
+        if(ArmorRewardsCraft::IsManaged(recipe)) return ArmorRewardsCraft::DefinitionValid(recipe,result,definitions);
         const WORD sub=recipe.sResultItem.sNID.wSubID;
         const bool finalTier=(sub%2)!=0;
         if(!result || recipe.sResultItem.sNID.wMainID!=2800 || sub>=RECIPE_COUNT || !IsCuratedSub(sub) ||
             result->sBasicOp.sNativeID!=recipe.sResultItem.sNID || recipe.dwKey!=FIRST_RECIPE_KEY+sub ||
-            recipe.sResultItem.nNum!=1 || recipe.dwRate!=100 || recipe.dwPrice!=(finalTier?500000U:100000U) ||
+            recipe.sResultItem.nNum!=1 || recipe.dwRate!=(finalTier?60U:70U) || recipe.dwPrice!=(finalTier?500000U:100000U) ||
             recipe.wLevelReq!=260 || recipe.bGenerateRandomValue || recipe.dwData1 || recipe.dwData2 ||
             recipe.cDAMAGE || recipe.cDEFENSE || recipe.cRESIST_FIRE || recipe.cRESIST_ICE ||
             recipe.cRESIST_ELEC || recipe.cRESIST_POISON || recipe.cRESIST_SPIRIT ||
@@ -49,12 +51,12 @@ namespace Global260Craft
         for(int i=0;i<ITEMMIX_ITEMNUM;++i)
         {
             const ITEMMIX_DATA& row=recipe.sMeterialItem[i];
-            if(row.sNID==SNATIVEID(false)) { if(row.nNum) return false;continue; }
+            if(row.sNID==SNATIVEID(false)) { if(row.nNum || row.bKeepOnFail) return false;continue; }
             if(!row.nNum || !definitions[i] || definitions[i]->sBasicOp.sNativeID!=row.sNID) return false;
             for(int j=0;j<i;++j) if(recipe.sMeterialItem[j].sNID==row.sNID) return false;
             if(definitions[i]->sBasicOp.emItemType==ITEM_SUIT)
             {
-                if(row.nNum!=1) return false;
+                if(row.nNum!=1 || row.bKeepOnFail!=(finalTier?TRUE:FALSE)) return false;
                 if(finalTier && (row.sNID.wMainID!=2800 || row.sNID.wSubID!=sub-1)) return false;
                 if(!finalTier) {
                     if(definitions[i]->sSuitOp.emSuit>=SUIT_UPPER && definitions[i]->sSuitOp.emSuit<=SUIT_FOOT &&
@@ -72,7 +74,7 @@ namespace Global260Craft
             }
             else
             {
-                if(definitions[i]->sBasicOp.emItemType!=ITEM_MATERIALS || row.sNID.wMainID!=950) return false;
+                if(row.bKeepOnFail || definitions[i]->sBasicOp.emItemType!=ITEM_MATERIALS || row.sNID.wMainID!=950) return false;
                 unsigned expected=0;
                 if(row.sNID.wSubID==260) expected=finalTier?60:20;
                 else if(row.sNID.wSubID==261 || row.sNID.wSubID==262) expected=finalTier?30:5;
@@ -92,7 +94,7 @@ namespace Global260Craft
     {
         if(!DefinitionValid(recipe,result,definitions)) return INVALID_RECIPE;
         if(batchCount!=1) return INVALID_BATCH;
-        if(level<260) return LOW_LEVEL;
+        if(level<recipe.wLevelReq) return LOW_LEVEL;
         if(gold<0 || gold<recipe.dwPrice) return NO_MONEY;
         if(!hasSpace) return NO_SPACE;
         for(int i=0;i<ITEMMIX_ITEMNUM;++i)

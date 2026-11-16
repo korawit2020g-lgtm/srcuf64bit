@@ -1,6 +1,7 @@
 #include "stdafx.h"
 #include "s_COdbcManager.h"
 #include "UFRebirthDatabaseScope.h"
+#include "UFAccountRewardDatabaseScope.h"
 #include "s_CDbAction.h"
 
 #ifdef _DEBUG
@@ -21,6 +22,8 @@ int COdbcManager::GetCharacterInfo(int nUserNumber,
 	UFRebirth::DatabaseScope rebirthScope(m_pGameDB,DWORD(nChaNum));
 	if (!rebirthScope.Valid() || !rebirthScope.ReadState(DWORD(nUserNumber),DWORD(nChaNum),
 		pChaData2->m_dwRebirthRound,pChaData2->m_dwRebirthExtraStats,pChaData2->m_dwRebirthExtraSkills)) return DB_ERROR;
+	if (!UFAccountReward::ReadGeneration(rebirthScope,DWORD(nUserNumber),DWORD(nChaNum),
+		pChaData2->m_dwAccountRewardGeneration)) return DB_ERROR;
 	int nRowCount = 0;
 	SQLRETURN sReturn = 0;
 	ODBC_STMT* pConn = m_pGameDB->GetConnection();

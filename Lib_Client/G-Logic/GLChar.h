@@ -67,6 +67,7 @@ class GLChar : public GLCHARLOGIC, public GLACTOR
 public:
     UFRebirth::State m_paidRebirth;
     HRESULT MsgPaidRebirth(NET_MSG_GENERIC* message);
+    HRESULT ClaimAccountReward(DWORD quest);
     SensitiveRequestGate m_sensitiveGate;
 private:
     GLDUNGEON_BUFF_STATE<SYSTEM_BUFF_SIZE> m_sDungeonBuffState;
@@ -1040,7 +1041,7 @@ protected:
 
 	HRESULT MsgItemShopOpen( NET_MSG_GENERIC* nmg );	// ItemShopOpen
 
-	bool CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const* selected);
+	bool CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const* selected,bool* succeeded=NULL);
 	HRESULT MsgReqItemMix( NET_MSG_GENERIC* nmg );		// ItemMIx
 
 	// PET

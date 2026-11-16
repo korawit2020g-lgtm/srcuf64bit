@@ -9259,15 +9259,19 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	{
 		const SINVENITEM* selected[ITEMMIX_ITEMNUM] = {0};
 		for ( int i=0; i<ITEMMIX_ITEMNUM; ++i ) selected[i] = pInvenItem[i];
-		if ( !CommitGlobal260Craft(*pItemMix,selected) )
+		bool succeeded=false;
+		if ( !CommitGlobal260Craft(*pItemMix,selected,&succeeded) )
 		{
 			NetMsgFB.emFB = EMITEM_MIX_FB_FAIL;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 			return E_FAIL;
 		}
-		NetMsgFB.emFB = EMITEM_MIX_FB_OK;
-		NetMsgFB.sNativeID = pItemMix->sResultItem.sNID;
-		NetMsgFB.wTurnNum = 1;
+		NetMsgFB.emFB = succeeded ? EMITEM_MIX_FB_OK : EMITEM_MIX_FB_FAIL;
+		if ( succeeded )
+		{
+			NetMsgFB.sNativeID = pItemMix->sResultItem.sNID;
+			NetMsgFB.wTurnNum = 1;
+		}
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return S_OK;
 	}

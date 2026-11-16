@@ -5,17 +5,23 @@ param(
     [ValidateSet('Both','Server','Client')][string]$Target='Both',
     [switch]$ForceCompile,
     [string]$Message='',
-    [string]$BranchName=''
+    [string]$BranchName='',
+    [string]$GameDataRoot=''
 )
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 if(Get-Variable PSNativeCommandUseErrorActionPreference -ErrorAction SilentlyContinue){$PSNativeCommandUseErrorActionPreference=$false}
+# Keep the console and native-command pipes on the same encoding in both hosts.
+$utf8=New-Object Text.UTF8Encoding($false)
+[Console]::InputEncoding=$utf8
+[Console]::OutputEncoding=$utf8
+$OutputEncoding=$utf8
 $root=[IO.Path]::GetFullPath($PSScriptRoot).TrimEnd('\')
 $settings=Import-PowerShellDataFile -LiteralPath (Join-Path $root 'Tools\Harness\Settings.psd1')
+if(-not $GameDataRoot){$GameDataRoot=$settings.GameDataRoot}
 if($root -ne $settings.SourceRoot){throw 'Use the primary source checkout F:\srcuf64bit. The existing build has an F: output fence.'}
 $git=(Get-Command git.exe -ErrorAction Stop).Source
 $shell=[Diagnostics.Process]::GetCurrentProcess().MainModule.FileName
-$utf8=New-Object Text.UTF8Encoding($false)
 $script:steps=$null
 $script:runFolder=$null
 
@@ -35,6 +41,7 @@ function Invoke-Check {
     if($LASTEXITCODE -ne 0 -or $repo.TrimEnd('\') -ne $root){throw 'This folder is not the primary Git repository.'}
     $required=@('RanOnline-Server-x64.sln','GameClient\GameClient.vcxproj','Build-Reconstructed.ps1',
         'Directory.Build.targets','ReconstructionImportSerial.targets','Tools\Harness\Test-Source.ps1','Tools\Harness\Test-RepositoryInputs.ps1',
+        'Tools\Harness\Test-ArmorRewards.ps1','Tests\Fixtures\ArmorRewards\Fixture-Manifest.json',
         '=ZLIB\x64\zlibstat64.lib','=ZLIB\x64\Unzip64.lib','=Library\x64\lzo2.lib','=Lua\x64\lua50.lib',
         'ThirdParty\ServerX64Compat\x64\Release\ServerX64Compat.lib',
         'ThirdParty\Microsoft.DXSDK.D3DX.9.29.952.3\build\native\release\lib\x64\d3dx9.lib',
@@ -45,7 +52,7 @@ function Invoke-Check {
     foreach($path in @($settings.MSBuild,$settings.VcVarsAll,$settings.Compiler)){
         if(-not(Test-Path -LiteralPath $path -PathType Leaf)){throw ('Required tool missing: '+$path)}
     }
-    foreach($relative in @('Dev.ps1','Tools\Harness\Test-Source.ps1','Build-Reconstructed.ps1')){
+    foreach($relative in @('Dev.ps1','Tools\Harness\Test-Source.ps1','Tools\Harness\Test-ArmorRewards.ps1','Build-Reconstructed.ps1')){
         $tokens=$null;$errors=$null
         [void][Management.Automation.Language.Parser]::ParseFile((Join-Path $root $relative),[ref]$tokens,[ref]$errors)
         if(@($errors).Count){throw ('PowerShell syntax errors: '+$relative)}
@@ -102,7 +109,7 @@ function Invoke-Build {
     $script:steps.Add([ordered]@{Step='ArtifactArchitectures';Status='PASS';Files=$artifacts.Count;Manifest=(Join-Path $script:runFolder 'artifacts.json')})
 }
 function Invoke-Tests {
-    Invoke-ChildScript -Name 'Tests' -Path (Join-Path $root 'Tools\Harness\Test-Source.ps1') -Arguments @('-SourceRoot',$root,'-Architecture','both','-OutputRoot',(Join-Path $script:runFolder 'tests'),'-VcVarsAll',$settings.VcVarsAll,'-ToolsetVersion',$settings.ToolsetVersion)
+    Invoke-ChildScript -Name 'Tests' -Path (Join-Path $root 'Tools\Harness\Test-Source.ps1') -Arguments @('-SourceRoot',$root,'-Architecture','both','-OutputRoot',(Join-Path $script:runFolder 'tests'),'-VcVarsAll',$settings.VcVarsAll,'-ToolsetVersion',$settings.ToolsetVersion,'-GameDataRoot',$GameDataRoot)
 }
 function Invoke-Status {
     Invoke-Git -Arguments @('status','--short','--branch')
@@ -170,19 +177,19 @@ if($Task -eq 'Menu'){
     do{
         Write-Host ''
         Write-Host 'RAN - F:\srcuf64bit' -ForegroundColor Cyan
-        Write-Host '1  ตรวจเครื่องมือและไฟล์ที่ต้องใช้'
-        Write-Host '2  บิลด์ Server + MiniA'
-        Write-Host '3  ทดสอบซอร์สแบบออฟไลน์'
-        Write-Host '4  บิลด์ Server + MiniA แล้วทดสอบ'
-        Write-Host '5  ดูสาขาและไฟล์ที่แก้ไขใน Git'
-        Write-Host '6  บันทึกเวอร์ชันของซอร์สที่แก้ไขทั้งหมด'
-        Write-Host '7  สร้างสาขาสำหรับงานใหม่'
-        Write-Host '0  ออก'
-        $choice=Read-Host 'เลือกหมายเลข'
+        Write-Host '1  Check tools and required files'
+        Write-Host '2  Build Server x64 + MiniA x86'
+        Write-Host '3  Test source + armor drop / craft / Keep'
+        Write-Host '4  Build Server + MiniA, then run ALL tests'
+        Write-Host '5  Git status and changed files'
+        Write-Host '6  Save ALL source changes to Git'
+        Write-Host '7  Create a new Git branch'
+        Write-Host '0  Exit'
+        $choice=Read-Host 'Select number'
         $operation=switch($choice){'1'{'Check'}'2'{'Build'}'3'{'Test'}'4'{'All'}'5'{'Status'}'6'{'Save'}'7'{'Branch'}default{''}}
         if($operation){
-            if($operation -eq 'Save'){$Message=Read-Host 'อธิบายสิ่งที่แก้ไขในเวอร์ชันนี้'}
-            if($operation -eq 'Branch'){$BranchName=Read-Host 'ชื่อสาขา เช่น fix/monster-wave'}
+            if($operation -eq 'Save'){$Message=Read-Host 'Commit message (describe your changes)'}
+            if($operation -eq 'Branch'){$BranchName=Read-Host 'Branch name (example: fix/monster-wave)'}
             [void](Invoke-Operation -Operation $operation)
         }
     }while($choice -ne '0')

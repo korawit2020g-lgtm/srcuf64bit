@@ -9,7 +9,8 @@ param(
     [ValidateSet('both','x86','x64')][string]$Architecture = 'both',
     [string]$OutputRoot = '',
     [string]$VcVarsAll = '',
-    [string]$ToolsetVersion = ''
+    [string]$ToolsetVersion = '',
+    [string]$GameDataRoot = ''
 )
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
@@ -21,6 +22,7 @@ $taskSetupError = $null
 $taskToolchain = $null
 $taskInputs = @{}
 $taskExit = 2
+$taskArmorSummaryFile = $null
 
 function Get-InstalledCompiler {
     param([xml]$Project)
@@ -201,7 +203,9 @@ try {
     $taskRequired = @('Lib_Client\Lib_Client.vcxproj','Tests\CharacterWirePacketFixture.cpp','Tools\EmperiumPacketSizeCheck.cpp',
         'Tests\StorageGridSafetyTests.cpp','Tests\RanLifeSupplyPolicyTests.cpp','Lib_ClientUI\Interface\StoragePage.cpp',
         'Lib_ClientUI\Interface\StoragePage.h','Lib_Client\G-Logic\GLCharDefine.h','Lib_Client\G-Logic\GLContrlEmperiumMsg.h',
-        'Lib_Client\G-Logic\GLContrlMsg.h','Lib_Client\G-Logic\RanLife\RanLifeSupplyPolicy.h')
+        'Lib_Client\G-Logic\GLContrlMsg.h','Lib_Client\G-Logic\RanLife\RanLifeSupplyPolicy.h',
+        'Tools\Harness\Test-ArmorRewards.ps1','Tests\ArmorRewardNativeTests.cpp','Tests\NativeCraftChanceTests.cpp',
+        'Tests\Fixtures\ArmorRewards\Fixture-Manifest.json')
     foreach ($taskRelative in $taskRequired) {
         $taskPath = Join-Path $SourceRoot $taskRelative
         if (-not (Test-Path -LiteralPath $taskPath -PathType Leaf)) { throw ('Required source fixture/header missing: ' + $taskRelative) }
@@ -243,6 +247,21 @@ try {
         }
         Add-ParityResult 'EmperiumPacketSizesIdentical' $taskEqual 'All eight native Emperium message sizes must match across x86/x64; host pointer size is excluded.'
     }
+    $taskArmorOutput = Join-Path $taskRun 'armor-rewards'
+    $taskArmorSummaryFile = Join-Path $taskArmorOutput 'summary.json'
+    $taskArmorArguments = @('-SourceRoot',$SourceRoot,'-OutputRoot',$taskArmorOutput,'-Architecture',$Architecture,
+        '-VcVarsAll',$taskToolchain.vcvarsall,'-ToolsetVersion',$taskToolchain.version)
+    if ($GameDataRoot) { $taskArmorArguments += @('-GameDataRoot',$GameDataRoot) }
+    $taskShell = [Diagnostics.Process]::GetCurrentProcess().MainModule.FileName
+    & $taskShell -NoLogo -NoProfile -ExecutionPolicy Bypass -File (Join-Path $SourceRoot 'Tools\Harness\Test-ArmorRewards.ps1') @taskArmorArguments
+    $taskArmorExit = $LASTEXITCODE
+    if (-not (Test-Path -LiteralPath $taskArmorSummaryFile -PathType Leaf)) { throw 'Armor reward tests did not produce their required summary.' }
+    $taskArmorSummary = ConvertFrom-Json ([IO.File]::ReadAllText($taskArmorSummaryFile))
+    foreach ($taskArmorResult in $taskArmorSummary.tests) { $taskResults.Add($taskArmorResult) }
+    if ($taskArmorExit -ne 0 -or $taskArmorSummary.exitCode -ne 0) {
+        if ($taskArmorSummary.setupError) { throw ('Armor reward setup failed: ' + $taskArmorSummary.setupError) }
+        $taskResults.Add([pscustomobject]@{name='ArmorRewardsRunner';architecture=$Architecture;status='FAIL';detail=('See ' + $taskArmorSummaryFile)})
+    }
     foreach ($taskRelative in $taskRequired) {
         if ((Get-FileHash -LiteralPath (Join-Path $SourceRoot $taskRelative) -Algorithm SHA256).Hash -ne $taskInputs[$taskRelative]) { throw ('Test input changed during run: ' + $taskRelative) }
     }
@@ -255,9 +274,9 @@ try {
     $taskSummary = [ordered]@{schemaVersion=1;startedUtc=$taskStarted.ToString('o');completedUtc=[DateTime]::UtcNow.ToString('o');
         sourceRoot=$SourceRoot;architecture=$Architecture;runDirectory=$taskRun;toolchain=$taskToolchain;exitCode=$taskExit;setupError=$taskSetupError;
         passCount=@($taskResults | Where-Object { $_.status -eq 'PASS' }).Count;failCount=@($taskResults | Where-Object { $_.status -eq 'FAIL' }).Count;
-        tests=$taskResults.ToArray();sourceInputSHA256=$taskInputs;
-        scope='Offline existing fixtures/production storage bodies only; no engine/game build, deployment, server process, network or database execution.';
-        limits='Storage uses bounded UI mocks. Supply exercises policy timing/revision with no native purchases. Native packet tests check layout/bytes, not live client/server interoperability.'}
+        tests=$taskResults.ToArray();sourceInputSHA256=$taskInputs;armorSummary=$taskArmorSummaryFile;gameDataRoot=$GameDataRoot;
+        scope='Offline source/native armor regressions, committed drop/mix/Keep fixtures and optional read-only game data audit. No deployment, server process, network or database execution.';
+        limits='Storage uses bounded UI mocks. Supply checks policy without native purchases. Packets check layout/bytes, not live interoperability. Armor uses actual native readers/inventory transactions; quest proof uses a production-template adapter, not live delivery/persistence.'}
     if ($taskSummaryFile) {
         $taskJson = $taskSummary | ConvertTo-Json -Depth 9
         [IO.File]::WriteAllText($taskSummaryFile,$taskJson,[Text.UTF8Encoding]::new($false))

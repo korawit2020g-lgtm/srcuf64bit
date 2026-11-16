@@ -8,8 +8,10 @@
 // A server-thread memory transaction only. Durable crash recovery is separate.
 namespace Global260Craft
 {
-    enum Step { CLONED, RESULT_INSERT, CONSUMED, COMMIT_READY };
+    enum Step { CLONED, RESULT_INSERT, CONSUMED, COMMIT_READY, ROLLED };
     typedef bool (*Checkpoint)(Step,unsigned);
+    typedef bool (*Roll)(DWORD);
+    typedef bool (*PrepareOutput)(SITEMCUSTOM&);
     struct Change
     {
         SINVENITEM before;
@@ -21,14 +23,16 @@ namespace Global260Craft
         std::vector<Change> changes;
         SINVENITEM inserted;
         LONGLONG goldBefore,goldAfter;
-        Outcome():goldBefore(0),goldAfter(0) {}
+        bool succeeded;
+        Outcome():goldBefore(0),goldAfter(0),succeeded(false) {}
     };
 
     inline bool Allowed(Checkpoint checkpoint,Step step,unsigned index=0)
     { return !checkpoint || checkpoint(step,index); }
 
     inline bool Commit(const ITEM_MIX& recipe,GLInventory& inventory,LONGLONG& gold,WORD level,
-        const SITEMCUSTOM& output,const SINVENITEM* const* selected,Outcome& outcome,Checkpoint checkpoint=NULL)
+        const SITEMCUSTOM& output,const SINVENITEM* const* selected,Outcome& outcome,Checkpoint checkpoint=NULL,
+        bool forcedSuccess=true,Roll roll=NULL,PrepareOutput prepareOutput=NULL)
     {
         // No messages, tracking requests or mutation of live inventory before swap.
         try
@@ -69,17 +73,27 @@ namespace Global260Craft
                 // Preserve all auxiliary metadata, including shop fields and legacy disguise bytes.
                 *copied=*item;
             }
-            if(!Allowed(checkpoint,CLONED) || !Allowed(checkpoint,RESULT_INSERT) || !working.InsertItem(output,x,y)) return false;
+            if(!Allowed(checkpoint,CLONED)) return false;
+            // The server supplies the only live RNG call. Invalid requests and
+            // clone failures do not roll; deterministic tests can force either outcome.
+            const bool succeeded=roll ? roll(recipe.dwRate) : forcedSuccess;
+            if(!Allowed(checkpoint,ROLLED)) return false;
+            if(succeeded && (!Allowed(checkpoint,RESULT_INSERT) || !working.InsertItem(output,x,y))) return false;
             Outcome pending;pending.changes.reserve(original->size());
-            SINVENITEM* inserted=working.GetItem(x,y);if(!inserted) return false;
-            inserted->wItemPrice=0;inserted->wItemStock=0;inserted->wItemCtg=0;
-            inserted->wCurrency=0;inserted->wDiscount=0;inserted->wBackX=0;inserted->wBackY=0;
-            std::memset(inserted->szPurKey,0,sizeof(inserted->szPurKey));
-            pending.inserted=*inserted;pending.goldBefore=gold;pending.goldAfter=gold-recipe.dwPrice;
+            pending.succeeded=succeeded;pending.goldBefore=gold;pending.goldAfter=gold-recipe.dwPrice;
+            if(succeeded)
+            {
+                SINVENITEM* inserted=working.GetItem(x,y);if(!inserted) return false;
+                inserted->wItemPrice=0;inserted->wItemStock=0;inserted->wItemCtg=0;
+                inserted->wCurrency=0;inserted->wDiscount=0;inserted->wBackX=0;inserted->wBackY=0;
+                std::memset(inserted->szPurKey,0,sizeof(inserted->szPurKey));
+                pending.inserted=*inserted;
+            }
 
             for(int i=0;i<ITEMMIX_ITEMNUM;++i)
             {
                 if(recipe.sMeterialItem[i].sNID==SNATIVEID(false)) continue;
+                if(!succeeded && recipe.sMeterialItem[i].bKeepOnFail) continue;
                 WORD needed=recipe.sMeterialItem[i].nNum;
                 while(needed)
                 {
@@ -105,9 +119,18 @@ namespace Global260Craft
                 }
             }
             if(!Allowed(checkpoint,COMMIT_READY)) return false;
+            if(succeeded && prepareOutput)
+            {
+                SINVENITEM* inserted=working.GetItem(x,y);
+                if(!inserted || !prepareOutput(inserted->sItemCustom) ||
+                    inserted->sItemCustom.sNativeID!=recipe.sResultItem.sNID ||
+                    !Pristine(inserted->sItemCustom,*result)) return false;
+                pending.inserted=*inserted;
+            }
             // Populate outgoing data first; the commit itself allocates nothing.
             outcome.changes.swap(pending.changes);outcome.inserted=pending.inserted;
             outcome.goldBefore=pending.goldBefore;outcome.goldAfter=pending.goldAfter;
+            outcome.succeeded=pending.succeeded;
             inventory.SwapContents(working);
             gold=outcome.goldAfter;
             return true;

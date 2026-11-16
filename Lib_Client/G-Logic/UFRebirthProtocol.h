@@ -7,7 +7,7 @@ namespace UFRebirth
 {
     const EMNET_MSG RequestType=EMNET_MSG(NET_MSG_BASE+3876);
     const EMNET_MSG ReplyType=EMNET_MSG(NET_MSG_BASE+3877);
-    enum { RequiredLevel=260, ResetLevel=200, Cost=50, Limit=10, Version=1 };
+    enum { RequiredLevel=260, ResetLevel=200, Cost=50, Limit=20, Version=1 };
     enum Phase { Preview=0, Commit=1, Status=2 };
     enum Result { Success=0, Disabled, WrongLevel, LimitReached, Unsafe,
         InsufficientPoints, QuoteExpired, DatabaseError, Indeterminate, Busy, InvalidSettings };

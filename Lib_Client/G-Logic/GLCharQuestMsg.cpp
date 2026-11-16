@@ -9,6 +9,7 @@
 #include "./GLGaeaServer.h"
 
 #include "../NpcTalk/NpcTalk.h"
+#include "UFAccountRewardServer.inl"
 
 #ifdef _DEBUG
 #define new DEBUG_NEW
@@ -16,6 +17,7 @@
 
 HRESULT GLChar::MsgReqNpcQuestStart ( NET_MSG_GENERIC* nmg )
 {
+    if(!nmg || nmg->dwSize!=sizeof(GLMSG::SNETPC_REQ_QUEST_START) || !m_pLandMan) return E_FAIL;
 	GLMSG::SNETPC_REQ_QUEST_START *pNetMsg = (GLMSG::SNETPC_REQ_QUEST_START *) nmg;
 
 	GLMSG::SNETPC_REQ_QUEST_START_FB NetMsgFB;
@@ -62,6 +64,14 @@ HRESULT GLChar::MsgReqNpcQuestStart ( NET_MSG_GENERIC* nmg )
 
 	//	Note : 퀘스트 시작을 위한 검사.
 	//
+    if(UFAccountReward::IsQuest(dwQUESTID))
+    {
+        const D3DXVECTOR3 delta=m_vPos-pNPC->GetPosition();
+        if(pNPC->m_pCrowData->sNativeID.wMainID!=51 || pNPC->m_pCrowData->sNativeID.wSubID!=91 ||
+            D3DXVec3LengthSq(&delta)>150.0f*150.0f || !pTalk->DoTEST(this,dwIndex)) return E_FAIL;
+        return ClaimAccountReward(dwQUESTID);
+    }
+
 	GLQUEST* pQUEST = GLQuestMan::GetInstance().Find ( dwQUESTID );
 	if ( !pQUEST || (dwQUESTID==Global260StarterQuest::QuestID && !Global260StarterQuest::DefinitionSafe(*pQUEST)) ||
 		(Global260ProductionQuests::IsQuest(dwQUESTID) &&

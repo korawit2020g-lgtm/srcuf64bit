@@ -79,7 +79,7 @@ namespace UFRebirth
                 if (!SQL_SUCCEEDED(SQLGetData(connection->hStmt,i+1,SQL_C_SBIGINT,&values[i],sizeof(values[i]),&length)) ||
                     length==SQL_NULL_DATA || values[i]<0 || values[i]>4294967295LL) return false;
             }
-            if (values[0]>10) return false;
+            if (values[0]>20) return false;
             round=DWORD(values[0]);extraStats=DWORD(values[1]);extraSkills=DWORD(values[2]);
             Reset();return true;
         }

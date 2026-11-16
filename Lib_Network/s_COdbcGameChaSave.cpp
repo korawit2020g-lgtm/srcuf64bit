@@ -1,6 +1,8 @@
 #include "stdafx.h"
 #include "s_COdbcManager.h"
 #include "UFRebirthDatabaseScope.h"
+#include "UFAccountRewardDatabaseScope.h"
+#include "UFAccountRewardFieldControl.h"
 #include "s_CDbAction.h"
 
 #ifdef _DEBUG
@@ -9,6 +11,7 @@
 
 // ĳ���͸� �����Ѵ�
 #include "UFRebirthDatabase.inl"
+#include "UFAccountRewardDatabase.inl"
 
 int	COdbcManager::SaveCharacter(LPVOID _pbuffer)
 {	
@@ -16,7 +19,14 @@ int	COdbcManager::SaveCharacter(LPVOID _pbuffer)
 	// A failure may leave a partial save. The caller must retain its save fence.
 	if (_pbuffer == NULL || m_pGameDB == NULL) return DB_ERROR;
 
-	SCHARDATA2* pCharData2 = reinterpret_cast<SCHARDATA2*> ( _pbuffer );	
+	SCHARDATA2* pCharData2 = reinterpret_cast<SCHARDATA2*> ( _pbuffer );
+	// Only the trusted account-claim path sets this after a synchronous full
+	// DB_OK, then freezes/removes the actor before another queued message.
+	// The uncertain claim changed inventory only; reload its authoritative DB
+	// image instead of writing this detached pre-claim snapshot or retrying it.
+	if (pCharData2->m_dwAccountRewardGeneration==UFAccountReward::PresavedReloadOnly)
+		return UFAccountReward::ValidIdentity(pCharData2->GetUserID(),pCharData2->m_dwCharID) &&
+			pCharData2->m_wLevel>0 ? DB_OK : DB_ERROR;
 
 	DWORD dwChaNum = pCharData2->m_dwCharID;
 	UFRebirth::DatabaseScope rebirthScope(m_pGameDB,dwChaNum);
@@ -24,6 +34,9 @@ int	COdbcManager::SaveCharacter(LPVOID _pbuffer)
 	if (!rebirthScope.Valid() || !rebirthScope.ReadState(pCharData2->GetUserID(),dwChaNum,round,extraStats,extraSkills) ||
 		round!=pCharData2->m_dwRebirthRound || extraStats!=pCharData2->m_dwRebirthExtraStats ||
 		extraSkills!=pCharData2->m_dwRebirthExtraSkills) return DB_ERROR;
+	DWORD rewardGeneration=0;
+	if (!UFAccountReward::ReadGeneration(rebirthScope,pCharData2->GetUserID(),dwChaNum,rewardGeneration) ||
+		rewardGeneration!=pCharData2->m_dwAccountRewardGeneration) return DB_ERROR;
 	
 	// ��ŷ�� ĳ������ ��� ������ 0 ���� ���õ� ���ɼ��� ����.	
 	if (dwChaNum == 0 || pCharData2->GetUserID() == 0 || pCharData2->m_wLevel == 0)
@@ -426,11 +439,22 @@ int	COdbcManager::SaveCharacter(LPVOID _pbuffer)
 // ĳ���� �κ��丮�� �����Ѵ� (Inventory Only)
 int	COdbcManager::SaveCharacterInventoryOnly(LPVOID _pbuffer)
 {	
-	if (_pbuffer == NULL) return DB_ERROR;
+	if (_pbuffer == NULL || m_pGameDB == NULL) return DB_ERROR;
 
-	SCHARDATA2* pCharData2 = reinterpret_cast<SCHARDATA2*> ( _pbuffer );	
+	SCHARDATA2* pCharData2 = reinterpret_cast<SCHARDATA2*> ( _pbuffer );
+	// Only the trusted account-claim path sets this after a synchronous full
+	// DB_OK, then freezes/removes the actor before another queued message.
+	// The uncertain claim changed inventory only; reload its authoritative DB
+	// image instead of writing this detached pre-claim snapshot or retrying it.
+	if (pCharData2->m_dwAccountRewardGeneration==UFAccountReward::PresavedReloadOnly)
+		return UFAccountReward::ValidIdentity(pCharData2->GetUserID(),pCharData2->m_dwCharID) &&
+			pCharData2->m_wLevel>0 ? DB_OK : DB_ERROR;
 
 	DWORD dwChaNum = pCharData2->m_dwCharID;
+	UFRebirth::DatabaseScope rewardScope(m_pGameDB,dwChaNum);
+	DWORD rewardGeneration=0;
+	if (!UFAccountReward::ReadGeneration(rewardScope,pCharData2->GetUserID(),dwChaNum,rewardGeneration) ||
+		rewardGeneration!=pCharData2->m_dwAccountRewardGeneration) return DB_ERROR;
 	
 	// ��ŷ�� ĳ������ ��� ������ 0 ���� ���õ� ���ɼ��� ����.	
 	if (dwChaNum == 0 || pCharData2->m_wLevel == 0)

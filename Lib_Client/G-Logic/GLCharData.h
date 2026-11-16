@@ -761,6 +761,8 @@ struct SCHARDATA2 : public SCHARDATA
 	DWORD m_dwRebirthRound;
 	DWORD m_dwRebirthExtraStats;
 	DWORD m_dwRebirthExtraSkills;
+	// Server-side optimistic save fence for durable account reward inventory commits.
+	DWORD m_dwAccountRewardGeneration;
 
 	SCHARDATA2();
 	void Assign ( SCHARDATA2 &CharData );

@@ -958,6 +958,7 @@ void GLCharacter::ResetData ()
 {
     m_paidRebirth=UFRebirth::State();
     m_dwRebirthRound=m_dwRebirthExtraStats=m_dwRebirthExtraSkills=0;
+    m_dwAccountRewardGeneration=0;
     m_shopClaim = SHOPCLAIMSTATE();
 	int i = 0;
 

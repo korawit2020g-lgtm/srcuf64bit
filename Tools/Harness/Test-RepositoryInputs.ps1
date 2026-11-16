@@ -46,7 +46,13 @@ function Invoke-ReadOnlyGit {
     $taskProcess=New-Object Diagnostics.Process
     $taskProcess.StartInfo=$taskStart
     try {
-        if(-not $taskProcess.Start()){throw 'Could not start read-only Git check.'}
+        # Windows PowerShell's stdin writer can emit a UTF-8 BOM during Start,
+        # before BaseStream.Write. Prevent it from changing the first Git path.
+        $taskPreviousInputEncoding=[Console]::InputEncoding
+        try {
+            [Console]::InputEncoding=$taskUtf8
+            if(-not $taskProcess.Start()){throw 'Could not start read-only Git check.'}
+        } finally {[Console]::InputEncoding=$taskPreviousInputEncoding}
         $taskOut=$taskProcess.StandardOutput.ReadToEndAsync()
         $taskErr=$taskProcess.StandardError.ReadToEndAsync()
         # Write UTF-8 bytes directly: Windows PowerShell's normal native stdin
@@ -129,14 +135,23 @@ try {
             $taskProblems.Add([pscustomobject]@{path=$taskPath;problem='Required input is missing';kinds=@($taskInputs[$taskPath].kinds.ToArray());projects=@($taskInputs[$taskPath].projects.ToArray())})
         }
     }
-    # Without --no-index, Git excludes tracked paths from ignore matching.
-    # This implements the intended rule: tracked OR untracked and not ignored.
-    $taskIgnore=Invoke-ReadOnlyGit -Arguments 'check-ignore --stdin -z' -InputText (($taskPaths -join [char]0)+[char]0)
-    if($taskIgnore.ExitCode -notin @(0,1)){throw ('git check-ignore failed with exit '+$taskIgnore.ExitCode)}
-    foreach($taskPath in $taskIgnore.Output.Split([char]0)) {
-        if(-not $taskPath){continue}
-        $taskRow=$taskInputs[$taskPath]
-        $taskProblems.Add([pscustomobject]@{path=$taskPath;problem='Required input is ignored and untracked';kinds=@($taskRow.kinds.ToArray());projects=@($taskRow.projects.ToArray())})
+    # Check the index explicitly. Ignore rules must never reject tracked inputs.
+    $taskIndex=Invoke-ReadOnlyGit -Arguments 'ls-files --cached -z'
+    if($taskIndex.ExitCode -ne 0){throw ('git ls-files failed with exit '+$taskIndex.ExitCode)}
+    $taskTracked=@{}
+    foreach($taskPath in $taskIndex.Output.Split([char]0)) {
+        if($taskPath){$taskTracked[$taskPath]=$true}
+    }
+    $taskUntrackedPaths=@($taskPaths | Where-Object {-not $taskTracked.ContainsKey($_)})
+    if($taskUntrackedPaths.Count) {
+        $taskIgnore=Invoke-ReadOnlyGit -Arguments 'check-ignore --stdin -z' -InputText (($taskUntrackedPaths -join [char]0)+[char]0)
+        if($taskIgnore.ExitCode -notin @(0,1)){throw ('git check-ignore failed with exit '+$taskIgnore.ExitCode)}
+        foreach($taskPath in $taskIgnore.Output.Split([char]0)) {
+            if(-not $taskPath){continue}
+            if(-not $taskInputs.ContainsKey($taskPath) -or $taskTracked.ContainsKey($taskPath)){throw 'git check-ignore returned an unexpected input path.'}
+            $taskRow=$taskInputs[$taskPath]
+            $taskProblems.Add([pscustomobject]@{path=$taskPath;problem='Required input is ignored and untracked';kinds=@($taskRow.kinds.ToArray());projects=@($taskRow.projects.ToArray())})
+        }
     }
     $taskExit=if($taskProblems.Count){1}else{0}
 } catch {

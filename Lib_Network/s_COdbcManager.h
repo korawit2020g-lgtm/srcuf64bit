@@ -17,6 +17,7 @@
 
 #include "s_NetGlobal.h"
 #include "../Lib_Client/G-Logic/UFRebirthProtocol.h"
+#include "UFAccountRewardDatabase.h"
 #include "s_CCfg.h"
 #include "s_COdbcSupervisor.h"
 #include "s_CLock.h"
@@ -983,6 +984,8 @@ public:
 	int GetPetFull( int nChaNum, DWORD dwPetNum );
 
 	/*11-7-23, ItemShop Reworked w/ Gift & Discount - ufdev*/
+	int AccountRewardTransaction(UFAccountReward::Transaction& transaction);
+	int AccountRewardTransactionAttempt(UFAccountReward::Transaction& transaction);
 	int PaidRebirthTransaction(UFRebirth::Transaction& transaction);
 	int PaidRebirthTransactionAttempt(UFRebirth::Transaction& transaction);
 	int GetPoints( int nChaNum, DWORD dwUserID , DWORD dwClientID , int  *PPoints ,int *VPPoints );

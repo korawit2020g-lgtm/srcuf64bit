@@ -69,6 +69,7 @@ SCHARDATA2::SCHARDATA2() :
 	m_dwRebirthRound(0),
 	m_dwRebirthExtraStats(0),
 	m_dwRebirthExtraSkills(0),
+	m_dwAccountRewardGeneration(0),
 	m_lnStorageMoney(0),
 	m_bServerStorage(FALSE),
 
@@ -136,6 +137,7 @@ void SCHARDATA2::Assign ( SCHARDATA2 &sDATA )
 	m_dwRebirthRound=sDATA.m_dwRebirthRound;
 	m_dwRebirthExtraStats=sDATA.m_dwRebirthExtraStats;
 	m_dwRebirthExtraSkills=sDATA.m_dwRebirthExtraSkills;
+	m_dwAccountRewardGeneration=sDATA.m_dwAccountRewardGeneration;
 
 	StringCchCopy( m_szUID, USR_ID_LENGTH+1, sDATA.m_szUID );
 

@@ -988,13 +988,14 @@ HRESULT GLChar::DoItemCompoundTask()
 
 	if ( Global260Craft::IsManaged(*pitem_mix) )
 	{
-		if ( !CommitGlobal260Craft(*pitem_mix,NULL) )
+		bool succeeded=false;
+		if ( !CommitGlobal260Craft(*pitem_mix,NULL,&succeeded) )
 		{
 			netmsgfb.emFB = RAN_PRODUCT_PROCESS_FB_FAILED;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
 			return E_FAIL;
 		}
-		netmsgfb.emFB = RAN_PRODUCT_PROCESS_FB_OK;
+		netmsgfb.emFB = succeeded ? RAN_PRODUCT_PROCESS_FB_OK : RAN_PRODUCT_PROCESS_FB_FAILED;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
 		return S_OK;
 	}
@@ -3586,9 +3587,19 @@ HRESULT GLChar::MsgReqInvenGMItem ( NET_MSG_GENERIC* nmg ) //add itemcmd
 
 
 
-// Global260 commits inventory and gold in memory before publishing any delta.
-bool GLChar::CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const* selected)
+// Global260 commits success and failed rolls before publishing any delta.
+static bool RollGlobal260Craft(DWORD rate)
 {
+    return rate>0 && (rate>=100 || RANDOM_GEN((float)rate));
+}
+static bool PrepareGlobal260CraftOutput(SITEMCUSTOM& output)
+{
+    output.lnGenNum=GLITEMLMT::GetInstance().RegItemGen(output.sNativeID,(EMITEMGEN)output.cGenType);
+    return output.lnGenNum>0;
+}
+bool GLChar::CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const* selected,bool* succeeded)
+{
+    if(succeeded) *succeeded=false;
     if ( !Global260Craft::IsManaged(recipe) || m_sTrade.Valid() || m_sPMarket.IsOpen() ) return false;
     SITEM* definition = GLItemMan::GetInstance().GetItem(recipe.sResultItem.sNID);
     if ( !definition ) return false;
@@ -3598,14 +3609,15 @@ bool GLChar::CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const
     output.cGenType = EMGEN_SHOP; // Supported generation counter; route remains ITEMMIX.
     output.cChnID = (BYTE)GLGaeaServer::GetInstance().GetServerChannel();
     output.cFieldID = (BYTE)GLGaeaServer::GetInstance().GetFieldSvrID();
-    output.lnGenNum = GLITEMLMT::GetInstance().RegItemGen(output.sNativeID,(EMITEMGEN)output.cGenType);
     if ( definition->sBasicOp.bItemColor )
     {
         output.wColor1 = definition->sBasicOp.wItemColor1;
         output.wColor2 = definition->sBasicOp.wItemColor2;
     }
     Global260Craft::Outcome committed;
-    if ( !Global260Craft::Commit(recipe,m_cInventory,m_lnMoney,m_wLevel,output,selected,committed) ) return false;
+    if ( !Global260Craft::Commit(recipe,m_cInventory,m_lnMoney,m_wLevel,output,selected,committed,
+        NULL,true,&RollGlobal260Craft,&PrepareGlobal260CraftOutput) ) return false;
+    if(succeeded) *succeeded=committed.succeeded;
 
     SetInventoryDirty();
     m_bMoneyUpdate = TRUE;
@@ -3634,16 +3646,20 @@ bool GLChar::CommitGlobal260Craft(const ITEM_MIX& recipe,const SINVENITEM* const
             GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&remaining);
         }
     }
-    GLITEMLMT::GetInstance().ReqItemRoute(committed.inserted.sItemCustom,ID_CHAR,0,ID_CHAR,m_dwCharID,
-        selected ? EMITEM_ROUTE_ITEMMIX : EMITEM_ROUTE_CHAR,1);
-    GLMSG::SNETPC_INVEN_INSERT inserted;
-    inserted.Data = committed.inserted;
-    GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&inserted);
-    if ( !selected ) DoActivityTakeItem(output.sNativeID,1);
-    Global260ProductionQuests::OnCraft(*this,GLGaeaServer::GetInstance(),recipe,&GLChar::CheckQuestItemReward);
+    if(committed.succeeded)
+    {
+        GLITEMLMT::GetInstance().ReqItemRoute(committed.inserted.sItemCustom,ID_CHAR,0,ID_CHAR,m_dwCharID,
+            selected ? EMITEM_ROUTE_ITEMMIX : EMITEM_ROUTE_CHAR,1);
+        GLMSG::SNETPC_INVEN_INSERT inserted;
+        inserted.Data = committed.inserted;
+        GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&inserted);
+        if ( !selected ) DoActivityTakeItem(output.sNativeID,1);
+        Global260ProductionQuests::OnCraft(*this,GLGaeaServer::GetInstance(),recipe,&GLChar::CheckQuestItemReward);
+    }
 
     CString text;
-    text.Format("#INTEXT:ITEM_MIX_GLOBAL_OK#%s\t%s\t1\t100",m_szName,definition->GetName());
+    text.Format(committed.succeeded ? "#INTEXT:ITEM_MIX_GLOBAL_OK#%s\t%s\t1\t%u" :
+        "#INTEXT:ITEM_MIX_GLOBAL_FAIL#%s\t%s\t1\t%u",m_szName,definition->GetName(),recipe.dwRate);
     GLMSG::SNET_SERVER_GENERALCHAT chat;
     chat.bNotify = FALSE;chat.iColor = 0;chat.SETTEXT(text.GetString());
     GLGaeaServer::GetInstance().SENDTOAGENT(&chat);

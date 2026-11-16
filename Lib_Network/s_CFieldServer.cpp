@@ -2,6 +2,7 @@
 //#include "./DbExecuter.h"
 #include "s_CFieldServer.h"
 #include "s_CIPFilter.h"
+#include "UFAccountRewardFieldControl.h"
 
 #ifdef _DEBUG
 #define new DEBUG_NEW
@@ -762,7 +763,23 @@ void CFieldServer::RecvMsgProcess()
 	while (pMsg != NULL)
 	{
 		// 메시지 처리
-		MsgProcess(pMsg);					
+		MsgProcess(pMsg);
+        // Finish a presaved reward disconnect before another queued request
+        // can mutate the actor, including handlers bypassing GLChar::MsgProcess.
+        DWORD detach=0;
+        if(UFAccountReward::PendingPresavedDisconnect(detach))
+        {
+            GLGaeaServer& game=GLGaeaServer::GetInstance();
+            PGLCHAR actor=game.GetChar(detach);
+            if(actor)
+            {
+                game.GetMsgServer()->CloseClient(actor->m_dwClientID);
+                game.ReserveDropOutPC(detach);
+            }
+            game.ClearReservedDropOutPC();
+            UFAccountReward::FinishPresavedDisconnect();
+        }
+
 		pMsg = m_pRecvMsgManager->GetMsg(); // 다음메시지 가져오기
 	}
 	OfflinePlayerFrame();
