@@ -1,0 +1,17 @@
+{
+  "result": "USER_CONFIRMED_PASS",
+  "reportedAtBangkok": "2026-11-17T10:53:28+07:00",
+  "userMessage": "ทดสอบหมดแล้ว",
+  "validationMethod": "User confirmed all remaining tests from the immediately preceding checklist were completed successfully",
+  "confirmedScope": [
+    "Account Lv195 armor plus one selected weapon and Lv260 pet; once per account including character/channel/relogin checks",
+    "Dungeon death, revive and reentry: party list and dungeon buff",
+    "Snow, wave and boss material drops; armor crafting at 70%/60% including failed-craft material handling",
+    "Quests 9011-9013: progress, turn-in, rewards and daily reset"
+  ],
+  "priorRebirth20PassRecorded": true,
+  "individualTestStepsNotSpecified": true,
+  "assistantRanGame": false,
+  "remoteRuntimeVersionsIndependentlyVerified": false,
+  "assistantExecutedProductionSqlInThisCloseout": false
+}

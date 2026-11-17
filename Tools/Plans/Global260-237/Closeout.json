@@ -1,0 +1,171 @@
+{
+  "plan": "แนะนำแนวทางเล่นเซิร์ฟ 260/237",
+  "status": "COMPLETE_USER_CONFIRMED",
+  "recordedAtBangkok": "2026-11-17T11:02:08+07:00",
+  "sourceCheckpointBeforeCloseout": "80ae2b7ad6b2343c123e8e300214a78d19ea02d4",
+  "latestRuntimeRevision": "36-Rebirth20",
+  "validation": {
+    "result": "USER_CONFIRMED_PASS",
+    "reportedAtBangkok": "2026-11-17T10:53:28+07:00",
+    "userMessage": "ทดสอบหมดแล้ว",
+    "validationMethod": "User confirmed all remaining tests from the immediately preceding checklist were completed successfully",
+    "confirmedScope": [
+      "Account Lv195 armor plus one selected weapon and Lv260 pet; once per account including character/channel/relogin checks",
+      "Dungeon death, revive and reentry: party list and dungeon buff",
+      "Snow, wave and boss material drops; armor crafting at 70%/60% including failed-craft material handling",
+      "Quests 9011-9013: progress, turn-in, rewards and daily reset"
+    ],
+    "priorRebirth20PassRecorded": true,
+    "individualTestStepsNotSpecified": true,
+    "assistantRanGame": false,
+    "remoteRuntimeVersionsIndependentlyVerified": false,
+    "assistantExecutedProductionSqlInThisCloseout": false
+  },
+  "rebirth20Validation": {
+    "result": "USER_CONFIRMED_PASS",
+    "revision": "36-Rebirth20",
+    "reportedAtBangkok": "2026-11-17T10:32:11+07:00",
+    "userMessage": "ทดสอบผ่านแล้ว เหลือแผนงานอะไรอีก",
+    "confirmedScope": "Rebirth maximum 20 rounds; interpreted from the immediately preceding delivered change",
+    "validationMethod": "User reported in-game test passed",
+    "individualTestStepsNotSpecified": true,
+    "assistantRanGame": false,
+    "remoteRuntimeVersionsIndependentlyVerified": false,
+    "otherFeaturesConfirmedByThisMessage": false
+  },
+  "release": {
+    "revision": "36-Rebirth20",
+    "maximumRounds": 20,
+    "requiredLevel": 260,
+    "resetLevel": 200,
+    "cost": 50,
+    "binaries": [
+      {
+        "path": "Client/MiniA.exe",
+        "sha256": "B6FD51E9163393B023F958B48369E3D86981C8C314BC0FF4BF423207688FD9E8",
+        "bytes": 8508416,
+        "architecture": "x86"
+      },
+      {
+        "path": "Server/ServerField.exe",
+        "sha256": "5F16036ADB9DA7007A064C299783FFADC091F5FB79255295F8349ABC3EB37ECB",
+        "bytes": 6836736,
+        "architecture": "x64"
+      },
+      {
+        "path": "Server/ServerAgent.exe",
+        "sha256": "13BE842B71FE2C33B5792F7EAC94531051A1F5347D22D5B96FAB5AD59B3CDA86",
+        "bytes": 6066688,
+        "architecture": "x64"
+      },
+      {
+        "path": "Server/ServerLogin.exe",
+        "sha256": "76E5B5EB2CB2713FC7F3BE75ADD71EE8A49F1CF82E93EA6CB28A67F2104749FC",
+        "bytes": 3519488,
+        "architecture": "x64"
+      },
+      {
+        "path": "Server/ServerSession.exe",
+        "sha256": "30718D1B2027E68FA683DBD8701883BCEBB2450DC31812C39BEE35A0805BDB2D",
+        "bytes": 3523584,
+        "architecture": "x64"
+      }
+    ],
+    "dataBaseline": "current completed Armor-Rewards-Latest plus WeaponReward35",
+    "baselineFiles": 127,
+    "sqlCases": 21,
+    "sqlChecks": 166,
+    "nativeChecks": 94,
+    "folder": "D:\\Global Ran\\Global Ran 195\\Rebirth20-Client-Server-SQL",
+    "zip": "D:\\Global Ran\\Global Ran 195\\Rebirth20-Client-Server-SQL.zip",
+    "zipSHA256": "CA9E340D2906B2F8CE4C4D4776944063A7DC91ED3C03CEFEE9C6E1C686EB6474",
+    "zipBytes": 47902577
+  },
+  "gameRoot": "D:\\Global Ran\\Global Ran 195",
+  "destinationChat": {
+    "title": "Find RAN REFRESH EP1",
+    "threadId": "01a11fcc-e819-7dc3-a280-960d069f635e"
+  },
+  "archivedFiles": [
+    {
+      "path": "SQL/Global260-237/AccountRewards33/01-Install-AccountRewards.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\AccountRewards33\\01-Install-AccountRewards.sql",
+      "bytes": 16618,
+      "sha256": "14EE71BB14EB4FA926E4670A9C0FDAEE85ED9782A07ABF7D9680E5EAEF4C4CE6"
+    },
+    {
+      "path": "SQL/Global260-237/AccountRewards33/02-Enable-After-Verification.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\AccountRewards33\\02-Enable-After-Verification.sql",
+      "bytes": 569,
+      "sha256": "EC8D12737D861A1B71848D232725A9EF637ADF8C4776F2A317FB1A4FBCF7ADBD"
+    },
+    {
+      "path": "SQL/Global260-237/AccountRewards33/03-Disable-New-Grants.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\AccountRewards33\\03-Disable-New-Grants.sql",
+      "bytes": 497,
+      "sha256": "61A918390FCC1D031AB0F48EF96C77F97AFE34EBEAAECC5AD99C0FBED7B01A8D"
+    },
+    {
+      "path": "SQL/Global260-237/AccountRewards33/README-TH.txt",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\AccountRewards33\\README-TH.txt",
+      "bytes": 5513,
+      "sha256": "8F853E917770F43FFF1112B088D03C438321C6CC6D5386910B2739B305F6CAEB"
+    },
+    {
+      "path": "SQL/Global260-237/Rebirth20/00-Preflight-ReadOnly.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\Rebirth20\\00-Preflight-ReadOnly.sql",
+      "bytes": 1655,
+      "sha256": "5A3C3E60B48F311C3C948D696588157BDF6DBDE182638953861C871DB1693522"
+    },
+    {
+      "path": "SQL/Global260-237/Rebirth20/01-Upgrade-PaidRebirth-Cap20.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\Rebirth20\\01-Upgrade-PaidRebirth-Cap20.sql",
+      "bytes": 25849,
+      "sha256": "CAB0C2E4D08D7CAFC64F20CC2562201686EF385B21ED55C8FACAF0C5E9BFA7DC"
+    },
+    {
+      "path": "SQL/Global260-237/Rebirth20/02-Verify-ReadOnly.sql",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\Rebirth20\\02-Verify-ReadOnly.sql",
+      "bytes": 10751,
+      "sha256": "75E2E02451CD9D2719059DA7283AB6857E273C249E4670D31DB34F87F26090F6"
+    },
+    {
+      "path": "SQL/Global260-237/Rebirth20/README-TH.txt",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\SQL\\Rebirth20\\README-TH.txt",
+      "bytes": 6098,
+      "sha256": "6E431BBE030156CBBEB95540014E16D57984E8E68834BC3FF979B6E72E4BD9E7"
+    },
+    {
+      "path": "Tools/Plans/Global260-237/Plan-UserValidation-20261117.json",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\Docs\\Plan-UserValidation-20261117.json",
+      "bytes": 916,
+      "sha256": "68EDD80574A6F9C8DE0D30026BF0B88E27F76BA72D47DC132BF49EF65A084803"
+    },
+    {
+      "path": "Tools/Plans/Global260-237/Rebirth20-UserValidation.json",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\Docs\\Rebirth20-UserValidation.json",
+      "bytes": 591,
+      "sha256": "7ACF382EF6E51334D8E30B1BF5616CB76C5D01D6C74F5F2EAE5A62C2A951F2BE"
+    },
+    {
+      "path": "Tools/Plans/Global260-237/Current-Plan-Status-TH.txt",
+      "source": "D:\\Global Ran\\Global Ran 195\\Global260-Latest\\Docs\\Current-Plan-Status-TH.txt",
+      "bytes": 2089,
+      "sha256": "787B759AE5E285A47BD32AB9EB1E3B8084A7EED4EB96BA3163A604559D7AE04F"
+    },
+    {
+      "path": "Tools/Plans/Global260-237/Release36-Manifest.json",
+      "source": "D:\\Global Ran\\Global Ran 195\\Rebirth20-Client-Server-SQL\\MANIFEST.json",
+      "bytes": 45831,
+      "sha256": "A697061EFABAB3794CEB99A984E6941F21831F08C318B906B3D83BE7D0DC5D10"
+    }
+  ],
+  "thisCloseout": {
+    "sourceCodeChanged": false,
+    "buildRun": false,
+    "gameRun": false,
+    "databaseSqlExecuted": false,
+    "clientServerDeployed": false,
+    "gitRemotePushed": false
+  }
+}

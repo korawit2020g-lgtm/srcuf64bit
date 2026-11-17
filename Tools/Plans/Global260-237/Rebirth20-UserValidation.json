@@ -1,0 +1,12 @@
+{
+  "result": "USER_CONFIRMED_PASS",
+  "revision": "36-Rebirth20",
+  "reportedAtBangkok": "2026-11-17T10:32:11+07:00",
+  "userMessage": "ทดสอบผ่านแล้ว เหลือแผนงานอะไรอีก",
+  "confirmedScope": "Rebirth maximum 20 rounds; interpreted from the immediately preceding delivered change",
+  "validationMethod": "User reported in-game test passed",
+  "individualTestStepsNotSpecified": true,
+  "assistantRanGame": false,
+  "remoteRuntimeVersionsIndependentlyVerified": false,
+  "otherFeaturesConfirmedByThisMessage": false
+}

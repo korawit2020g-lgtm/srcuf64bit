@@ -1,0 +1,1329 @@
+{
+  "files": [
+    {
+      "path": "Client/Data/Effect/Effect.rcc",
+      "sha256": "F59693C71726FE40DA4197E6E49B940077B808CC15975F5B2E8843EC6EF95703",
+      "bytes": 3709527
+    },
+    {
+      "path": "Client/Data/Effect/zc3b925b_char.egp",
+      "sha256": "DF2CB5680144D5D8B62F61B599CB593C777FF7D886F9674AFB51B5362B01D7BB",
+      "bytes": 2508
+    },
+    {
+      "path": "Client/Data/Glogic/crow.mnsf",
+      "sha256": "459462D64944F2563CCEA7A2E234D93B5FDBCE519BFBA45837808E3F55C154B2",
+      "bytes": 2258171
+    },
+    {
+      "path": "Client/Data/Glogic/global260-recipes.ims",
+      "sha256": "063425CCB9C5C05646F53AC5ECB56FA588B1B2AAC2E793F978225A1F4A97B830",
+      "bytes": 15892
+    },
+    {
+      "path": "Client/Data/Glogic/glogic.rcc",
+      "sha256": "BC7CC9F495BD43A3255A62B0E41E65EBBC6604AB02ADAE5A68D554987C7D369D",
+      "bytes": 3742153
+    },
+    {
+      "path": "Client/Data/Glogic/item.isf",
+      "sha256": "A1D1B0CAD783EDB39E97BFCC4A2651375D8D51E7B6A3E0075246B9CD3942EA62",
+      "bytes": 24835355
+    },
+    {
+      "path": "Client/Data/Glogic/ItemMix.ims",
+      "sha256": "189C46EBCDC37917EDE1BD19213CFA43D49C28605A3951198D8D90F6D3552DF2",
+      "bytes": 32860
+    },
+    {
+      "path": "Client/Data/Glogic/ItemStrTable.txt",
+      "sha256": "23C974E3B2A287FCB187D083C0DEEB4DE0EB4C6CF29DDFB26AC63B395A2250A6",
+      "bytes": 1206388
+    },
+    {
+      "path": "Client/Data/Glogic/NpcTalk/GlobalQuest.ntk",
+      "sha256": "CBC6DAF9B28D5E84718794AFA963EDE3E96895DA67120B50C63A677B05EADA31",
+      "bytes": 4262
+    },
+    {
+      "path": "Client/Data/Glogic/NpcTalk/NpcTalk.rcc",
+      "sha256": "AA20CB527CB643F3CF7FADB20B5DBBC2AC204DE2073D6D76B8908686790CAB3C",
+      "bytes": 2475360
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/global260-9020.qst",
+      "sha256": "BCEB2FE1E7A31DA76DA05655F1C68DFE5F3FB184A43F1FCA95B864F2BAD459A0",
+      "bytes": 1341
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/global260-9021.qst",
+      "sha256": "BA47441B56FDD56E99CB0189E6D096B3F618AA0B5C9E21EA19BBCDA0A355C6A6",
+      "bytes": 953
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/global260-9022.qst",
+      "sha256": "1883D2EA2D2D0C42A2F93AE671E8D119F0E73DD8471FCBB270C69A8116974022",
+      "bytes": 1341
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/global260-9023.qst",
+      "sha256": "237158F61DBA5E988E1F897FB8414AB3451B2CF56B6D1BB6DE1FF5AE50EB27CD",
+      "bytes": 1341
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/quest.lst",
+      "sha256": "AA7F37908CF51D76A51009A0E86EFF9FB11CFF2D9EA9623B09D350F8956FDFD9",
+      "bytes": 37529
+    },
+    {
+      "path": "Client/Data/Glogic/Quest/Quest.rcc",
+      "sha256": "B61B5BEA031F9EDC43C8DC357F6C90800C7364BDB68BDE8150FA36505D829155",
+      "bytes": 690225
+    },
+    {
+      "path": "Client/Data/glogicserver/AbyssInvasion.ini",
+      "sha256": "41957B50E582D50AD98B1FC4C60C41DAD7C615EB6E48B9026797D440F7C2C2F1",
+      "bytes": 5979
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_lucian_230.genitem",
+      "sha256": "871AECE502DE1C78B55AD535064331C6ABC8B01419E44D559D27C88F042339DA",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_miya_225.genitem",
+      "sha256": "DAB502DB3570687CB5508D1220A00E6D21B6E05B1A37AC47099D8824FB6B2324",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_snow_200.genitem",
+      "sha256": "6A957A8B642A8464A7F69B26D08EE7640FB810D6300422EE0AA2C6934E2E2190",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_snow_205.genitem",
+      "sha256": "637D2CA36463B99451EFA417BA5DEDDC3309288510357A2D3A5CB718D09CE8BA",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_wave1_205.genitem",
+      "sha256": "D7A50567F7B328B3C0B7C19E1A6D79CC21C8D1868F95217D73C30D61AB4ACC5F",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_wave2_210.genitem",
+      "sha256": "8E56A374CC5F021FFDC42A82937EAFB5189DE659C7B2A4441CA36DBF90CB7C59",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/ar_wave3_215.genitem",
+      "sha256": "F303334D6DC56F4AD7EA38F2A977C43BEE479D1998CF8DF23E4B483D85466845",
+      "bytes": 532
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_lucian_crystal.genitem",
+      "sha256": "FEA68A0DECA14D67E5114E9D9FF1EF41F8D6AC0A530370EA2AD22255F277400C",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_lucian_metal.genitem",
+      "sha256": "DC076B4F5875C557B76EDB017DF4A6F83C43F6E2AC826D16C67D71470AF678BA",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_miya_crystal.genitem",
+      "sha256": "BE09E8354E38F2BF1166E97592620DD8E8F90F6E710C8CF27442A0915DE606EC",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_miya_metal.genitem",
+      "sha256": "66F1B800DDC04EAC5A4EA9CFACE50B0139D73DCED97FA7D420B70B42D40D7564",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_snow_ice.genitem",
+      "sha256": "E12D4FC5302BAEF45B156E37C52C0F1A932F7B0A5BFF74FE2FD2106E9B3704DF",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_snow_metal.genitem",
+      "sha256": "0BA87FED26DD0355F2D0EA8EDED16390614522A8688233F7E976ED0F42A306B3",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_wave2_crystal.genitem",
+      "sha256": "354992B48C4D9FE09743EDE48E283F27E2CD65382D78456A15361F735824212F",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_wave3_crystal.genitem",
+      "sha256": "B6A1E2055A2D71B9C9BAD4CE5952BD2B15A73ABB82F6642C899628BDA7D4DF86",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/g260_wave_metal.genitem",
+      "sha256": "113C67A6FE771541559091642E73D5941E837920F4CE926D0BCA134327661F0D",
+      "bytes": 212
+    },
+    {
+      "path": "Client/Data/glogicserver/glogicserver.rcc",
+      "sha256": "E1D7A89556A10D6EA7E51FB09952C60AD1CBCCE3FA434F416C4155998923DA9D",
+      "bytes": 1404945
+    },
+    {
+      "path": "Client/Data/glogicserver/lv180SP.genitem",
+      "sha256": "A7D8930EDECC541E77ED9A37E9F8582CE2622EEFCCC77B096BDCC8B1C2002FCF",
+      "bytes": 548
+    },
+    {
+      "path": "Client/Data/glogicserver/mh1.ini",
+      "sha256": "A5CFF6F90DA651D83DC7823FA47FAB6233DD29FB5124BE26AD7B9C2B5B0EE28B",
+      "bytes": 4316
+    },
+    {
+      "path": "Client/Data/Skin/z0555e68.X",
+      "sha256": "40CFA39C6C53BE96C43057BF793AF4C5B6BFDE3490EE535E549624DFD8C51CE3",
+      "bytes": 180303
+    },
+    {
+      "path": "Client/Data/Skin/z27c6c16cos.x",
+      "sha256": "4270D2997EB7693E7BBD86E5A304D80CEF6EBE2EE7E30669F69A09738A16C023",
+      "bytes": 145000
+    },
+    {
+      "path": "Client/Data/Skin/z525310cmask.X",
+      "sha256": "B7F8B478B280FB038C7D7005016E12726ED7EBAB10C9019FDB35F57BF902E35E",
+      "bytes": 53490
+    },
+    {
+      "path": "Client/Data/Skin/z737f672mask.X",
+      "sha256": "99A47AEE423FFB7C1B65E46F2BBBEA2D15360A271F085BA23A4BC4EFEECB2B46",
+      "bytes": 49392
+    },
+    {
+      "path": "Client/Data/Skin/z7523182ss.x",
+      "sha256": "32618A733CF992111A81955E8BECCE2ED99AC768513C93BF344FE309DAFFE678",
+      "bytes": 158876
+    },
+    {
+      "path": "Client/Data/Skin/z8357d04cos.x",
+      "sha256": "06B52AFB8C1A78AA52E1822CEC7898B71172A828B697A66F5BC36E334A967B0D",
+      "bytes": 157061
+    },
+    {
+      "path": "Client/Data/Skin/zcf65c39cos.x",
+      "sha256": "E253A679885D4AA2D6A5D5976978487E229B88D86F7FCC35B6A8ACF3111E339F",
+      "bytes": 145000
+    },
+    {
+      "path": "Client/Data/Skin/zddcfd1bcos.x",
+      "sha256": "5E1BDFF300F07E6E44F7D943A84089958D28838589ACFFD5E6BFDDDC7FE95BD3",
+      "bytes": 157061
+    },
+    {
+      "path": "Client/Data/Skinobject/skinobject.rcc",
+      "sha256": "CFB756956D8C3B496706A3EFCDFB8041CC0B5D10C0F412E2AA462F7F40D51DC9",
+      "bytes": 11703097
+    },
+    {
+      "path": "Client/Data/Skinobject/z022cd5aS.cps",
+      "sha256": "92A782DB2BD84CBAB3E006F63F1A95C19F39D8C7E92D4EF635F11D63F20B6AB8",
+      "bytes": 2125
+    },
+    {
+      "path": "Client/Data/Skinobject/z03feb4d_m.cps",
+      "sha256": "E5D17FA6D242E1DAAFEA77B477C815BDA07CAB9B722F9ED8C0C1065FB2073608",
+      "bytes": 3891
+    },
+    {
+      "path": "Client/Data/Skinobject/z05ada252_w.cps",
+      "sha256": "BE5F0968BF6E5A7F73978E4C2E7D1484B1906FCD6DBF1D7450F41809A628E8D7",
+      "bytes": 2175
+    },
+    {
+      "path": "Client/Data/Skinobject/z071cbd5_m.cps",
+      "sha256": "2E2186F3C97E65B9B65B26F028172A89D31F49D1FE9AF23A7458715746965992",
+      "bytes": 3883
+    },
+    {
+      "path": "Client/Data/Skinobject/z07a77ebM.cps",
+      "sha256": "046041C52F409D998CEC784D7867D62237ECDE5294F6FD77F85D99F4B0BB50A2",
+      "bytes": 3903
+    },
+    {
+      "path": "Client/Data/Skinobject/z084e5cdsk_02.cps",
+      "sha256": "7E5EFDB04BF1DCCFF7AB203AAC76C5D63EE87BF28FAA91E43FF0D4173174EAD6",
+      "bytes": 326
+    },
+    {
+      "path": "Client/Data/Skinobject/z0937e63M.cps",
+      "sha256": "C88BDCFE163D0410179C255490DE74359039D07ABC23498C0AFDDCFBFF65A33B",
+      "bytes": 1566
+    },
+    {
+      "path": "Client/Data/Skinobject/z16178ffM.cps",
+      "sha256": "806F5AFC44177F52287C59E8C8D98FF7DF661D082C8C467D9C61C45DB032659B",
+      "bytes": 3068
+    },
+    {
+      "path": "Client/Data/Skinobject/z1b499ee_m.cps",
+      "sha256": "E5D17FA6D242E1DAAFEA77B477C815BDA07CAB9B722F9ED8C0C1065FB2073608",
+      "bytes": 3891
+    },
+    {
+      "path": "Client/Data/Skinobject/z1d57d37sk_02.cps",
+      "sha256": "772E4F14578167BC53FAF1849BFC97CD6C12243714CA45209FFCDA7721E42147",
+      "bytes": 327
+    },
+    {
+      "path": "Client/Data/Skinobject/z251d141S.cps",
+      "sha256": "0B9C5FFA8D817D812E76C8B01D00E8DD489589BE7C37F87C614C7049F87DF304",
+      "bytes": 1378
+    },
+    {
+      "path": "Client/Data/Skinobject/z2963ebd_m.cps",
+      "sha256": "AD8A71723530862978FD00FDA63C64066285A276E8384776890A2C26AD667296",
+      "bytes": 3899
+    },
+    {
+      "path": "Client/Data/Skinobject/z2c5b3d.cps",
+      "sha256": "A77AEAF17E21C2E2D4C98668711D158CA3205682C74279CC4277A7167D08519D",
+      "bytes": 2729
+    },
+    {
+      "path": "Client/Data/Skinobject/z2ef1ce42_m.cps",
+      "sha256": "927F444113D8AB5007EAB8A371386F8381948DB43113711981CA40656ACFE936",
+      "bytes": 2701
+    },
+    {
+      "path": "Client/Data/Skinobject/z36543d8sk_01.cps",
+      "sha256": "6AD188740BEB83E01B9EF83896203672C46390597F14B3281962ED60AA5004EE",
+      "bytes": 309
+    },
+    {
+      "path": "Client/Data/Skinobject/z36f5c50m.cps",
+      "sha256": "22100E0A2F4560952EE6823DA8772EABC344735B13E19CC65036CEA31C3287C6",
+      "bytes": 1376
+    },
+    {
+      "path": "Client/Data/Skinobject/z4471b74sk_01.cps",
+      "sha256": "DA5FB634A79FD6ADB8177DAD5BD8562E3377EC5AD8233E1ACA4D72687D88EECB",
+      "bytes": 310
+    },
+    {
+      "path": "Client/Data/Skinobject/z4a669872_w.cps",
+      "sha256": "03F93495A04220EA5586867FFDF5D65E4ECDD391228E0EEF973181ACBE79EE53",
+      "bytes": 2681
+    },
+    {
+      "path": "Client/Data/Skinobject/z4ccccdcsk_03.cps",
+      "sha256": "3F603F9DEBB5CDA10F1409E3718A6C34C21A87247F3630059C28A51450AEF26A",
+      "bytes": 309
+    },
+    {
+      "path": "Client/Data/Skinobject/z4d116562_G_w.cps",
+      "sha256": "4A34604206C29DC33171915C1140EFEA6C2A090C8C66BE1F8F1694BF1C23061E",
+      "bytes": 1653
+    },
+    {
+      "path": "Client/Data/Skinobject/z54585932_G_m.cps",
+      "sha256": "9181138BBE6B1A29BE95533F54BD932FAF0079285B19D07E8C7653C2D4C16492",
+      "bytes": 1529
+    },
+    {
+      "path": "Client/Data/Skinobject/z59dcf2ew.cps",
+      "sha256": "45B42362002503ABFB03D9059DABB8B956CF1DF5A99ADAD8BAA62E0F750B472F",
+      "bytes": 5153
+    },
+    {
+      "path": "Client/Data/Skinobject/z5dd5df5_w.cps",
+      "sha256": "B64BF38BA9DEB5567237FA27007103580AEAD4F66B3259F411A522C95A5035D0",
+      "bytes": 3889
+    },
+    {
+      "path": "Client/Data/Skinobject/z65fe4a3_m.cps",
+      "sha256": "AD8A71723530862978FD00FDA63C64066285A276E8384776890A2C26AD667296",
+      "bytes": 3899
+    },
+    {
+      "path": "Client/Data/Skinobject/z6d50e4am.cps",
+      "sha256": "F5274E20F3A21D44B4121938DB71176B3F1440E6E80FCFE41404463615AB976C",
+      "bytes": 2236
+    },
+    {
+      "path": "Client/Data/Skinobject/z70b7200_w.cps",
+      "sha256": "66125194572A21B5E750FF82D37B03CC949C178DED3C2A0B292EA38D0DFF940A",
+      "bytes": 3899
+    },
+    {
+      "path": "Client/Data/Skinobject/z73915532_G_m.cps",
+      "sha256": "DF8F4B875FC864C09AB5BCC2481B996CD194690C57E40C1E59FF3E765948FEBA",
+      "bytes": 1407
+    },
+    {
+      "path": "Client/Data/Skinobject/z77ba7ed_m.cps",
+      "sha256": "2E2186F3C97E65B9B65B26F028172A89D31F49D1FE9AF23A7458715746965992",
+      "bytes": 3883
+    },
+    {
+      "path": "Client/Data/Skinobject/z78651292_w.cps",
+      "sha256": "13D75E5C9EE1D28FA74037561A3F0A06E9CE96460A53001E4FD4D714E87F2E32",
+      "bytes": 2681
+    },
+    {
+      "path": "Client/Data/Skinobject/z78d5011sk_04.cps",
+      "sha256": "7AA2B947A09BA1B6485C559E03CBCCFE38FFB3CF8719D1F66C74587531EA96F1",
+      "bytes": 309
+    },
+    {
+      "path": "Client/Data/Skinobject/z854526b1_w.cps",
+      "sha256": "50710CE605ADE7CF46211F323D1D1AB967A2501451F5A6D34116EB76C80DBFFE",
+      "bytes": 2173
+    },
+    {
+      "path": "Client/Data/Skinobject/z8b72b822_G_w.cps",
+      "sha256": "A7049371165E107DAD872FDB82F79882763AC5276C6D3EA3CD538B5B15E1C310",
+      "bytes": 1402
+    },
+    {
+      "path": "Client/Data/Skinobject/z8fabf13m.cps",
+      "sha256": "07C39043068EACCD908535B540C303D96D88C39DCB6D1CA82ABFA3552EA4842F",
+      "bytes": 2698
+    },
+    {
+      "path": "Client/Data/Skinobject/z91941a92_G_m.cps",
+      "sha256": "85A28D0AF84646D1F771279C2B933FCEA196CD798F712CE3BBE5408FED5E9DB1",
+      "bytes": 1407
+    },
+    {
+      "path": "Client/Data/Skinobject/za1767c9_w.cps",
+      "sha256": "7264ACF4E8395E453AE3444B6D7B0759CBCAE7A20EF321FFB60BFA50333E9A73",
+      "bytes": 3891
+    },
+    {
+      "path": "Client/Data/Skinobject/za7f60c92_G_w.cps",
+      "sha256": "2F20313437B057C049026605D5112C6438FA8E9300A2219CDC4FC2593E3CEE8A",
+      "bytes": 1653
+    },
+    {
+      "path": "Client/Data/Skinobject/za8cd7f01_m.cps",
+      "sha256": "A2146001CEDBB4C68C132D98522948DD38AEE22B277271BD9DD077321323EFE8",
+      "bytes": 2177
+    },
+    {
+      "path": "Client/Data/Skinobject/zaaa50a6M.cps",
+      "sha256": "F41B17719694E1D81F50D9682D90D97DCDAEBC5F9A64CE4166DB0C38652010DC",
+      "bytes": 3068
+    },
+    {
+      "path": "Client/Data/Skinobject/zaac4d591_G_m.cps",
+      "sha256": "2C3FB28C910E5FEBE675B6855730EAD6E0376623885DD537DD5F723044BD01F2",
+      "bytes": 1527
+    },
+    {
+      "path": "Client/Data/Skinobject/zb0994d11_m.cps",
+      "sha256": "0A26A4E43D149861ED217418E61C7440787C99FD137CBDABEDF50C6D7A5A70D4",
+      "bytes": 2263
+    },
+    {
+      "path": "Client/Data/Skinobject/zb12318c2_G_w.cps",
+      "sha256": "5CD87C8CE71FAC6BE7B81EB88B178810092919210CB1AC909ACC91B9A0FFA3DA",
+      "bytes": 1402
+    },
+    {
+      "path": "Client/Data/Skinobject/zb7289511_G_m.cps",
+      "sha256": "FC900D9C8283B56BAF3A5E5E259DC9DA8772EEC761E393EF258F571B200A917E",
+      "bytes": 1405
+    },
+    {
+      "path": "Client/Data/Skinobject/zc0cdb731_G_w.cps",
+      "sha256": "504A82394CF464282B3A54029F6D86A382AF62E9E1C0851625BE6A81CEE4B974",
+      "bytes": 1400
+    },
+    {
+      "path": "Client/Data/Skinobject/zc7e71a7sk_04.cps",
+      "sha256": "C9D4F64BA84509D713C8710BD8FB99834828BCEC6F74C4695A974513024346DB",
+      "bytes": 327
+    },
+    {
+      "path": "Client/Data/Skinobject/zc8d3b792_w.cps",
+      "sha256": "99DFB0AAC99748E3F0F7FBFF851169EFBEB3F3929C73611E37E6602F55055DA5",
+      "bytes": 2175
+    },
+    {
+      "path": "Client/Data/Skinobject/zc8dd7612_G_m.cps",
+      "sha256": "C1A818554CFFE67E8C494E77DC28AAB7AC36216881A6EAC72712369F94B2C5B8",
+      "bytes": 1529
+    },
+    {
+      "path": "Client/Data/Skinobject/zc954a39_w.cps",
+      "sha256": "7264ACF4E8395E453AE3444B6D7B0759CBCAE7A20EF321FFB60BFA50333E9A73",
+      "bytes": 3891
+    },
+    {
+      "path": "Client/Data/Skinobject/zcc7e1b.cps",
+      "sha256": "D1866CE5A229649D8062B374ADAD595A18D2B89DE9F94E73D76A53DBC75D936D",
+      "bytes": 2173
+    },
+    {
+      "path": "Client/Data/Skinobject/zd413ff4M.cps",
+      "sha256": "046041C52F409D998CEC784D7867D62237ECDE5294F6FD77F85D99F4B0BB50A2",
+      "bytes": 3903
+    },
+    {
+      "path": "Client/Data/Skinobject/zd44fdb3m.cps",
+      "sha256": "AEF205E7DAD73287C37604E3C9BDAB31C1E8B8100A6B89CE8C18BAF43B855A0E",
+      "bytes": 2147
+    },
+    {
+      "path": "Client/Data/Skinobject/zd461c8d_w.cps",
+      "sha256": "B64BF38BA9DEB5567237FA27007103580AEAD4F66B3259F411A522C95A5035D0",
+      "bytes": 3889
+    },
+    {
+      "path": "Client/Data/Skinobject/zda859c02_m.cps",
+      "sha256": "5BC855653D7E822D38521D56DB918B6960129A8DFF8D3504102BB75C7433F392",
+      "bytes": 2179
+    },
+    {
+      "path": "Client/Data/Skinobject/zdb0cd37w.cps",
+      "sha256": "9B5D1F66D71D60B58239CE0008A3C146739B8FF00966F1C1750E1E99142F6D27",
+      "bytes": 2690
+    },
+    {
+      "path": "Client/Data/Skinobject/ze2b50c3sk_03.cps",
+      "sha256": "5D6F3E5F722271117DD4373E474525EECB18994DC8C5C9F6BCDD0302CDA221A7",
+      "bytes": 310
+    },
+    {
+      "path": "Client/Data/Skinobject/ze30b667_w.cps",
+      "sha256": "66125194572A21B5E750FF82D37B03CC949C178DED3C2A0B292EA38D0DFF940A",
+      "bytes": 3899
+    },
+    {
+      "path": "Client/Data/Skinobject/ze8fdd0em.cps",
+      "sha256": "3F4C82244B747C6F84EAA303546B6F37C19ADAA3A4180D2F5D16C1C15F32718B",
+      "bytes": 2156
+    },
+    {
+      "path": "Client/Data/Skinobject/ze9e25671_w.cps",
+      "sha256": "8D4E3D01C3CFC1EBEE0DFA5F110499BA7F7265A3B4E835F96B5480042D0AF913",
+      "bytes": 2243
+    },
+    {
+      "path": "Client/Data/Skinobject/zebfd1a92_m.cps",
+      "sha256": "F8EB61F8D26163A71AFFE52199F7E118C32619C2285E7B43A8296A08C4E5896D",
+      "bytes": 2179
+    },
+    {
+      "path": "Client/Data/Skinobject/zed2c3ba1_G_w.cps",
+      "sha256": "53706AC6A7E458DF86E6BFFBAEBB893AFBAC5672429850F330CBD772B11FFC7C",
+      "bytes": 1651
+    },
+    {
+      "path": "Client/Data/Skinobject/zed7908b2_m.cps",
+      "sha256": "8D7702C9A96E30D140B441F33AD45D2EE25D5D98DD6DB17930DB64D96D16593E",
+      "bytes": 2701
+    },
+    {
+      "path": "Client/Data/Skinobject/zefc06b7w.cps",
+      "sha256": "45B42362002503ABFB03D9059DABB8B956CF1DF5A99ADAD8BAA62E0F750B472F",
+      "bytes": 5153
+    },
+    {
+      "path": "Client/Data/Skinobject/zf1d2de5M.cps",
+      "sha256": "86ADA890E23E14E227A51FBBEDF21ACD3A7C5E6008C53D7E77D28753E391B7F4",
+      "bytes": 1566
+    },
+    {
+      "path": "Client/MiniA.exe",
+      "sha256": "B6FD51E9163393B023F958B48369E3D86981C8C314BC0FF4BF423207688FD9E8",
+      "bytes": 8508416
+    },
+    {
+      "path": "Client/Textures/3d_sohot/zbce2c8am.dds",
+      "sha256": "956AE1CDBD8A6F79F80AED3B9CB53E28F6CD5F75BF4B653BB6FFFAE5683E3B4F",
+      "bytes": 262272
+    },
+    {
+      "path": "Client/Textures/Char/z06e60dc_01_a.dds",
+      "sha256": "5FFC53BD5EC2EE35DA7BD2FD53F4129F6466E0BFBE9C53EABABDF019B65B6F7D",
+      "bytes": 1398224
+    },
+    {
+      "path": "Client/Textures/Char/z0f8cadbs.dds",
+      "sha256": "C79F232FEAB5F07F3F42E62267D0C5AFE91EDCE80C483E044F5C356AC53EFA50",
+      "bytes": 87536
+    },
+    {
+      "path": "Client/Textures/Char/z11867b3s.dds",
+      "sha256": "2C501B9058D4F5EF28952EE616912EAAB95AEDC5D9E31EF1A227F14366CFBBB2",
+      "bytes": 87536
+    },
+    {
+      "path": "Client/Textures/Char/z6f0ec57_leg_s.dds",
+      "sha256": "E8390BFD6AD2FC2F82BC27C199195AE1776CDEB3BA38187AB9A495A21DE000D3",
+      "bytes": 349648
+    },
+    {
+      "path": "Client/Textures/Char/z86e402.dds",
+      "sha256": "794B27D68FAE3D7FFA4AE376B70B144EB0A03707DCC12C72855D674FDC35A781",
+      "bytes": 174904
+    },
+    {
+      "path": "Client/Textures/Char/z882d32b_leg.dds",
+      "sha256": "8E88996470D68D5D3628CAA0117863D19E6E039491E81B4B0D6600BCD72C5C2C",
+      "bytes": 174888
+    },
+    {
+      "path": "Client/Textures/Char/z94cb61.dds",
+      "sha256": "E074B150684784C1871F6D8F7659B0B9163AB6828E301DF5818CFD4C390FF35C",
+      "bytes": 174904
+    },
+    {
+      "path": "Client/Textures/Char/zadba48.dds",
+      "sha256": "805ED5FED6F69846266CA554FBDD860F351158B1BD74A3C041732D6F49A38142",
+      "bytes": 174904
+    },
+    {
+      "path": "Client/Textures/Char/zb52f718_leg_e.dds",
+      "sha256": "F2A71DE381B39D8662B0906A7C7EC3BBE1AE5A5297B6A756547F7CDB8C0BB45F",
+      "bytes": 349648
+    },
+    {
+      "path": "Client/Textures/Char/zb761408s.dds",
+      "sha256": "EACF350DB14023D95F945FD982C6F020AB5E08C35D74FCC6B533A653F37743A5",
+      "bytes": 87536
+    },
+    {
+      "path": "Client/Textures/Char/zd3f95afs.dds",
+      "sha256": "2002533C180D290D41B2428B7DD8F41C658FA71A7BBC4E7893337ECBA0CD7E33",
+      "bytes": 87536
+    },
+    {
+      "path": "Client/Textures/Char/zde750b.dds",
+      "sha256": "24C57EE9F6505196992A92A4FF1E9A0D7CE7D92036808EF28B6175B2F9506759",
+      "bytes": 174904
+    },
+    {
+      "path": "Client/Textures/Effect/z2971722l02.dds",
+      "sha256": "AC24D5AAB5DD404976A5F64F76CB4FD0EA7ECBF043F608D2BBFA1E5AC2FFB92B",
+      "bytes": 22000
+    },
+    {
+      "path": "Client/Textures/Item/z44ec010e_magic.dds",
+      "sha256": "8F3542C8908BEE7109289AC1BBAD8D7419AD5E60D45833869CBA4C93DEB60EE8",
+      "bytes": 524416
+    },
+    {
+      "path": "Client/Textures/Item/z5e47b57e_Magic.dds",
+      "sha256": "0537CD27394098CB97563CA038B856F4B7100258B9AFCC05FF695167236B3507",
+      "bytes": 393344
+    },
+    {
+      "path": "Client/Textures/Item/z8bfae33e_science_02.dds",
+      "sha256": "C8CE0CDA0190FD17D4CB4559B559DD478C4E3115D1DBFB5DEC528C3A12C9C6AB",
+      "bytes": 524417
+    },
+    {
+      "path": "Client/Textures/Item/zd014397e_knight.dds",
+      "sha256": "4CE4DA9FFEABE54B5E55297BACE95A537E759229329B31E141D51D3F098A3959",
+      "bytes": 524417
+    },
+    {
+      "path": "Client/Textures/Item/zeaec2fde_science.dds",
+      "sha256": "4980A7B17A10D2C2A6D62E9715AF3F668F81D122A5BA04511453992D3A5378EE",
+      "bytes": 393344
+    },
+    {
+      "path": "Client/Textures/z6578d7cl02.dds",
+      "sha256": "3E8F9B329432F855DA5A72C8A607049BC937922F7A93CF5ED38D0EFB8F2D01AC",
+      "bytes": 87536
+    },
+    {
+      "path": "README-TH.txt",
+      "sha256": "AC893B3229C642A8DA5F4582B60B9004B355E9095F2EC351B3AC7B03716005FD",
+      "bytes": 4417
+    },
+    {
+      "path": "REPORT.json",
+      "sha256": "64F03DEEB56DA5731DBD8E254106243CC589F076E7C985C9DB327A899C5D3923",
+      "bytes": 1591
+    },
+    {
+      "path": "Server/Data/Effect/Effect.rcc",
+      "sha256": "F59693C71726FE40DA4197E6E49B940077B808CC15975F5B2E8843EC6EF95703",
+      "bytes": 3709527
+    },
+    {
+      "path": "Server/Data/Effect/zc3b925b_char.egp",
+      "sha256": "DF2CB5680144D5D8B62F61B599CB593C777FF7D886F9674AFB51B5362B01D7BB",
+      "bytes": 2508
+    },
+    {
+      "path": "Server/Data/Glogic/crow.mnsf",
+      "sha256": "459462D64944F2563CCEA7A2E234D93B5FDBCE519BFBA45837808E3F55C154B2",
+      "bytes": 2258171
+    },
+    {
+      "path": "Server/Data/Glogic/global260-recipes.ims",
+      "sha256": "063425CCB9C5C05646F53AC5ECB56FA588B1B2AAC2E793F978225A1F4A97B830",
+      "bytes": 15892
+    },
+    {
+      "path": "Server/Data/Glogic/glogic.rcc",
+      "sha256": "BC7CC9F495BD43A3255A62B0E41E65EBBC6604AB02ADAE5A68D554987C7D369D",
+      "bytes": 3742153
+    },
+    {
+      "path": "Server/Data/Glogic/item.isf",
+      "sha256": "A1D1B0CAD783EDB39E97BFCC4A2651375D8D51E7B6A3E0075246B9CD3942EA62",
+      "bytes": 24835355
+    },
+    {
+      "path": "Server/Data/Glogic/ItemMix.ims",
+      "sha256": "189C46EBCDC37917EDE1BD19213CFA43D49C28605A3951198D8D90F6D3552DF2",
+      "bytes": 32860
+    },
+    {
+      "path": "Server/Data/Glogic/ItemStrTable.txt",
+      "sha256": "23C974E3B2A287FCB187D083C0DEEB4DE0EB4C6CF29DDFB26AC63B395A2250A6",
+      "bytes": 1206388
+    },
+    {
+      "path": "Server/Data/Glogic/NpcTalk/GlobalQuest.ntk",
+      "sha256": "CBC6DAF9B28D5E84718794AFA963EDE3E96895DA67120B50C63A677B05EADA31",
+      "bytes": 4262
+    },
+    {
+      "path": "Server/Data/Glogic/NpcTalk/NpcTalk.rcc",
+      "sha256": "AA20CB527CB643F3CF7FADB20B5DBBC2AC204DE2073D6D76B8908686790CAB3C",
+      "bytes": 2475360
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/global260-9020.qst",
+      "sha256": "BCEB2FE1E7A31DA76DA05655F1C68DFE5F3FB184A43F1FCA95B864F2BAD459A0",
+      "bytes": 1341
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/global260-9021.qst",
+      "sha256": "BA47441B56FDD56E99CB0189E6D096B3F618AA0B5C9E21EA19BBCDA0A355C6A6",
+      "bytes": 953
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/global260-9022.qst",
+      "sha256": "1883D2EA2D2D0C42A2F93AE671E8D119F0E73DD8471FCBB270C69A8116974022",
+      "bytes": 1341
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/global260-9023.qst",
+      "sha256": "237158F61DBA5E988E1F897FB8414AB3451B2CF56B6D1BB6DE1FF5AE50EB27CD",
+      "bytes": 1341
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/quest.lst",
+      "sha256": "AA7F37908CF51D76A51009A0E86EFF9FB11CFF2D9EA9623B09D350F8956FDFD9",
+      "bytes": 37529
+    },
+    {
+      "path": "Server/Data/Glogic/Quest/Quest.rcc",
+      "sha256": "B61B5BEA031F9EDC43C8DC357F6C90800C7364BDB68BDE8150FA36505D829155",
+      "bytes": 690225
+    },
+    {
+      "path": "Server/Data/glogicserver/AbyssInvasion.ini",
+      "sha256": "41957B50E582D50AD98B1FC4C60C41DAD7C615EB6E48B9026797D440F7C2C2F1",
+      "bytes": 5979
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_lucian_230.genitem",
+      "sha256": "871AECE502DE1C78B55AD535064331C6ABC8B01419E44D559D27C88F042339DA",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_miya_225.genitem",
+      "sha256": "DAB502DB3570687CB5508D1220A00E6D21B6E05B1A37AC47099D8824FB6B2324",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_snow_200.genitem",
+      "sha256": "6A957A8B642A8464A7F69B26D08EE7640FB810D6300422EE0AA2C6934E2E2190",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_snow_205.genitem",
+      "sha256": "637D2CA36463B99451EFA417BA5DEDDC3309288510357A2D3A5CB718D09CE8BA",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_wave1_205.genitem",
+      "sha256": "D7A50567F7B328B3C0B7C19E1A6D79CC21C8D1868F95217D73C30D61AB4ACC5F",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_wave2_210.genitem",
+      "sha256": "8E56A374CC5F021FFDC42A82937EAFB5189DE659C7B2A4441CA36DBF90CB7C59",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/ar_wave3_215.genitem",
+      "sha256": "F303334D6DC56F4AD7EA38F2A977C43BEE479D1998CF8DF23E4B483D85466845",
+      "bytes": 532
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_lucian_crystal.genitem",
+      "sha256": "FEA68A0DECA14D67E5114E9D9FF1EF41F8D6AC0A530370EA2AD22255F277400C",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_lucian_metal.genitem",
+      "sha256": "DC076B4F5875C557B76EDB017DF4A6F83C43F6E2AC826D16C67D71470AF678BA",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_miya_crystal.genitem",
+      "sha256": "BE09E8354E38F2BF1166E97592620DD8E8F90F6E710C8CF27442A0915DE606EC",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_miya_metal.genitem",
+      "sha256": "66F1B800DDC04EAC5A4EA9CFACE50B0139D73DCED97FA7D420B70B42D40D7564",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_snow_ice.genitem",
+      "sha256": "E12D4FC5302BAEF45B156E37C52C0F1A932F7B0A5BFF74FE2FD2106E9B3704DF",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_snow_metal.genitem",
+      "sha256": "0BA87FED26DD0355F2D0EA8EDED16390614522A8688233F7E976ED0F42A306B3",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_wave2_crystal.genitem",
+      "sha256": "354992B48C4D9FE09743EDE48E283F27E2CD65382D78456A15361F735824212F",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_wave3_crystal.genitem",
+      "sha256": "B6A1E2055A2D71B9C9BAD4CE5952BD2B15A73ABB82F6642C899628BDA7D4DF86",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/g260_wave_metal.genitem",
+      "sha256": "113C67A6FE771541559091642E73D5941E837920F4CE926D0BCA134327661F0D",
+      "bytes": 212
+    },
+    {
+      "path": "Server/Data/glogicserver/glogicserver.rcc",
+      "sha256": "E1D7A89556A10D6EA7E51FB09952C60AD1CBCCE3FA434F416C4155998923DA9D",
+      "bytes": 1404945
+    },
+    {
+      "path": "Server/Data/glogicserver/lv180SP.genitem",
+      "sha256": "A7D8930EDECC541E77ED9A37E9F8582CE2622EEFCCC77B096BDCC8B1C2002FCF",
+      "bytes": 548
+    },
+    {
+      "path": "Server/Data/glogicserver/mh1.ini",
+      "sha256": "A5CFF6F90DA651D83DC7823FA47FAB6233DD29FB5124BE26AD7B9C2B5B0EE28B",
+      "bytes": 4316
+    },
+    {
+      "path": "Server/Data/Skin/z0555e68.X",
+      "sha256": "40CFA39C6C53BE96C43057BF793AF4C5B6BFDE3490EE535E549624DFD8C51CE3",
+      "bytes": 180303
+    },
+    {
+      "path": "Server/Data/Skin/z27c6c16cos.x",
+      "sha256": "4270D2997EB7693E7BBD86E5A304D80CEF6EBE2EE7E30669F69A09738A16C023",
+      "bytes": 145000
+    },
+    {
+      "path": "Server/Data/Skin/z525310cmask.X",
+      "sha256": "B7F8B478B280FB038C7D7005016E12726ED7EBAB10C9019FDB35F57BF902E35E",
+      "bytes": 53490
+    },
+    {
+      "path": "Server/Data/Skin/z737f672mask.X",
+      "sha256": "99A47AEE423FFB7C1B65E46F2BBBEA2D15360A271F085BA23A4BC4EFEECB2B46",
+      "bytes": 49392
+    },
+    {
+      "path": "Server/Data/Skin/z7523182ss.x",
+      "sha256": "32618A733CF992111A81955E8BECCE2ED99AC768513C93BF344FE309DAFFE678",
+      "bytes": 158876
+    },
+    {
+      "path": "Server/Data/Skin/z8357d04cos.x",
+      "sha256": "06B52AFB8C1A78AA52E1822CEC7898B71172A828B697A66F5BC36E334A967B0D",
+      "bytes": 157061
+    },
+    {
+      "path": "Server/Data/Skin/zcf65c39cos.x",
+      "sha256": "E253A679885D4AA2D6A5D5976978487E229B88D86F7FCC35B6A8ACF3111E339F",
+      "bytes": 145000
+    },
+    {
+      "path": "Server/Data/Skin/zddcfd1bcos.x",
+      "sha256": "5E1BDFF300F07E6E44F7D943A84089958D28838589ACFFD5E6BFDDDC7FE95BD3",
+      "bytes": 157061
+    },
+    {
+      "path": "Server/Data/Skinobject/skinobject.rcc",
+      "sha256": "CFB756956D8C3B496706A3EFCDFB8041CC0B5D10C0F412E2AA462F7F40D51DC9",
+      "bytes": 11703097
+    },
+    {
+      "path": "Server/Data/Skinobject/z022cd5aS.cps",
+      "sha256": "92A782DB2BD84CBAB3E006F63F1A95C19F39D8C7E92D4EF635F11D63F20B6AB8",
+      "bytes": 2125
+    },
+    {
+      "path": "Server/Data/Skinobject/z03feb4d_m.cps",
+      "sha256": "E5D17FA6D242E1DAAFEA77B477C815BDA07CAB9B722F9ED8C0C1065FB2073608",
+      "bytes": 3891
+    },
+    {
+      "path": "Server/Data/Skinobject/z05ada252_w.cps",
+      "sha256": "BE5F0968BF6E5A7F73978E4C2E7D1484B1906FCD6DBF1D7450F41809A628E8D7",
+      "bytes": 2175
+    },
+    {
+      "path": "Server/Data/Skinobject/z071cbd5_m.cps",
+      "sha256": "2E2186F3C97E65B9B65B26F028172A89D31F49D1FE9AF23A7458715746965992",
+      "bytes": 3883
+    },
+    {
+      "path": "Server/Data/Skinobject/z07a77ebM.cps",
+      "sha256": "046041C52F409D998CEC784D7867D62237ECDE5294F6FD77F85D99F4B0BB50A2",
+      "bytes": 3903
+    },
+    {
+      "path": "Server/Data/Skinobject/z084e5cdsk_02.cps",
+      "sha256": "7E5EFDB04BF1DCCFF7AB203AAC76C5D63EE87BF28FAA91E43FF0D4173174EAD6",
+      "bytes": 326
+    },
+    {
+      "path": "Server/Data/Skinobject/z0937e63M.cps",
+      "sha256": "C88BDCFE163D0410179C255490DE74359039D07ABC23498C0AFDDCFBFF65A33B",
+      "bytes": 1566
+    },
+    {
+      "path": "Server/Data/Skinobject/z16178ffM.cps",
+      "sha256": "806F5AFC44177F52287C59E8C8D98FF7DF661D082C8C467D9C61C45DB032659B",
+      "bytes": 3068
+    },
+    {
+      "path": "Server/Data/Skinobject/z1b499ee_m.cps",
+      "sha256": "E5D17FA6D242E1DAAFEA77B477C815BDA07CAB9B722F9ED8C0C1065FB2073608",
+      "bytes": 3891
+    },
+    {
+      "path": "Server/Data/Skinobject/z1d57d37sk_02.cps",
+      "sha256": "772E4F14578167BC53FAF1849BFC97CD6C12243714CA45209FFCDA7721E42147",
+      "bytes": 327
+    },
+    {
+      "path": "Server/Data/Skinobject/z251d141S.cps",
+      "sha256": "0B9C5FFA8D817D812E76C8B01D00E8DD489589BE7C37F87C614C7049F87DF304",
+      "bytes": 1378
+    },
+    {
+      "path": "Server/Data/Skinobject/z2963ebd_m.cps",
+      "sha256": "AD8A71723530862978FD00FDA63C64066285A276E8384776890A2C26AD667296",
+      "bytes": 3899
+    },
+    {
+      "path": "Server/Data/Skinobject/z2c5b3d.cps",
+      "sha256": "A77AEAF17E21C2E2D4C98668711D158CA3205682C74279CC4277A7167D08519D",
+      "bytes": 2729
+    },
+    {
+      "path": "Server/Data/Skinobject/z2ef1ce42_m.cps",
+      "sha256": "927F444113D8AB5007EAB8A371386F8381948DB43113711981CA40656ACFE936",
+      "bytes": 2701
+    },
+    {
+      "path": "Server/Data/Skinobject/z36543d8sk_01.cps",
+      "sha256": "6AD188740BEB83E01B9EF83896203672C46390597F14B3281962ED60AA5004EE",
+      "bytes": 309
+    },
+    {
+      "path": "Server/Data/Skinobject/z36f5c50m.cps",
+      "sha256": "22100E0A2F4560952EE6823DA8772EABC344735B13E19CC65036CEA31C3287C6",
+      "bytes": 1376
+    },
+    {
+      "path": "Server/Data/Skinobject/z4471b74sk_01.cps",
+      "sha256": "DA5FB634A79FD6ADB8177DAD5BD8562E3377EC5AD8233E1ACA4D72687D88EECB",
+      "bytes": 310
+    },
+    {
+      "path": "Server/Data/Skinobject/z4a669872_w.cps",
+      "sha256": "03F93495A04220EA5586867FFDF5D65E4ECDD391228E0EEF973181ACBE79EE53",
+      "bytes": 2681
+    },
+    {
+      "path": "Server/Data/Skinobject/z4ccccdcsk_03.cps",
+      "sha256": "3F603F9DEBB5CDA10F1409E3718A6C34C21A87247F3630059C28A51450AEF26A",
+      "bytes": 309
+    },
+    {
+      "path": "Server/Data/Skinobject/z4d116562_G_w.cps",
+      "sha256": "4A34604206C29DC33171915C1140EFEA6C2A090C8C66BE1F8F1694BF1C23061E",
+      "bytes": 1653
+    },
+    {
+      "path": "Server/Data/Skinobject/z54585932_G_m.cps",
+      "sha256": "9181138BBE6B1A29BE95533F54BD932FAF0079285B19D07E8C7653C2D4C16492",
+      "bytes": 1529
+    },
+    {
+      "path": "Server/Data/Skinobject/z59dcf2ew.cps",
+      "sha256": "45B42362002503ABFB03D9059DABB8B956CF1DF5A99ADAD8BAA62E0F750B472F",
+      "bytes": 5153
+    },
+    {
+      "path": "Server/Data/Skinobject/z5dd5df5_w.cps",
+      "sha256": "B64BF38BA9DEB5567237FA27007103580AEAD4F66B3259F411A522C95A5035D0",
+      "bytes": 3889
+    },
+    {
+      "path": "Server/Data/Skinobject/z65fe4a3_m.cps",
+      "sha256": "AD8A71723530862978FD00FDA63C64066285A276E8384776890A2C26AD667296",
+      "bytes": 3899
+    },
+    {
+      "path": "Server/Data/Skinobject/z6d50e4am.cps",
+      "sha256": "F5274E20F3A21D44B4121938DB71176B3F1440E6E80FCFE41404463615AB976C",
+      "bytes": 2236
+    },
+    {
+      "path": "Server/Data/Skinobject/z70b7200_w.cps",
+      "sha256": "66125194572A21B5E750FF82D37B03CC949C178DED3C2A0B292EA38D0DFF940A",
+      "bytes": 3899
+    },
+    {
+      "path": "Server/Data/Skinobject/z73915532_G_m.cps",
+      "sha256": "DF8F4B875FC864C09AB5BCC2481B996CD194690C57E40C1E59FF3E765948FEBA",
+      "bytes": 1407
+    },
+    {
+      "path": "Server/Data/Skinobject/z77ba7ed_m.cps",
+      "sha256": "2E2186F3C97E65B9B65B26F028172A89D31F49D1FE9AF23A7458715746965992",
+      "bytes": 3883
+    },
+    {
+      "path": "Server/Data/Skinobject/z78651292_w.cps",
+      "sha256": "13D75E5C9EE1D28FA74037561A3F0A06E9CE96460A53001E4FD4D714E87F2E32",
+      "bytes": 2681
+    },
+    {
+      "path": "Server/Data/Skinobject/z78d5011sk_04.cps",
+      "sha256": "7AA2B947A09BA1B6485C559E03CBCCFE38FFB3CF8719D1F66C74587531EA96F1",
+      "bytes": 309
+    },
+    {
+      "path": "Server/Data/Skinobject/z854526b1_w.cps",
+      "sha256": "50710CE605ADE7CF46211F323D1D1AB967A2501451F5A6D34116EB76C80DBFFE",
+      "bytes": 2173
+    },
+    {
+      "path": "Server/Data/Skinobject/z8b72b822_G_w.cps",
+      "sha256": "A7049371165E107DAD872FDB82F79882763AC5276C6D3EA3CD538B5B15E1C310",
+      "bytes": 1402
+    },
+    {
+      "path": "Server/Data/Skinobject/z8fabf13m.cps",
+      "sha256": "07C39043068EACCD908535B540C303D96D88C39DCB6D1CA82ABFA3552EA4842F",
+      "bytes": 2698
+    },
+    {
+      "path": "Server/Data/Skinobject/z91941a92_G_m.cps",
+      "sha256": "85A28D0AF84646D1F771279C2B933FCEA196CD798F712CE3BBE5408FED5E9DB1",
+      "bytes": 1407
+    },
+    {
+      "path": "Server/Data/Skinobject/za1767c9_w.cps",
+      "sha256": "7264ACF4E8395E453AE3444B6D7B0759CBCAE7A20EF321FFB60BFA50333E9A73",
+      "bytes": 3891
+    },
+    {
+      "path": "Server/Data/Skinobject/za7f60c92_G_w.cps",
+      "sha256": "2F20313437B057C049026605D5112C6438FA8E9300A2219CDC4FC2593E3CEE8A",
+      "bytes": 1653
+    },
+    {
+      "path": "Server/Data/Skinobject/za8cd7f01_m.cps",
+      "sha256": "A2146001CEDBB4C68C132D98522948DD38AEE22B277271BD9DD077321323EFE8",
+      "bytes": 2177
+    },
+    {
+      "path": "Server/Data/Skinobject/zaaa50a6M.cps",
+      "sha256": "F41B17719694E1D81F50D9682D90D97DCDAEBC5F9A64CE4166DB0C38652010DC",
+      "bytes": 3068
+    },
+    {
+      "path": "Server/Data/Skinobject/zaac4d591_G_m.cps",
+      "sha256": "2C3FB28C910E5FEBE675B6855730EAD6E0376623885DD537DD5F723044BD01F2",
+      "bytes": 1527
+    },
+    {
+      "path": "Server/Data/Skinobject/zb0994d11_m.cps",
+      "sha256": "0A26A4E43D149861ED217418E61C7440787C99FD137CBDABEDF50C6D7A5A70D4",
+      "bytes": 2263
+    },
+    {
+      "path": "Server/Data/Skinobject/zb12318c2_G_w.cps",
+      "sha256": "5CD87C8CE71FAC6BE7B81EB88B178810092919210CB1AC909ACC91B9A0FFA3DA",
+      "bytes": 1402
+    },
+    {
+      "path": "Server/Data/Skinobject/zb7289511_G_m.cps",
+      "sha256": "FC900D9C8283B56BAF3A5E5E259DC9DA8772EEC761E393EF258F571B200A917E",
+      "bytes": 1405
+    },
+    {
+      "path": "Server/Data/Skinobject/zc0cdb731_G_w.cps",
+      "sha256": "504A82394CF464282B3A54029F6D86A382AF62E9E1C0851625BE6A81CEE4B974",
+      "bytes": 1400
+    },
+    {
+      "path": "Server/Data/Skinobject/zc7e71a7sk_04.cps",
+      "sha256": "C9D4F64BA84509D713C8710BD8FB99834828BCEC6F74C4695A974513024346DB",
+      "bytes": 327
+    },
+    {
+      "path": "Server/Data/Skinobject/zc8d3b792_w.cps",
+      "sha256": "99DFB0AAC99748E3F0F7FBFF851169EFBEB3F3929C73611E37E6602F55055DA5",
+      "bytes": 2175
+    },
+    {
+      "path": "Server/Data/Skinobject/zc8dd7612_G_m.cps",
+      "sha256": "C1A818554CFFE67E8C494E77DC28AAB7AC36216881A6EAC72712369F94B2C5B8",
+      "bytes": 1529
+    },
+    {
+      "path": "Server/Data/Skinobject/zc954a39_w.cps",
+      "sha256": "7264ACF4E8395E453AE3444B6D7B0759CBCAE7A20EF321FFB60BFA50333E9A73",
+      "bytes": 3891
+    },
+    {
+      "path": "Server/Data/Skinobject/zcc7e1b.cps",
+      "sha256": "D1866CE5A229649D8062B374ADAD595A18D2B89DE9F94E73D76A53DBC75D936D",
+      "bytes": 2173
+    },
+    {
+      "path": "Server/Data/Skinobject/zd413ff4M.cps",
+      "sha256": "046041C52F409D998CEC784D7867D62237ECDE5294F6FD77F85D99F4B0BB50A2",
+      "bytes": 3903
+    },
+    {
+      "path": "Server/Data/Skinobject/zd44fdb3m.cps",
+      "sha256": "AEF205E7DAD73287C37604E3C9BDAB31C1E8B8100A6B89CE8C18BAF43B855A0E",
+      "bytes": 2147
+    },
+    {
+      "path": "Server/Data/Skinobject/zd461c8d_w.cps",
+      "sha256": "B64BF38BA9DEB5567237FA27007103580AEAD4F66B3259F411A522C95A5035D0",
+      "bytes": 3889
+    },
+    {
+      "path": "Server/Data/Skinobject/zda859c02_m.cps",
+      "sha256": "5BC855653D7E822D38521D56DB918B6960129A8DFF8D3504102BB75C7433F392",
+      "bytes": 2179
+    },
+    {
+      "path": "Server/Data/Skinobject/zdb0cd37w.cps",
+      "sha256": "9B5D1F66D71D60B58239CE0008A3C146739B8FF00966F1C1750E1E99142F6D27",
+      "bytes": 2690
+    },
+    {
+      "path": "Server/Data/Skinobject/ze2b50c3sk_03.cps",
+      "sha256": "5D6F3E5F722271117DD4373E474525EECB18994DC8C5C9F6BCDD0302CDA221A7",
+      "bytes": 310
+    },
+    {
+      "path": "Server/Data/Skinobject/ze30b667_w.cps",
+      "sha256": "66125194572A21B5E750FF82D37B03CC949C178DED3C2A0B292EA38D0DFF940A",
+      "bytes": 3899
+    },
+    {
+      "path": "Server/Data/Skinobject/ze8fdd0em.cps",
+      "sha256": "3F4C82244B747C6F84EAA303546B6F37C19ADAA3A4180D2F5D16C1C15F32718B",
+      "bytes": 2156
+    },
+    {
+      "path": "Server/Data/Skinobject/ze9e25671_w.cps",
+      "sha256": "8D4E3D01C3CFC1EBEE0DFA5F110499BA7F7265A3B4E835F96B5480042D0AF913",
+      "bytes": 2243
+    },
+    {
+      "path": "Server/Data/Skinobject/zebfd1a92_m.cps",
+      "sha256": "F8EB61F8D26163A71AFFE52199F7E118C32619C2285E7B43A8296A08C4E5896D",
+      "bytes": 2179
+    },
+    {
+      "path": "Server/Data/Skinobject/zed2c3ba1_G_w.cps",
+      "sha256": "53706AC6A7E458DF86E6BFFBAEBB893AFBAC5672429850F330CBD772B11FFC7C",
+      "bytes": 1651
+    },
+    {
+      "path": "Server/Data/Skinobject/zed7908b2_m.cps",
+      "sha256": "8D7702C9A96E30D140B441F33AD45D2EE25D5D98DD6DB17930DB64D96D16593E",
+      "bytes": 2701
+    },
+    {
+      "path": "Server/Data/Skinobject/zefc06b7w.cps",
+      "sha256": "45B42362002503ABFB03D9059DABB8B956CF1DF5A99ADAD8BAA62E0F750B472F",
+      "bytes": 5153
+    },
+    {
+      "path": "Server/Data/Skinobject/zf1d2de5M.cps",
+      "sha256": "86ADA890E23E14E227A51FBBEDF21ACD3A7C5E6008C53D7E77D28753E391B7F4",
+      "bytes": 1566
+    },
+    {
+      "path": "Server/ServerAgent.exe",
+      "sha256": "13BE842B71FE2C33B5792F7EAC94531051A1F5347D22D5B96FAB5AD59B3CDA86",
+      "bytes": 6066688
+    },
+    {
+      "path": "Server/ServerField.exe",
+      "sha256": "5F16036ADB9DA7007A064C299783FFADC091F5FB79255295F8349ABC3EB37ECB",
+      "bytes": 6836736
+    },
+    {
+      "path": "Server/ServerLogin.exe",
+      "sha256": "76E5B5EB2CB2713FC7F3BE75ADD71EE8A49F1CF82E93EA6CB28A67F2104749FC",
+      "bytes": 3519488
+    },
+    {
+      "path": "Server/ServerSession.exe",
+      "sha256": "30718D1B2027E68FA683DBD8701883BCEBB2450DC31812C39BEE35A0805BDB2D",
+      "bytes": 3523584
+    },
+    {
+      "path": "Server/Textures/3d_sohot/zbce2c8am.dds",
+      "sha256": "956AE1CDBD8A6F79F80AED3B9CB53E28F6CD5F75BF4B653BB6FFFAE5683E3B4F",
+      "bytes": 262272
+    },
+    {
+      "path": "Server/Textures/Char/z06e60dc_01_a.dds",
+      "sha256": "5FFC53BD5EC2EE35DA7BD2FD53F4129F6466E0BFBE9C53EABABDF019B65B6F7D",
+      "bytes": 1398224
+    },
+    {
+      "path": "Server/Textures/Char/z0f8cadbs.dds",
+      "sha256": "C79F232FEAB5F07F3F42E62267D0C5AFE91EDCE80C483E044F5C356AC53EFA50",
+      "bytes": 87536
+    },
+    {
+      "path": "Server/Textures/Char/z11867b3s.dds",
+      "sha256": "2C501B9058D4F5EF28952EE616912EAAB95AEDC5D9E31EF1A227F14366CFBBB2",
+      "bytes": 87536
+    },
+    {
+      "path": "Server/Textures/Char/z6f0ec57_leg_s.dds",
+      "sha256": "E8390BFD6AD2FC2F82BC27C199195AE1776CDEB3BA38187AB9A495A21DE000D3",
+      "bytes": 349648
+    },
+    {
+      "path": "Server/Textures/Char/z86e402.dds",
+      "sha256": "794B27D68FAE3D7FFA4AE376B70B144EB0A03707DCC12C72855D674FDC35A781",
+      "bytes": 174904
+    },
+    {
+      "path": "Server/Textures/Char/z882d32b_leg.dds",
+      "sha256": "8E88996470D68D5D3628CAA0117863D19E6E039491E81B4B0D6600BCD72C5C2C",
+      "bytes": 174888
+    },
+    {
+      "path": "Server/Textures/Char/z94cb61.dds",
+      "sha256": "E074B150684784C1871F6D8F7659B0B9163AB6828E301DF5818CFD4C390FF35C",
+      "bytes": 174904
+    },
+    {
+      "path": "Server/Textures/Char/zadba48.dds",
+      "sha256": "805ED5FED6F69846266CA554FBDD860F351158B1BD74A3C041732D6F49A38142",
+      "bytes": 174904
+    },
+    {
+      "path": "Server/Textures/Char/zb52f718_leg_e.dds",
+      "sha256": "F2A71DE381B39D8662B0906A7C7EC3BBE1AE5A5297B6A756547F7CDB8C0BB45F",
+      "bytes": 349648
+    },
+    {
+      "path": "Server/Textures/Char/zb761408s.dds",
+      "sha256": "EACF350DB14023D95F945FD982C6F020AB5E08C35D74FCC6B533A653F37743A5",
+      "bytes": 87536
+    },
+    {
+      "path": "Server/Textures/Char/zd3f95afs.dds",
+      "sha256": "2002533C180D290D41B2428B7DD8F41C658FA71A7BBC4E7893337ECBA0CD7E33",
+      "bytes": 87536
+    },
+    {
+      "path": "Server/Textures/Char/zde750b.dds",
+      "sha256": "24C57EE9F6505196992A92A4FF1E9A0D7CE7D92036808EF28B6175B2F9506759",
+      "bytes": 174904
+    },
+    {
+      "path": "Server/Textures/Effect/z2971722l02.dds",
+      "sha256": "AC24D5AAB5DD404976A5F64F76CB4FD0EA7ECBF043F608D2BBFA1E5AC2FFB92B",
+      "bytes": 22000
+    },
+    {
+      "path": "Server/Textures/Item/z44ec010e_magic.dds",
+      "sha256": "8F3542C8908BEE7109289AC1BBAD8D7419AD5E60D45833869CBA4C93DEB60EE8",
+      "bytes": 524416
+    },
+    {
+      "path": "Server/Textures/Item/z5e47b57e_Magic.dds",
+      "sha256": "0537CD27394098CB97563CA038B856F4B7100258B9AFCC05FF695167236B3507",
+      "bytes": 393344
+    },
+    {
+      "path": "Server/Textures/Item/z8bfae33e_science_02.dds",
+      "sha256": "C8CE0CDA0190FD17D4CB4559B559DD478C4E3115D1DBFB5DEC528C3A12C9C6AB",
+      "bytes": 524417
+    },
+    {
+      "path": "Server/Textures/Item/zd014397e_knight.dds",
+      "sha256": "4CE4DA9FFEABE54B5E55297BACE95A537E759229329B31E141D51D3F098A3959",
+      "bytes": 524417
+    },
+    {
+      "path": "Server/Textures/Item/zeaec2fde_science.dds",
+      "sha256": "4980A7B17A10D2C2A6D62E9715AF3F668F81D122A5BA04511453992D3A5378EE",
+      "bytes": 393344
+    },
+    {
+      "path": "Server/Textures/z6578d7cl02.dds",
+      "sha256": "3E8F9B329432F855DA5A72C8A607049BC937922F7A93CF5ED38D0EFB8F2D01AC",
+      "bytes": 87536
+    },
+    {
+      "path": "SQL/00-Preflight-ReadOnly.sql",
+      "sha256": "5A3C3E60B48F311C3C948D696588157BDF6DBDE182638953861C871DB1693522",
+      "bytes": 1655
+    },
+    {
+      "path": "SQL/01-Upgrade-PaidRebirth-Cap20.sql",
+      "sha256": "CAB0C2E4D08D7CAFC64F20CC2562201686EF385B21ED55C8FACAF0C5E9BFA7DC",
+      "bytes": 25849
+    },
+    {
+      "path": "SQL/02-Verify-ReadOnly.sql",
+      "sha256": "75E2E02451CD9D2719059DA7283AB6857E273C249E4670D31DB34F87F26090F6",
+      "bytes": 10751
+    },
+    {
+      "path": "SQL/README-TH.txt",
+      "sha256": "6E431BBE030156CBBEB95540014E16D57984E8E68834BC3FF979B6E72E4BD9E7",
+      "bytes": 6098
+    }
+  ]
+}
