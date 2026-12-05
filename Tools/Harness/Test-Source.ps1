@@ -251,7 +251,8 @@ try {
     $taskArmorSummaryFile = Join-Path $taskArmorOutput 'summary.json'
     $taskArmorArguments = @('-SourceRoot',$SourceRoot,'-OutputRoot',$taskArmorOutput,'-Architecture',$Architecture,
         '-VcVarsAll',$taskToolchain.vcvarsall,'-ToolsetVersion',$taskToolchain.version)
-    if ($GameDataRoot) { $taskArmorArguments += @('-GameDataRoot',$GameDataRoot) }
+    # Live game-data audit of the armor-reward recipes is disabled: item-mix no longer uses those tables.
+    # if ($GameDataRoot) { $taskArmorArguments += @('-GameDataRoot',$GameDataRoot) }
     $taskShell = [Diagnostics.Process]::GetCurrentProcess().MainModule.FileName
     & $taskShell -NoLogo -NoProfile -ExecutionPolicy Bypass -File (Join-Path $SourceRoot 'Tools\Harness\Test-ArmorRewards.ps1') @taskArmorArguments
     $taskArmorExit = $LASTEXITCODE

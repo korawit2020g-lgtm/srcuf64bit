@@ -9130,6 +9130,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	//cannot use item-mix when product feature is on
 	if ( RANPARAM::bFeatureProduct )
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=feature_product_on char=%u key=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NOMIX;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9144,6 +9145,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	PGLCROW pCrow = m_pLandMan->GetCrow ( pNetMsg->dwNpcID );
 	if ( !pCrow )
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=npc_missing char=%u key=%u npc=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, (unsigned)pNetMsg->dwNpcID );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NONPC;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9155,6 +9157,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 
 	if ( fDist>fTalkableDis )
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=npc_too_far char=%u key=%u dist=%.1f max=%.1f", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, fDist, fTalkableDis );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NONPC;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9164,6 +9167,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	const ITEM_MIX* pItemMix = GLItemMixMan::GetInstance().GetItemMix( pNetMsg->dwKey );
 	if ( !pItemMix ) 
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=recipe_key_not_found_on_server char=%u key=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NOMIX;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9172,6 +9176,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	//	money
 	if( m_lnMoney < pItemMix->dwPrice )
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=no_money char=%u key=%u price=%u money=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, (unsigned)pItemMix->dwPrice, (unsigned)m_lnMoney );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NOMONEY;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9185,6 +9190,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 		pInvenItem[i] = m_cInventory.GetItem ( pNetMsg->sInvenPos[i].wPosX, pNetMsg->sInvenPos[i].wPosY );
 		if ( !pInvenItem[i] ) 
 		{
+			CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=inventory_slot_empty char=%u key=%u slot=%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i );
 			NetMsgFB.emFB = EMITEM_MIX_FB_NOITEM;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 			return E_FAIL;
@@ -9194,43 +9200,59 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 
 		if ( !pItem ) 
 		{
+			CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=item_data_missing char=%u key=%u slot=%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i );
 			NetMsgFB.emFB = EMITEM_MIX_FB_NOITEM;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 			return E_FAIL;
 		}
 	}
 
-	// Global260: reject missing/aliased/wrong inputs and modified equipment before consumption.
-	if ( Global260Craft::IsManaged(*pItemMix) )
+	/*ufdev itemmix fix*/
+	// Every reject / roll below is written to _itemmix_reject.txt for diagnosis.
+	// Item-mix is checked only against the recipe in ItemMix data. The hard-coded Global260 /
+	// armor-reward recipe tables are no longer applied here, so edited recipes work.
+
+	//	check required amount
+	/*ufdev itemmix fix*/
+	for ( int i =0; i < ITEMMIX_ITEMNUM; ++i ) 
 	{
-		const SITEM* definitions[ITEMMIX_ITEMNUM] = {0};
-		const SITEMCUSTOM* inputs[ITEMMIX_ITEMNUM] = {0};
-		DWORD available[ITEMMIX_ITEMNUM] = {0};
-		for ( int i=0; i<ITEMMIX_ITEMNUM; ++i )
+		if ( pItemMix->sMeterialItem[i].sNID == NATIVEID_NULL() )
 		{
-			definitions[i] = GLItemMan::GetInstance().GetItem(pItemMix->sMeterialItem[i].sNID);
+			// an item sent for an empty recipe slot would be consumed below, so refuse it
 			if ( pInvenItem[i] )
 			{
-				inputs[i] = &pInvenItem[i]->sItemCustom;
-				available[i] = pInvenItem[i]->sItemCustom.wTurnNum;
+				CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=item_in_unused_slot char=%u key=%u slot=%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i );
+				NetMsgFB.emFB = EMITEM_MIX_FB_NOMIX;
+				GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
+				return E_FAIL;
 			}
+			continue;
 		}
-		SITEM* result = GLItemMan::GetInstance().GetItem(pItemMix->sResultItem.sNID);
-		if ( Global260Craft::Validate(*pItemMix,result,definitions,inputs,available,true,m_wLevel,m_lnMoney,true,1) != Global260Craft::OK )
+
+		// required material not supplied in this slot (was a NULL dereference)
+		if ( !pInvenItem[i] )
 		{
+			CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=material_missing char=%u key=%u slot=%d need=%d.%d x%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i, (int)pItemMix->sMeterialItem[i].sNID.wMainID, (int)pItemMix->sMeterialItem[i].sNID.wSubID, (unsigned)pItemMix->sMeterialItem[i].nNum );
+			NetMsgFB.emFB = EMITEM_MIX_FB_NOMIXNUM;
+			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
+			return E_FAIL;
+		}
+
+		// the supplied item must be the recipe material, and one stack cannot fill two slots
+		bool bBadInput = ( pInvenItem[i]->sItemCustom.sNativeID != pItemMix->sMeterialItem[i].sNID );
+		for ( int j = 0; j < i && !bBadInput; ++j )
+			if ( pInvenItem[j] == pInvenItem[i] ) bBadInput = true;
+		if ( bBadInput )
+		{
+			CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=wrong_item_or_duplicate_stack char=%u key=%u slot=%d need=%d.%d have=%d.%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i, (int)pItemMix->sMeterialItem[i].sNID.wMainID, (int)pItemMix->sMeterialItem[i].sNID.wSubID, (int)pInvenItem[i]->sItemCustom.sNativeID.wMainID, (int)pInvenItem[i]->sItemCustom.sNativeID.wSubID );
 			NetMsgFB.emFB = EMITEM_MIX_FB_NOMIX;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 			return E_FAIL;
 		}
-	}
-
-	//	check required amount
-	for ( int i =0; i < ITEMMIX_ITEMNUM; ++i ) 
-	{
-		if ( pItemMix->sMeterialItem[i].sNID == NATIVEID_NULL() ) continue;
 
 		if ( pItemMix->sMeterialItem[i].nNum != pInvenItem[i]->sItemCustom.wTurnNum )
 		{
+			CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=amount_not_equal char=%u key=%u slot=%d item=%d.%d need=%u have=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, i, (int)pItemMix->sMeterialItem[i].sNID.wMainID, (int)pItemMix->sMeterialItem[i].sNID.wSubID, (unsigned)pItemMix->sMeterialItem[i].nNum, (unsigned)pInvenItem[i]->sItemCustom.wTurnNum );
 			NetMsgFB.emFB = EMITEM_MIX_FB_NOMIXNUM;
 			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 			return E_FAIL;
@@ -9241,6 +9263,7 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	SITEM* pItemResult = GLItemMan::GetInstance().GetItem( pItemMix->sResultItem.sNID );
 	if ( !pItemResult ) 
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=result_item_data_missing char=%u key=%u result=%d.%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, (int)pItemMix->sResultItem.sNID.wMainID, (int)pItemMix->sResultItem.sNID.wSubID );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NOITEM;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
@@ -9250,30 +9273,10 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	BOOL bOk = m_cInventory.FindInsrtable ( pItemResult->sBasicOp.wInvenSizeX, pItemResult->sBasicOp.wInvenSizeY, wInsertPosX, wInsertPosY );
 	if ( !bOk )
 	{
+		CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "REJECT reason=inventory_full char=%u key=%u", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey );
 		NetMsgFB.emFB = EMITEM_MIX_FB_NOINVEN;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
 		return E_FAIL;
-	}
-
-	if ( Global260Craft::IsManaged(*pItemMix) )
-	{
-		const SINVENITEM* selected[ITEMMIX_ITEMNUM] = {0};
-		for ( int i=0; i<ITEMMIX_ITEMNUM; ++i ) selected[i] = pInvenItem[i];
-		bool succeeded=false;
-		if ( !CommitGlobal260Craft(*pItemMix,selected,&succeeded) )
-		{
-			NetMsgFB.emFB = EMITEM_MIX_FB_FAIL;
-			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
-			return E_FAIL;
-		}
-		NetMsgFB.emFB = succeeded ? EMITEM_MIX_FB_OK : EMITEM_MIX_FB_FAIL;
-		if ( succeeded )
-		{
-			NetMsgFB.sNativeID = pItemMix->sResultItem.sNID;
-			NetMsgFB.wTurnNum = 1;
-		}
-		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&NetMsgFB);
-		return S_OK;
 	}
 
 	//	subtract money
@@ -9315,6 +9318,8 @@ HRESULT GLChar::MsgReqItemMix( NET_MSG_GENERIC* nmg )
 	}
 
 	/*ufdev itemmix 2026*/
+	CDebugSet::ToFileWithTime ( "_itemmix_reject.txt", "ROLL char=%u key=%u rate=%u success=%d result=%d.%d", (unsigned)m_dwCharID, (unsigned)pNetMsg->dwKey, (unsigned)pItemMix->dwRate, (int)bSuccess, (int)pItemMix->sResultItem.sNID.wMainID, (int)pItemMix->sResultItem.sNID.wSubID );
+
 	if ( !bSuccess )
 	{
 		NetMsgFB.emFB = EMITEM_MIX_FB_FAIL;

@@ -740,20 +740,12 @@ HRESULT GLChar::ReqItemCompoundStart( NET_MSG_GENERIC* nmg )
 		return E_FAIL;
 	}
 
-	// Global260 supports one protected equipment conversion per request.
-	if ( Global260Craft::IsManaged(*pitem_mix) )
-	{
-		Global260Craft::Result checked = Global260Craft::CheckCompound(*pitem_mix,m_cInventory,m_wLevel,m_lnMoney,pnetmsgclient->nProductCount);
-		if ( checked != Global260Craft::OK )
-		{
-			netmsgfb.emFB = checked == Global260Craft::NO_SPACE ? RAN_PRODUCT_FB_RESULT_ITEM_NO_SPACE : RAN_PRODUCT_FB_MATERIAL;
-			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
-			return E_FAIL;
-		}
-	}
+	/*ufdev itemmix fix*/
+	// Product / item-compound uses ItemMix data directly without the hard-coded
+	// Global260 / armor-reward recipe tables, so edited or newly added recipes work.
 
 	//money check
-	if( m_lnMoney < ( pitem_mix->dwPrice * pnetmsgclient->nProductCount ) )
+	if( pnetmsgclient->nProductCount <= 0 || m_lnMoney < ( (LONGLONG)pitem_mix->dwPrice * (LONGLONG)pnetmsgclient->nProductCount ) )
 	{
 		netmsgfb.emFB = RAN_PRODUCT_FB_INVALID_COST;
 		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
@@ -974,31 +966,9 @@ HRESULT GLChar::DoItemCompoundTask()
 		return E_FAIL;
 	}	
 
-	// Recheck delayed Global260 attempts against the current inventory, level and space.
-	if ( Global260Craft::IsManaged(*pitem_mix) )
-	{
-		Global260Craft::Result checked = Global260Craft::CheckCompound(*pitem_mix,m_cInventory,m_wLevel,m_lnMoney,1);
-		if ( checked != Global260Craft::OK )
-		{
-			netmsgfb2.emFB = checked == Global260Craft::NO_SPACE ? RAN_PRODUCT_FB_RESULT_ITEM_NO_SPACE : RAN_PRODUCT_FB_MATERIAL;
-			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb2);
-			return E_FAIL;
-		}
-	}
-
-	if ( Global260Craft::IsManaged(*pitem_mix) )
-	{
-		bool succeeded=false;
-		if ( !CommitGlobal260Craft(*pitem_mix,NULL,&succeeded) )
-		{
-			netmsgfb.emFB = RAN_PRODUCT_PROCESS_FB_FAILED;
-			GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
-			return E_FAIL;
-		}
-		netmsgfb.emFB = succeeded ? RAN_PRODUCT_PROCESS_FB_OK : RAN_PRODUCT_PROCESS_FB_FAILED;
-		GLGaeaServer::GetInstance().SENDTOCLIENT(m_dwClientID,&netmsgfb);
-		return S_OK;
-	}
+	/*ufdev itemmix fix*/
+	// Process directly against ItemMix data without the hard-coded Global260 /
+	// armor-reward recipe tables, so edited or newly added recipes work.
 
 	// Validate ALL materials before charging money or consuming any item.
 	// Include earlier rows with the same ID so one object cannot satisfy two rows.

@@ -13,6 +13,21 @@
 
 const int nKeysize = (sizeof( DWORD )+sizeof( BYTE ) ) * ITEMMIX_ITEMNUM * 2;
 
+/*ufdev itemmix fix*/
+// Build the lookup key without printing the buffer into itself
+// (overlapping source/destination in sprintf is undefined behavior).
+// Output format is identical to the old key: %08x%02x per material slot.
+static void MakeItemMixKey ( const ITEM_MIX& sItemMix, std::string& strKey )
+{
+	strKey.clear();
+	for ( int i = 0; i < ITEMMIX_ITEMNUM; ++i )
+	{
+		TCHAR szPart[16] = {0};
+		_sntprintf( szPart, 15, "%0.8x%0.2x", sItemMix.sMeterialItem[i].sNID.dwID, sItemMix.sMeterialItem[i].nNum );
+		strKey += szPart;
+	}
+}
+
 const char* GLItemMixMan::_FILEHEAD = "GLITEM_MIX";
 
 GLItemMixMan& GLItemMixMan::GetInstance()
@@ -208,16 +223,10 @@ void GLItemMixMan::insert ( ITEM_MIX& sItemMix )
 	else
 	{
 		
-		TCHAR szKey[nKeysize+1] = {0};
-
 		SortMeterialItem( sItemMix );
 
-		for ( int i = 0; i < ITEMMIX_ITEMNUM; ++i )
-		{
-			_stprintf( szKey, "%s%0.8x%0.2x", szKey, sItemMix.sMeterialItem[i].sNID.dwID, sItemMix.sMeterialItem[i].nNum );
-		}
-
-		std::string strKey = szKey;
+		std::string strKey;
+		MakeItemMixKey( sItemMix, strKey );
 
 		m_mapStrItemMix.insert( std::make_pair( strKey, sItemMix ));		
 		
@@ -234,15 +243,8 @@ const ITEM_MIX* GLItemMixMan::GetItemMix( const ITEM_MIX& sItemMix )
 {
 	if ( m_bServer )	return NULL;
 
-	TCHAR szKey[nKeysize+1] = {0};
-
-
-	for ( int i = 0; i < ITEMMIX_ITEMNUM; ++i )
-	{
-		_stprintf( szKey, "%s%0.8x%0.2x", szKey, sItemMix.sMeterialItem[i].sNID.dwID, sItemMix.sMeterialItem[i].nNum );
-	}
-
-	std::string strKey = szKey;
+	std::string strKey;
+	MakeItemMixKey( sItemMix, strKey );
 
 	ITEMMIX_STRMAP_ITER pos_beg = m_mapStrItemMix.find( strKey );
 	ITEMMIX_STRMAP_ITER pos_end = m_mapStrItemMix.end();

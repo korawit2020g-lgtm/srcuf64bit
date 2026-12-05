@@ -7943,7 +7943,31 @@ DWORD GLCharacter::GetItemMixMoney()
 	GLItemMixMan::GetInstance().SortMeterialItem( sItemMix );
 
 	const ITEM_MIX* pItemMix = GLItemMixMan::GetInstance().GetItemMix( sItemMix );
-	if ( !pItemMix ) return UINT_MAX;
+	if ( !pItemMix )
+	{
+		/*ufdev itemmix diag*/
+		// The client could not find a recipe for the items in the mix window (this is where the
+		// "cannot mix" message comes from; nothing is sent to the server). Log what it searched for.
+		char szSlots[300] = {0};
+		size_t nUsed = 0;
+		for( int i = 0; i < ITEMMIX_ITEMNUM; ++i )
+		{
+			if( sItemMix.sMeterialItem[i].sNID == NATIVEID_NULL() ) continue;
+			int nWrote = _snprintf( szSlots + nUsed, sizeof(szSlots) - 1 - nUsed, "[%d.%d x%u] ",
+				(int)sItemMix.sMeterialItem[i].sNID.wMainID, (int)sItemMix.sMeterialItem[i].sNID.wSubID,
+				(unsigned)sItemMix.sMeterialItem[i].nNum );
+			if( nWrote < 0 ) break;
+			nUsed += nWrote;
+		}
+		static char szLast[300] = {0};	// log only when the searched items change
+		if( strcmp( szLast, szSlots ) != 0 )
+		{
+			strcpy( szLast, szSlots );
+			CDebugSet::ToLogFile( "ItemMix client: no recipe found. recipesLoaded=%u searched(sorted)=%s",
+				(unsigned)GLItemMixMan::GetInstance().GetItemMixCount(), szSlots );
+		}
+		return UINT_MAX;
+	}
 
 	return pItemMix->dwPrice;
 }

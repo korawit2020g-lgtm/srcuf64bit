@@ -63,6 +63,7 @@ public:
 
 	const ITEM_MIX* GetItemMix( const ITEM_MIX& sItemMix );
 	const ITEM_MIX* GetItemMix( DWORD dwKey );
+	/*ufdev itemmix diag*/ size_t GetItemMixCount() const { return m_mapKeyItemMix.size(); }
 
 	/*product item, Juver, 2017/10/15 */
 	const ITEM_MIX* GetProduct( DWORD dwKey );
